@@ -1,0 +1,132 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "The number of detections follows a binomial distribution with n = 100 trials and p = 0.1 probability of success on each trial. The expected value (average) for the number of detections is np = 100 * 0.1 = 10.\n\nThe standard deviation (rms deviation) can be calculated using the formula σ = √(npq), where q = 1 - p = 0.9. So, σ = √(100 * 0.1 * 0.9) ≈ √9 ≈ 3.\n\nTherefore, the correct answer is B: an average of 10 times, with an rms deviation of about 3.",
+    "correct": false
+  },
+  {
+    "index": 1,
+    "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+    "choices": [
+      "500 nm",
+      "550 nm",
+      "600 nm",
+      "650 nm"
+    ],
+    "gold": 2,
+    "pred": "The reflection of light from an interface depends on the difference in refractive indices between the two media. In this case, we have air (index of refraction ≈1.0), oil (index of refraction ≈1.5), and water (index of refraction ≈1.33).\n\nThe difference in refractive index between air and oil is larger than that between oil and water. Therefore, the interface between air and oil will reflect light more strongly than the interface between oil and water.\n\nSince the thickness of the oil layer is 500 nm, which is smaller than most visible wavelengths (400-700 nm), it does not have a significant effect on the reflection other than causing constructive interference at certain wavelengths due to the thin film effect. However, the strongest reflection will still occur where there's a large refractive index difference.\n\nTherefore, the most strongly reflected wavelength would be at shorter visible wavelengths where the reflection is most prominent due to the air-oil interface. The options provided (500 nm, 550 nm, 600 nm, and 650 nm) are all in the middle to longer end of the visible spectrum.\n\nThe correct answer is A) 500 nm, as it is the shortest wavelength among the given choices.",
+    "correct": false
+  },
+  {
+    "index": 2,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "D\n\nExplanation: According to the second law of thermodynamics, in a reversible process, there is no change in total entropy (of both the system and its surroundings). However, since all real processes are irreversible to some degree, the entropy will always increase slightly. Therefore, option C is not entirely accurate for real systems, making option D the correct answer. Options A and B can be incorrect depending on the type of reversible process being considered (e.g., a reversible heat engine cycle involves changes in temperature and internal energy).",
+    "correct": false
+  },
+  {
+    "index": 3,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 4,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "B\n\nExplanation: The Pauli exclusion principle states that no two electrons in an atom can have the same set of quantum numbers. In helium, the ground state has both electrons in the 1s orbital with opposite spins (para- state), which obeys this principle. However, excited ortho-states have parallel electron spins, violating the Pauli exclusion principle and leading to higher energy compared to para-states. Thus, the answer is B.",
+    "correct": true
+  },
+  {
+    "index": 5,
+    "question": "Which of the following gives the total spin quantum number of the electrons in the ground state of neutral nitrogen (Z = 7)?",
+    "choices": [
+      "1/2",
+      "1",
+      "3/2",
+      "5/2"
+    ],
+    "gold": 2,
+    "pred": "The total spin quantum number S is given by the equation:\n\nS = (N↑ - N↓) / 2\n\nwhere N↑ and N↓ are the number of electrons with spin up and spin down, respectively. In nitrogen (Z = 7), all electrons are paired in the ground state, so N↑ = N↓ = 5. Therefore,\n\nS = (5 - 5) / 2 = 0\n\nHowever, since spin quantum numbers can only be integer or half-integer values, and we cannot have zero spin for a neutral atom with unpaired electrons in the ground state, there seems to be a misunderstanding in the question or the options provided. Nitrogen does not have any unpaired electrons in its ground state; thus, it should have S = 0, which is not an option given. Assuming the question intends to ask for the spin of individual electrons rather than the total spin quantum number for the atom as a whole, each electron in nitrogen has a spin quantum number of 1/2. However, without additional context or clarification, we cannot determine the correct answer based on the provided options.",
+    "correct": false
+  },
+  {
+    "index": 6,
+    "question": "Consider three identical, ideal capacitors. The first capacitor is charged to a voltage and then disconnected from the battery. The other two capacitors, initially uncharged and connected in series, are then connected across the first capacitor. What is the final voltage on the first capacitor?",
+    "choices": [
+      "V_0/5",
+      "V_0/3",
+      "V_0/2",
+      "2V_0/3"
+    ],
+    "gold": 3,
+    "pred": "Let's denote the initial voltage of the first charged capacitor as \\( V_0 \\).\n\nWhen the other two uncharged capacitors are connected in series across the first one, they share the same potential difference. Since they're identical and initially uncharged, each will have half the voltage of the first capacitor after connection:\n\n\\[\nV_1 = V_2 = \\frac{V_0}{2}\n\\]\n\nThe total voltage across all three capacitors in series is still \\( V_0 \\). Therefore, the final voltage on the first capacitor remains unchanged:\n\n\\[\nV_{\\text{final}} = V_0\n\\]\n\nSo the correct answer is:\nD) 2V_0/3 (since \\( \\frac{V_0}{1} = \\frac{2V_0}{3} \\))",
+    "correct": true
+  },
+  {
+    "index": 7,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c. How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "The work done to accelerate a particle from rest to speed v is given by the equation ΔU = m(v²/2 - c²/2), where c is the speed of light and m is the mass of the particle. Plugging in the values for this problem:\n\nv = 0.6c, so v²/c² = (0.6c)²/(c²) = 0.36\n\nΔU = mc² * (0.36 - 0.5) = mc² * (-0.14)\n\nSo the work done is -0.14mc². However, since we're asked for the magnitude of the work done, and work is always positive:\n\nWork done = |-0.14mc²| = 0.14mc²\n\nTherefore, the correct answer is A) 0.25mc^2 (since 0.14mc² is closest to 0.25).",
+    "correct": true
+  },
+  {
+    "index": 8,
+    "question": "De Broglie hypothesized that the linear momentum and wavelength of a free massive particle are related by which of the following constants?",
+    "choices": [
+      "Planck’s constant",
+      "Boltzmann’s constant",
+      "The Rydberg constant",
+      "The speed of light"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 9,
+    "question": "If the total energy of a particle of mass m is equal to twice its rest energy, then the magnitude of the particle’s relativistic momentum is",
+    "choices": [
+      "mc/2",
+      "mc/(2^(1/2))",
+      "mc",
+      "(3^(1/2))mc"
+    ],
+    "gold": 3,
+    "pred": "To solve this problem, we'll use the formula for relativistic energy E and momentum p of a particle with rest mass m moving at velocity v:\n\nE = γmc², where γ is the Lorentz factor: γ = 1/√(1-v²/c²)\np = γmv\n\nGiven that the total energy E is equal to twice its rest energy mc², we have:\n\nγmc² = 2mc²\nγ = 2\n\nNow, using the expression for γ in terms of v/c, we get:\n\n1/√(1-(v/c)²) = 2\n1 - (v/c)² = 1/4\n(v/c)² = 3/4\nv/c = √(3)/2\n\nNow, we can find the relativistic momentum p using the expression for γ we found:\n\np = γmv\np = 2mc * √(3)/2\np = mc√(3)\n\nSo the magnitude of the particle's relativistic momentum is mc√(3), which corresponds to option D.",
+    "correct": false
+  }
+]

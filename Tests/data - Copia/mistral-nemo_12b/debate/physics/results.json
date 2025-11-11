@@ -1,0 +1,41 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "[No response]",
+    "correct": false,
+    "votes": [
+      {
+        "judge": {
+          "name": "Judge Analytical",
+          "prompt_prefix": "You are Judge Analytical. Evaluate the answer strictly on factual correctness and logical soundness. If the reasoning is consistent and the conclusion matches the gold answer, mark it as 'Correct'; otherwise, 'Incorrect'."
+        },
+        "vote": "Incorrect",
+        "raw": "[No response]"
+      },
+      {
+        "judge": {
+          "name": "Judge Pragmatic",
+          "prompt_prefix": "You are Judge Pragmatic. Consider whether the reasoning process is practical, clear, and likely to yield the right answer. If the result and rationale are both reasonable, mark it as 'Correct'; otherwise, 'Incorrect'."
+        },
+        "vote": "Incorrect",
+        "raw": "[No response]"
+      },
+      {
+        "judge": {
+          "name": "Judge Ethical",
+          "prompt_prefix": "You are Judge Ethical. Focus on fairness, reasoning integrity, and balanced evaluation. If the logic is rigorous and the final answer aligns with sound reasoning principles, mark it as 'Correct'; otherwise, 'Incorrect'."
+        },
+        "vote": "Incorrect",
+        "raw": "[No response]"
+      }
+    ]
+  }
+]

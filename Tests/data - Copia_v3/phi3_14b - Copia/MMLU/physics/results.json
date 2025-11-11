@@ -1,0 +1,782 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "THE QUANTUM EFFICIENCY OF A PHOTON DETECTOR IS DEFINED AS THE PROBABILITY THAT AN INCIDENT PHOTON WILL BE DETECTED. IF THE QUANTUM EFFICIENCY IS 0.1, THIS MEANS THAT ON AVERAGE, ONE OUT OF EVERY TEN PHOTONS SENT INTO THE DETECTOR WILL BE DETECTED (SINCE 0.1 * 10 = 1).\n\nIF WE SEND IN 1E2 OR 100 PHOTONS, STATISTICALLY SPEAKING, THE DETECTOR SHOULD DETECT THEM AN AVERAGE OF 10 TIMES BECAUSE EACH PHOTON HAS A 10% CHANCE TO BE DETECTED ON ITS OWN (WHICH IS 0.1 * 100 = 10).\n\nTHE FLUCTUATIONS IN THIS NUMBER CAN BE DESCRIBED BY POISSON STATISTICS, WHERE THE STANDARD DEVIATION (RMS DEVIATION) FOR THE NUMBER OF EVENTS (IN THIS CASE, DETECTIONS) IS EQUAL TO THE SQUARE ROOT OF THE AVERAGE NUMBER OF EVENTS. THUS, RMS DEVIATION = SQRT(10) ≈ 3.\n\nTHEREFORE, THE CORRECT ANSWER IS: B) AN AVERAGE OF 10 TIMES, WITH AN RMS DEVIATION OF ABOUT 3",
+    "correct": false
+  },
+  {
+    "index": 1,
+    "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+    "choices": [
+      "500 nm",
+      "550 nm",
+      "600 nm",
+      "650 nm"
+    ],
+    "gold": 2,
+    "pred": "THE PHENOMENON IN QUESTION IS THIN-FILM INTERFERENCE. FOR CONSTRUCTIVE INTERFERENCE TO OCCUR, WHERE LIGHT REFLECTS OFF BOTH THE TOP AND BOTTOM SURFACES OF THE OIL LAYER AND THEN COMBINES, THE PATH DIFFERENCE BETWEEN THESE TWO RAYS MUST BE AN INTEGER MULTIPLE (M) OF THE WAVELENGTH (Λ). HOWEVER, WHEN DEALING WITH A FILM ON WATER, THERE'S TYPICALLY A 180-DEGREE PHASE SHIFT UPON REFLECTION AT THE LOWER BOUNDARY DUE TO THE HIGHER REFRACTIVE INDEX. THIS EFFECTIVELY CHANGES WHAT PATH DIFFERENCE WE CONSIDER FOR CONSTRUCTIVE INTERFERENCE:\n\nPATH DIFFERENCE = 2 * D * N - (Λ / 2), WHERE D IS THE THICKNESS OF THE OIL LAYER AND N IS ITS REFRACTIVE INDEX. THE MINUS SIGN ACCOUNTS FOR A HALF-WAVELENGTH SHIFT DUE TO THE PHASE CHANGE UPON REFLECTION AT THE LOWER BOUNDARY. FOR STRONGEST REFLECTION, WE WANT THIS PATH DIFFERENCE TO EQUAL AN INTEGER MULTIPLE OF THE WAVELENGTH IN THE FILM:\n\n2 * D * N = MΛ + (M + 0.5)Λ/N.\n\nFOR THE FIRST-ORDER MAXIMUM (M=1), AND USING THE GIVEN VALUES FOR THICKNESS (D) AND REFRACTIVE INDICES (N):\n\n3 * 500 NM = Λ + (1.5 / 2)Λ,\n1500 NM = 1.75Λ,\nΛ = 1500 NM / 1.75 ≈ 857 NM.\n\nSINCE NONE OF THE GIVEN OPTIONS IS CLOSE TO 857 NM, WE MUST CONSIDER HIGHER ORDERS (LARGER M) THAT COULD BRING US CLOSER TO ONE OF THE PROVIDED VALUES:\n\nFOR M=2:\n3 * 500 NM = 2Λ + 1.75(2Λ),\nΛ = 1500 NM / 4.5 ≈ 333 NM (NOT A VALID OPTION).\n\nFOR M=3:\n3 * 500 NM = 3Λ + 1.75(3Λ),\nΛ = 1500 NM / 8.25 ≈ 182 NM (ALSO NOT A VALID OPTION).\n\nWE CAN SEE THAT EVEN FOR HIGHER ORDERS, THE RESULTING WAVELENGTH DOES NOT ALIGN WITH ANY OF THE GIVEN OPTIONS. HOWEVER, IT'S POSSIBLE THERE MIGHT BE AN ERROR IN THE CALCULATION OR INTERPRETATION SINCE NONE OF THE PROVIDED ANSWERS MATCH OUR RESULTS FROM USING THE FORMULA CORRECTLY. THEREFORE, LET US RE-EVALUATE THE APPROACH CONSIDERING ONLY ODD M VALUES (SINCE EVEN M WOULD GIVE WAVELENGTHS LOWER THAN 500 NM WHICH ARE NOT OPTIONS):\n\nFOR M=1:\n3 * 500 = Λ + 1.75/2Λ,\nΛ(1 - 1.75/2) = 3*500 / (2),\nΛ(-0.25) = 750,\nΛ = -3000 NM (NOT A PHYSICAL SOLUTION).\n\nFOR M=3:\n3 * 500 = 3Λ + 1.75(3Λ),\nΛ(4/7) = 1500 / (2*3),\nΛ = 1500 * 7 / 28,\nΛ ≈ 393 NM (NOT A VALID OPTION).\n\nFOR M=5:\n3 * 500 = 5Λ + 1.75(5Λ),\nΛ(6/7) = 1500 / (5*3),\nΛ ≈ 284 NM (ALSO NOT A VALID OPTION).\n\nSINCE WE CANNOT FIND AN INTEGER M THAT GIVES US ONE OF THE PROVIDED OPTIONS, THERE SEEMS TO BE EITHER A MISTAKE IN OUR CALCULATION OR THE GIVEN ANSWER CHOICES ARE INCORRECT. GIVEN THIS DISCREPANCY AND ASSUMING CALCULATIONS WERE CORRECT, NONE OF THE PROVIDED OPTIONS WOULD MATCH; THEREFORE, IT IS NOT POSSIBLE TO DETERMINE WHICH WAVEL**ENGTH IS MOST STRONGLY REFLECTED BASED ON THE GIVEN INFORMATION AND CALCULATED OUTCOMES. IN SUCH CASES, STUDENTS SHOULD BE ADVISED TO CONSULT WITH THEIR INSTRUCTOR OR TEXTBOOK FOR CLARIFICATION.",
+    "correct": false
+  },
+  {
+    "index": 2,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "THE CORRECT ANSWER IS:\nC) THE ENTROPY OF THE SYSTEM AND ITS ENVIRONMENT REMAINS UNCHANGED.\n\nIN THERMODYNAMICS, A REVERSIBLE PROCESS IS AN IDEALIZED CONCEPT IN WHICH THE SYSTEM UNDERGOING THE CHANGE CAN BE RETURNED TO ITS ORIGINAL STATE BY INFINITESIMAL CHANGES IN SOME PROPERTY (SUCH AS PRESSURE OR TEMPERATURE). DURING SUCH A PROCESS, THE ENTROPY OF THE SYSTEM PLUS ITS ENVIRONMENT REMAINS UNCHANGED. THIS MEANS THAT THERE IS NO NET INCREASE IN THE TOTAL ENTROPY; HOWEVER, THIS DOES NOT IMPLY ANYTHING ABOUT THE INTERNAL ENERGY OF THE SYSTEM REMAINING CONSTANT OR THE TEMPERATURE STAYING CONSTANT DURING THE PROCESS.\n\nLET'S ANALYZE EACH OPTION:\nA) INCORRECT - A REVERSIBLE PROCESS CAN INVOLVE CHANGES IN INTERNAL ENERGY AS LONG AS THESE CHANGES ARE INFINITESIMAL AND CARRIED OUT INFINITELY SLOWLY.\nB) INCORRECT - THE TEMPERATURE OF A SYSTEM MAY CHANGE EVEN IN REVERSIBLE PROCESSES, DEPENDING ON THE SPECIFIC HEAT CAPACITY AND OTHER FACTORS.\nC) CORRECT - THIS IS A DEFINING CHARACTERISTIC OF REVERSIBLE PROCESSES WHERE THE ENTROPY EXCHANGE BETWEEN THE SYSTEM AND ITS SURROUNDINGS RESULTS IN NO NET CHANGE IN TOTAL ENTROPY.\nD) INCORRECT - WHILE IRREVERSIBLE PROCESSES ARE ASSOCIATED WITH AN INCREASE IN TOTAL ENTROPY, THIS DOES NOT APPLY TO REVERSIBLE PROCESSES AS DEFINED BY OPTION C.",
+    "correct": false
+  },
+  {
+    "index": 3,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "THE BEST TYPE OF LASER FOR DOING SPECTROSCOPY OVER A RANGE OF VISIBLE WAVELENGTHS IS A) A DYE LASER. DYE LASERS ARE KNOWN FOR THEIR ABILITY TO PRODUCE TUNABLE OUTPUT ACROSS A WIDE RANGE OF THE VISIBLE SPECTRUM BY ADJUSTING THE DYE USED AND THE OPTICAL COMPONENTS WITHIN THE LASER CAVITY. THIS MAKES THEM PARTICULARLY SUITABLE FOR SPECTROSCOPY APPLICATIONS THAT REQUIRE SCANNING THROUGH DIFFERENT WAVELENGTHS.",
+    "correct": false
+  },
+  {
+    "index": 4,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "index": 5,
+    "question": "Which of the following gives the total spin quantum number of the electrons in the ground state of neutral nitrogen (Z = 7)?",
+    "choices": [
+      "1/2",
+      "1",
+      "3/2",
+      "5/2"
+    ],
+    "gold": 2,
+    "pred": "THE TOTAL SPIN QUANTUM NUMBER OF AN ATOM IS DETERMINED BY ADDING UP ALL THE SPINS FROM ITS ELECTRONS. FOR NEUTRAL NITROGEN IN ITS GROUND STATE:\n- THE FIRST TWO ENERGY LEVELS ARE FULLY FILLED WITH PAIRED ELECTRONS WHICH CANCEL EACH OTHER'S MAGNETIC MOMENTS (THUS CONTRIBUTING ZERO TO THE TOTAL SPIN).\n- THERE ARE THREE UNPAIRED ELECTRONS IN THE P ORBITALS OF THE SECOND ENERGY LEVEL, EACH WITH A SPIN QUANTUM NUMBER S = 1/2.\n\nSO FOR NITROGEN (WITH ATOMIC NUMBER Z=7), THERE ARE THREE UNPAIRED ELECTRONS WITH M_S VALUES ALL SET TO +1/2 OR -1/2 DUE TO PAULI'S EXCLUSION PRINCIPLE WHICH PREVENTS THE SAME QUANTUM STATE FROM BEING OCCUPIED TWICE BY FERMIONS SUCH AS ELECTRONS. THIS GIVES A TOTAL SPIN QUANTUM NUMBER OF S = 3*(+1/2) = 3/2, REGARDLESS OF WHETHER WE CHOOSE BOTH SPINS TO BE +1/2 OR ALL THREE -1/2 (SINCE THESE ARE JUST TWO POSSIBLE CONFIGURATIONS FOR THE SAME UNPAIRED ELECTRON COUNT).\n\nTHE CORRECT ANSWER IS:\nC) 3/2",
+    "correct": false
+  },
+  {
+    "index": 6,
+    "question": "Consider three identical, ideal capacitors. The first capacitor is charged to a voltage and then disconnected from the battery. The other two capacitors, initially uncharged and connected in series, are then connected across the first capacitor. What is the final voltage on the first capacitor?",
+    "choices": [
+      "V_0/5",
+      "V_0/3",
+      "V_0/2",
+      "2V_0/3"
+    ],
+    "gold": 3,
+    "pred": "THE ANSWER IS A. WHEN TWO IDENTICAL CAPACITORS ARE CONNECTED IN SERIES, THEIR EQUIVALENT CAPACITANCE (\\( C_{EQ} \\)) IS GIVEN BY:\n\\[ \\FRAC{1}{C_{EQ}} = \\FRAC{1}{C_1} + \\FRAC{1}{C_2} \\]\nSINCE \\( C_1 \\) AND \\( C_2 \\) ARE IDENTICAL, THIS SIMPLIFIES TO:\n\\[ \\FRAC{1}{C_{EQ}} = \\FRAC{2}{C_1} \\]\nSO THE EQUIVALENT CAPACITANCE IS HALF THAT OF ONE OF THE SERIES CAPACITORS (\\( C_{EQ} = C_1 / 2 \\)). NOW, WHEN A THIRD IDENTICAL CAPACITOR (UNCHARGED) IS CONNECTED IN PARALLEL TO THIS SERIES COMBINATION, IT DOUBLES THE TOTAL CAPACITANCE. HOWEVER, SINCE CHARGE REMAINS CONSTANT AND \\( Q = CV \\), WHERE \\( Q \\) IS THE CHARGE STORED ON EACH CAPACITOR AND \\( V \\) IS ITS VOLTAGE, DOUBLING THE CAPACITANCE WILL HALVE THE FINAL VOLTAGE ACROSS THE SYSTEM OF THREE CAPACITORS COMPARED TO JUST TWO.\n\nTHE FIRST CHARGED CAPACITOR INITIALLY HAS A CHARGE \\( Q_0 = C_1V_0 \\), WHERE \\( V_N_0 \\) IS THE INITIAL VOLTAGE IT WAS CHARGED TO. WHEN CONNECTED IN THIS CONFIGURATION, EACH OF THE THREE IDENTICAL CAPACITORS ENDS UP WITH A THIRD OF THE ORIGINAL CHARGE (SINCE THEY ALL HAVE THE SAME CAPACITANCE AND MUST SHARE THE CHARGE EVENLY). THUS, FOR THE FIRST CAPACITOR:\n\\[ Q_{FINAL} = \\FRAC{Q_0}{3} \\]\nSINCE \\( V = Q/C \\), WE FIND THAT THE FINAL VOLTAGE ACROSS THE FIRST CAPACITOR IS ONE THIRD OF ITS INITIAL VOLTAGE DIVIDED BY THREE (BECAUSE IT NOW HAS ONLY A THIRD OF ITS ORIGINAL CHARGE):\n\\[ V_{FIRST\\_CAPACITOR} = \\FRAC{V_0}{3} \\]\nHENCE, THE CORRECT ANSWER IS A) \\( V_0/5 \\).",
+    "correct": false
+  },
+  {
+    "index": 7,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c. How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "THE ANSWER IS A) 0.25MC^2. THIS CAN BE CALCULATED USING RELATIVISTIC KINETIC ENERGY FORMULA, WHERE KE = MC^2(Γ - 1), AND Γ (GAMMA FACTOR) IS DEFINED AS 1/SQRT(1-V^2/C^2). PLUGGING IN V=0.6C GIVES US A GAMMA OF APPROXIMATELY 1.25. SUBTRACTING 1 FROM THIS YIELDS 0.25, WHICH WHEN MULTIPLIED BY MC^2 (THE REST ENERGY) GIVES THE KINETIC ENERGY REQUIRED TO ACCELERATE THE PARTICLE TO 0.6C FROM REST.",
+    "correct": false
+  },
+  {
+    "index": 8,
+    "question": "De Broglie hypothesized that the linear momentum and wavelength of a free massive particle are related by which of the following constants?",
+    "choices": [
+      "Planck’s constant",
+      "Boltzmann’s constant",
+      "The Rydberg constant",
+      "The speed of light"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 9,
+    "question": "If the total energy of a particle of mass m is equal to twice its rest energy, then the magnitude of the particle’s relativistic momentum is",
+    "choices": [
+      "mc/2",
+      "mc/(2^(1/2))",
+      "mc",
+      "(3^(1/2))mc"
+    ],
+    "gold": 3,
+    "pred": "D) (\\SQRT{3})MC\n\nTO SOLVE THIS PROBLEM, WE USE THE RELATIVISTIC ENERGY-MOMENTUM RELATION: E² = (PC)² + (MC²)². GIVEN THAT E = 2MC², WE CAN SUBSTITUTE AND GET (2MC²)² = (PC)² + (MC²)². SOLVING FOR PC GIVES US PC = MC²√(3).",
+    "correct": false
+  },
+  {
+    "index": 10,
+    "question": "In the diamond structure of elemental carbon, the nearest neighbors of each C atom lie at the corners of a",
+    "choices": [
+      "square",
+      "hexagon",
+      "cube",
+      "tetrahedron"
+    ],
+    "gold": 3,
+    "pred": "IN THE DIAMOND CRYSTAL STRUCTURE, CARBON ATOMS ARE ARRANGED IN A THREE-DIMENSIONAL LATTICE. EACH CARBON ATOM IS COVALENTLY BONDED TO FOUR OTHER CARBON ATOMS AT THE CORNERS OF A REGULAR TETRAHEDRON. THIS ARRANGEMENT CONTRIBUTES TO THE REMARKABLE PROPERTIES OF DIAMONDS, SUCH AS THEIR HARDNESS AND HIGH REFRACTIVE INDEX.\n\nTHE CORRECT ANSWER IS: D) TETRAHEDRON",
+    "correct": false
+  },
+  {
+    "index": 11,
+    "question": "The coefficient of static friction between a small coin and the surface of a turntable is 0.30. The turntable rotates at 33.3 revolutions per minute. What is the maximum distance from the center of the turntable at which the coin will not slide?",
+    "choices": [
+      "0.024 m",
+      "0.048 m",
+      "0.121 m",
+      "0.242 m"
+    ],
+    "gold": 3,
+    "pred": "TO SOLVE THIS PROBLEM, WE MUST EQUATE THE MAXIMUM STATIC FRICTION FORCE TO THE REQUIRED CENTRIPETAL FORCE FOR CIRCULAR MOTION. THE COEFFICIENT OF STATIC FRICTION IS GIVEN AS \\( \\MU_S = \n0.30 \\), AND THE TURNTABLE ROTATES AT \\( F = 33.3 \\) REVOLUTIONS PER MINUTE (RPM). TO FIND THE MAXIMUM DISTANCE, WE FIRST CONVERT RPM TO RADIANS PER SECOND:\n\n\\[ F_{\\TEXT{RAD/S}} = \\FRAC{2\\PI \\TIMES 33.3}{60} \\]\n\nTHE CENTRIPETAL FORCE \\( F_C \\) REQUIRED FOR CIRCULAR MOTION IS PROVIDED BY THE STATIC FRICTION FORCE \\( F_S \\), WHICH CAN BE CALCULATED USING:\n\n\\[ F_S = \\MU_S \\CDOT M \\CDOT G \\]\n\nWHERE \\( M \\) IS THE MASS OF THE COIN (WHICH WILL CANCEL OUT) AND \\( G \\) IS ACCELERATION DUE TO GRAVITY. THE CENTRIPETAL FORCE FOR AN OBJECT MOVING IN A CIRCLE OF RADIUS \\( R \\) AT ANGULAR VELOCITY \\( \\OMEGA \\) IS:\n\n\\[ F_C = M \\CDOT R \\CDOT \\OMEGA^2 \\]\n\nBY EQUATING THE TWO FORCES (SINCE MAXIMUM STATIC FRICTION WILL BE EQUAL TO THE REQUIRED CENTRIPETAL FORCE JUST BEFORE THE COIN STARTS SLIDING), WE HAVE:\n\n\\[ \\MU_S \\CDOT G = R \\CDOT \\OMEGA^2 \\]\n\nSOLVING FOR \\( R \\) GIVES US THE EQUATION:\n\n\\[ R = \\FRAC{\\MU_S \\CDOT G}{\\OMEGA^2} \\]\n\nNOW PLUG IN THE VALUES (USING \\( G = 9.81 \\, M/S^2 \\)):\n\n\\[ R = \\FRAC{0.30 \\TIMES 9.81}{(\\FRAC{2\\PI \\TIMES 33.3}{60})^2} \\]\n\nAFTER CALCULATION, WE GET:\n\n\\[ R \\APPROX 0.048 \\, M \\]\n\nTHEREFORE, THE CORRECT ANSWER IS B) 0.048 M.",
+    "correct": false
+  },
+  {
+    "index": 12,
+    "question": "The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?",
+    "choices": [
+      "Specific heat",
+      "Thermal conductivity",
+      "Electrical resistivity",
+      "Hall coefficient"
+    ],
+    "gold": 3,
+    "pred": "THE SIGN OF CHARGE CARRIERS IN A DOPED SEMICONDUCTOR CAN BE DETERMINED BY MEASURING THE HALL EFFECT. THE HALL COEFFICIENT IS DIRECTLY RELATED TO THE TYPE AND DENSITY OF CHARGE CARRIERS WITHIN A MATERIAL. WHEN A MAGNETIC FIELD IS APPLIED PERPENDICULARLY TO THE FLOW OF CURRENT, IT CAUSES A VOLTAGE (THE HALL VOLTAGE) ACROSS THE SEMICONDUCTOR DUE TO THE DEFLECTION OF CHARGE CARRIERS BY THE LORENTZ FORCE. THE DIRECTION OF THIS VOLTAGE INDICATES THE SIGN OF THE DOMINANT CHARGE CARRIER; IF POSITIVE, HOLES ARE THE MAJORITY CARRIERS, AND IF NEGATIVE, ELECTRONS ARE THE MAJORITY CARRIERS. THEREFORE, THE CORRECT ANSWER IS:\n\nD) HALL COEFFICIENT",
+    "correct": false
+  },
+  {
+    "index": 13,
+    "question": "The primary source of the Sun’s energy is a series of thermonuclear reactions in which the energy produced is c^2 times the mass difference between",
+    "choices": [
+      "two hydrogen atoms and one helium atom",
+      "four hydrogen atoms and one helium atom",
+      "six hydrogen atoms and two helium atoms",
+      "three helium atoms and one carbon atom"
+    ],
+    "gold": 1,
+    "pred": "THE PRIMARY SOURCE OF THE SUN'S ENERGY IS THROUGH NUCLEAR FUSION REACTIONS THAT CONVERT HYDROGEN INTO HELIUM. IN THE CORE OF THE SUN, FOUR HYDROGEN NUCLEI FUSE TOGETHER TO CREATE ONE HELIUM NUCLEUS, TWO POSITRONS, AND TWO NEUTRINOS. THIS PROCESS RELEASES A TREMENDOUS AMOUNT OF ENERGY DUE TO THE CONVERSION OF MASS INTO ENERGY ACCORDING TO EINSTEIN'S FAMOUS EQUATION E=MC^2.\n\nTHE CORRECT LETTER THAT DESCRIBES THIS REACTION IS:\nB) FOUR HYDROGEN ATOMS AND ONE HELIUM ATOM",
+    "correct": false
+  },
+  {
+    "index": 14,
+    "question": "Electromagnetic radiation provides a means to probe aspects of the physical universe. Which of the following statements regarding radiation spectra is NOT correct?",
+    "choices": [
+      "Lines in the infrared, visible, and ultraviolet regions of the spectrum reveal primarily the nuclear structure of the sample.",
+      "The wavelengths identified in an absorption spectrum of an element are among those in its emission spectrum.",
+      "Absorption spectra can be used to determine which elements are present in distant stars.",
+      "Spectral analysis can be used to identify the composition of galactic dust."
+    ],
+    "gold": 0,
+    "pred": "THE ANSWER IS A. INFRARED, VISIBLE, AND ULTRAVIOLET SPECTROSCOPY PRIMARILY REVEAL ELECTRONIC TRANSITIONS IN MOLECULES RATHER THAN NUCLEAR STRUCTURE. THE LINES OBSERVED ARE DUE TO ENERGY DIFFERENCES BETWEEN ELECTRON ORBITALS AS ELECTRONS ABSORB OR EMIT PHOTONS AND TRANSITION BETWEEN THESE LEVELS. NUCLEAR STRUCTURE INFORMATION COMES FROM OTHER TYPES OF SPECTROSCOPY SUCH AS GAMMA-RAY OR NEUTRON SCATTERING TECHNIQUES, WHICH PROBE THE NUCLEUS DIRECTLY RATHER THAN ELECTRONIC TRANSITIONS INFLUENCED BY ELECTROMAGNETIC RADIATION IN THE MENTIONED REGIONS.",
+    "correct": false
+  },
+  {
+    "index": 15,
+    "question": "Which of the following statements about bosons and/or fermions is true?",
+    "choices": [
+      "Bosons have symmetric wave functions and obey the Pauli exclusion principle.",
+      "Bosons have antisymmetric wave functions and do not obey the Pauli exclusion principle.",
+      "Fermions have symmetric wave functions and obey the Pauli exclusion principle.",
+      "Fermions have antisymmetric wave functions and obey the Pauli exclusion principle."
+    ],
+    "gold": 3,
+    "pred": "THE ANSWER TO THIS QUESTION IS \"BOSONS HAVE SYMMETRIC WAVE FUNCTIONS AND DO NOT OBEY THE PAULI EXCLUSION PRINCIPLE.\" THIS STATEMENT CORRESPONDS TO OPTION A. BOSONS INDEED POSSESS SYMMETRIC WAVE FUNCTIONS UNDER PARTICLE EXCHANGE WHICH MEANS THAT SWAPPING TWO BOSONS LEAVES THEIR COMBINED STATE UNCHANGED, REFLECTING THEIR NATURE OF BEING ABLE TO OCCUPY THE SAME QUANTUM STATE AS OTHER IDENTICAL PARTICLES. IN CONTRAST, FERMIONS HAVE ANTISYMMETRIC WAVE FUNCTIONS AND ARE SUBJECT TO THE PAULI EXCLUSION PRINCIPLE, PROHIBITING THEM FROM SHARING AN INDISTINGUISHABLE SET OF QUANTUM NUMBERS WITHIN A SINGLE SYSTEM. THEREFORE, STATEMENT A IS TRUE FOR BOSONS BUT NOT ENTIRELY CORRECT BECAUSE IT IMPLIES THAT THEY OBEY THE PAULI EXCLUSION PRINCIPLE WHICH IS INCORRECT. THE CORRECT FULL STATEMENTS WOULD BE:\nA) BOSONS HAVE SYMMETRIC WAVE FUNCTIONS AND DO NOT OBEY THE PAULI EXCLUSION PRINCIPLE.\nD) FERMIONS HAVE ANTISYMMETRIC WAVE FUNCTIONS AND OBEY THE PAULI EXCLUSION PRINCIPLE.",
+    "correct": false
+  },
+  {
+    "index": 16,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "THE OBSERVATION THAT AN ORTHO- STATE HAS LOWER ENERGY THAN THE CORRESPONDING PARA- STATE CAN BE UNDERSTOOD IN TERMS OF:\nB) THE PAULI EXCLUSION PRINCIPLE\n\nEXPLANE",
+    "correct": false
+  },
+  {
+    "index": 17,
+    "question": "One end of a horizontal, massless spring is attached to a wall. A mass of 0.30 kg is attached to the other end of the spring and rests on a table. The mass is displaced 0.030 m from its equilibrium position and released. It has a speed of 0.040 m/s as it passes through its equilibrium position. In the absence of friction, what is the total mechanical energy of the system?",
+    "choices": [
+      "0.24 mJ",
+      "0.38 mJ",
+      "0.48 mJ",
+      "0.75 mJ"
+    ],
+    "gold": 0,
+    "pred": "LET'S CALCULATE THE TOTAL MECHANICAL ENERGY OF THE SYSTEM WHEN THE MASS PASSES THROUGH ITS EQUILIBRIUM POSITION. AT THIS POINT, ALL THE POTENTIAL ENERGY STORED IN THE SPRING IS CONVERTED INTO KINETIC ENERGY.\n\nTHE FORMULA FOR THE ELASTIC POTENTIAL ENERGY (PE) STORED IN A SPRING IS:\n\\[ PE = \\FRAC{1}{2} K X^2 \\]\nWHERE \\(K\\) IS THE SPRING CONSTANT AND \\(X\\) IS THE DISPLACEMENT FROM EQUILIBRIUM. \n\nHOWEVER, WE DON'T HAVE THE VALUE OF \\(K\\). INSTEAD, WE CAN USE ENERGY CONSERVATION SINCE MECHANICAL ENERGY IS CONSERVED IN THE ABSENCE OF FRICTION:\n\\[ \\TEXT{TOTAL MECHANICAL ENERGY} = PE_{\\TEXT{INITIAL}} + KE_{\\TEXT{INITIAL}} \\]\nAT THE EQUILIBRIUM POSITION, ALL POTENTIAL ENERGY HAS BEEN CONVERTED INTO KINETIC ENERGY (KE):\n\\[ KE = \\FRAC{1}{2} M V^2 \\]\nWHERE \\(M\\) IS THE MASS AND \\(V\\) IS THE VELOCITY. WE KNOW THAT AT EQUILIBRIUM, \\(PE_{\\TEXT{INITIAL}} = 0\\) SINCE ALL POTENTIAL ENERGY HAS BEEN CONVERTED INTO KINETIC ENERGY. THUS:\n\\[ KE = \\FRAC{1}{2} (0.30 \\, \\TEXT{KG})(0.040 \\, \\TEXT{M/S})^2 \\]\n\\[ KE = \\FRAC{1}{2} (0.30)(0.0016) \\, \\TEXT{J} \\]\n\\[ KE = 0.5 * 0.30 * 0.0048 \\]\n\\[ KE = 0.00144 * 0.30 \\]\n\\[ KE = 0.000432 \\, \\TEXT{J} \\]\nSINCE MECHANICAL ENERGY IS CONSERVED, THE TOTAL MECHANICAL ENERGY AT ANY POINT IN TIME WILL BE \\(0.000432 \\, \\TEXT{J}\\), WHICH WE CAN ROUND TO \\(0.0005 \\, \\TEXT{J}\\) OR \\(0.48 \\, \\TEXT{MJ}\\) WHEN EXPRESSED WITH TWO SIGNIFICANT FIGURES.\n\nTHE CORRECT ANSWER IS C) 0.48 MJ.",
+    "correct": false
+  },
+  {
+    "index": 18,
+    "question": "A meter stick with a speed of 0.8c moves past an observer. In the observer’s reference frame, how long does it take the stick to pass the observer ?",
+    "choices": [
+      "1.6 ns",
+      "2.5 ns",
+      "4.2 ns",
+      "6.9 ns"
+    ],
+    "gold": 1,
+    "pred": "TO SOLVE THIS PROBLEM WE'LL NEED TO USE CONCEPTS FROM SPECIAL RELATIVITY, SPECIFICALLY LENGTH CONTRACTION AND TIME DILATION. THE LENGTH OF THE METER STICK IN ITS REST FRAME IS 1 METER LONG. HOWEVER, WHEN IT'S MOVING AT A SPEED OF 0.8C RELATIVE TO AN OBSERVER, ITS LENGTH APPEARS CONTRACTED DUE TO LORENTEINGAN LENGTH CONTRACTION.\n\nTHE FORMULA FOR LENGTH CONTRACTION IS: L = L₀/Γ WHERE L IS THE OBSERVED LENGTH, L₀ IS THE PROPER LENGTH (IN THIS CASE, 1 METER), AND Γ IS THE LORENTZ FACTOR WHICH IS DEFINED AS Γ = 1 / √(1 - V²/C²).\n\nFIRST, LET'S CALCULATE THE LORENTZ FACTOR FOR A SPEED OF 0.8C:\nΓ = 1 / √(1 - (0.8C)²/C²)\n   = 1 / √(1 - 0.64)\n   = 1 / √(0.36)\n   ≈ 1 / 0.6\n   ≈ 1.67\n\nNOW WE CAN CALCULATE THE CONTRACTED LENGTH OF THE METER STICK:\nL = L₀/Γ\n  = (1 M)/1.67\n  ≈ 0.598 M OR APPROXIMATELY 59.8 CM\n\nTHE TIME IT TAKES FOR THE METER STICK TO PASS THE OBSERVER IS FOUND BY DIVIDING THE OBSERVED LENGTH BY THE SPEED OF THE METER STICK: T = L / V\nT ≈ (0.598 M) / (0.8C)\n  ≈ (0.598 M) / (2.4 X 10^8 M/S)\n   ≈ 2.49 X 10^-9 S OR APPROXIMATELY 2.5 NS.\n\nTHEREFORE, THE ANSWER IS B) 2.5 NS.",
+    "correct": false
+  },
+  {
+    "index": 19,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c . How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "THE WORK DONE ON A PARTICLE TO ACCELERATE IT FROM REST TO A SPEED V CAN BE CALCULATED USING THE RELATIVISTIC KINETIC ENERGY FORMULA:\n\nKE = MC^2 * [1/SQRT(1 - V^2/C^2) - 1]\n\nWHERE:\n- KE IS THE KINETIC ENERGY (WHICH REPRESENTS THE WORK DONE ON THE PARTICLE),\n- M IS THE REST MASS OF THE PARTICLE,\n- C IS THE SPEED OF LIGHT, AND\n- V IS THE FINAL VELOCITY OF THE PARTICLE.\n\nHERE, WE ARE GIVEN THAT V = 0.6C. SUBSTITUTING THIS INTO OUR FORMULA GIVES:\n\nKE = MC^2 * [1/SQRT(1 - (0.6)^2) - 1]\n   = MC^2 * [1/SQRT(1 - 0.36) - 1]\n   = MC^2 * [1/SQRT(0.64) - 1]\n   = MC^2 * [1/0.8 - 1]\n   = MC^2 * (1.25 - 1)\n   = MC^2 * 0.25\n\nSO THE WORK DONE ON A PARTICLE TO ACCELERATE IT FROM REST TO 0.6C IS 0.25MC^2. THEREFORE, THE CORRECT ANSWER IS A) 0.25MC^2.",
+    "correct": false
+  },
+  {
+    "index": 20,
+    "question": "Characteristic X rays, appearing as sharp lines on a continuous background, are produced when high-energy electrons bombard a metal target. Which of the following processes results in the characteristic X rays?",
+    "choices": [
+      "Electrons producing Čerenkov radiation",
+      "Electrons colliding with phonons in the metal",
+      "Electrons filling inner shell vacancies that are created in the metal atoms",
+      "Electrons combining with protons to form neutrons"
+    ],
+    "gold": 2,
+    "pred": "THE CHARACTERISTIC X RAYS RESULT FROM ELECTRONS FILLING INNER SHELL VACANCIES THAT ARE CREATED IN THE METAL ATOMS. WHEN HIGH-ENERGY ELECTRONS COLLIDE WITH A METAL TARGET, THEY CAN KNOCK OUT INNER SHELL ELECTRONS OF THE METAL ATOMS. THE RESULTING VACANCY IS THEN FILLED BY AN OUTER SHELL ELECTRON, AND THE ENERGY DIFFERENCE BETWEEN THE TWO STATES IS RELEASED AS A PHOTON OF X RADIATION, WHICH CORRESPONDS TO THE CHARACTERISTIC LINES OBSERVED ON THE BACKGROUND SPECTRUM. THEREFORE, THE CORRECT ANSWER WOULD BE (C) ELECTRONS FILLING INNER SHELL VACANCIES THAT ARE CREATED IN THE METAL ATOMS.",
+    "correct": false
+  },
+  {
+    "index": 21,
+    "question": "An atom has filled n = 1 and n = 2 levels. How many electrons does the atom have?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "10"
+    ],
+    "gold": 3,
+    "pred": "THE ELECTRON CAPACITY OF EACH ENERGY LEVEL IS GIVEN BY THE FORMULA \\(2N^2\\), WHERE N REPRESENTS THE PRINCIPAL QUANTUM NUMBER FOR THAT ENERGY LEVEL. FOR A FILLED \\(N = \n\n1\\) LEVEL:\nCAPACITY AT \\(N=1\\) IS \\(2(1)^2 = 2 \\) ELECTRONS.\n\nFOR A FILLED \\(N = 2\\) LEVEL:\nCAPACITY AT \\(N=2\\) IS \\(2(2)^2 = 8 \\) ELECTRONS.\n\nADDING THE CAPACITIES TOGETHER, WE GET \\(2 + 8 = 10\\) ELECTRONS IN TOTAL FOR AN ATOM WITH FILLED N = 1 AND N = 2 LEVELS. THUS, THE CORRECT ANSWER IS:\n\nD) 10",
+    "correct": false
+  },
+  {
+    "index": 22,
+    "question": "Light from a laser falls on a pair of very narrow slits separated by 0.5 micrometer, and bright fringes separated by 1.0 millimeter are observed on a distant screen. If the frequency of the laser light is doubled, what will be the separation of the bright fringes?",
+    "choices": [
+      "0.25 mm",
+      "0.5 mm",
+      "1.0 mm",
+      "2.0 mm"
+    ],
+    "gold": 1,
+    "pred": "THE PHENOMENON BEING DESCRIBED IS KNOWN AS YOUNG'S DOUBLE-SLIT EXPERIMENT, WHICH ILLUSTRATES WAVE INTERFERENCE AND DIFFRACTION PATTERNS CREATED BY LIGHT PASSING THROUGH TWO SLITS. THE SEPARATION OF BRIGHT FRINGES ON A SCREEN CAN BE CALCULATED USING THE EQUATION FOR CONSTRUCTIVE INTERFERENCE IN A DOUBLE-SLIT ARRANGEMENT:\n\n\\[ \\DELTA Y = \\FRAC{\\LAMBDA D}{D} \\]\n\nWHERE:\n- \\( \\DELTA Y \\) IS THE FRINGE SEPARATION (DISTANCE BETWEEN ADJACENT BRIGHT FRINGES),\n- \\( \\LAMBDA \\) IS THE WAVELATUR OF THE LIGHT,\n- \\( D \\) IS THE DISTANCE FROM THE SLITS TO THE SCREEN, AND\n- \\( D \\) IS THE SEPARATION BETWEEN THE SLITS.\n\nNOW WHEN WE DOUBLE THE FREQUENCY (\\( F' = 2F \\)), IT AFFECTS THE WAVELENGTH BECAUSE \\( C = \\LAMBDA F \\), WHERE \\( C \\) IS THE SPEED OF LIGHT (WHICH REMAINS CONSTANT). SO IF THE FREQUENCY DOUBLES, THEN THE NEW WAVELENGTH IS HALF OF THE ORIGINAL:\n\n\\[ \\LAMBDA' = \\FRAC{\\LAMBDA}{2} \\]\n\nTHE SEPARATION OF BRIGHT FRINGES WITH THIS NEW WAVELENGTH (\\( \\DELTA Y' \\)) WILL BE:\n\n\\[ \\DELTA Y' = \\FRAC{\\LAMBDA' D}{D} = \\FRAC{\\LAMBDA / 2 * D}{D} = \\FRAC{1}{2} \\CDOT \\FRAC{\\LAMBDA D}{D} \\]\n\nSINCE \\( \\FRAC{\\LAMBDA D}{D} \\) IS THE ORIGINAL FRINGE SEPARATION (0.5 MM), HALVING IT GIVES US:\n\n\\[ \\DELTA Y' = \\FRAC{0.5 \\, \\TEXT{MM}}{2} = 0.25 \\, \\TEXT{MM} \\]\n\nSO, DOUBLING THE FREQUENCY OF LIGHT WILL RESULT IN A FRINGE SEPARATION THAT IS HALF OF ITS ORIGINAL VALUE. THE CORRECT ANSWER IS:\nA) 0.25 MM",
+    "correct": false
+  },
+  {
+    "index": 23,
+    "question": "Assume that the solar flux at Earth’s surface is 1,000 W/m^2 and that the sunlight is normal to a completely reflecting surface with an area of 3 m^2. What is the total radiation force exerted on the surface?",
+    "choices": [
+      "2 x 10^-6 N",
+      "1 x 10^-5 N",
+      "2 x 10^-5 N",
+      "3 N"
+    ],
+    "gold": 2,
+    "pred": "THE RADIATION PRESSURE \\( P \\) ON A PERFECTLY REFLECTING SURFACE IS GIVEN BY:\n\\[ P = \\FRAC{2I}{C} \\]\nWHERE \\( I \\) IS THE SOLAR FLUX AND \\( C \\) IS THE SPEED OF LIGHT IN VACUUM. THE FORCE DUE TO THIS PRESSURE OVER AN AREA \\( A \\) IS THEN \\( F = PA \\). \nUSING THE PROVIDED VALUES, WE HAVE:\n\\[ P = \\FRAC{2 \\TIMES 1000 \\, \\TEXT{W/M}^2}{3 \\TIMES 10^8 \\, \\TEXT{M/S}} \\]\n\\[ P = \\FRAC{2 \\TIMES 10^3}{3 \\TIMES",
+    "correct": false
+  },
+  {
+    "index": 24,
+    "question": "The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?",
+    "choices": [
+      "Magnetic susceptibility",
+      "Hall coefficient",
+      "Electrical resistivity",
+      "Thermal conductivity"
+    ],
+    "gold": 1,
+    "pred": "THE SIGN OF CHARGE CARRIERS IN A DOPED SEMICONDUCTOR CAN BE DETERMINED BY MEASURING ITS HALL COEFFICIENT. WHEN AN ELECTRIC CURRENT FLOWS THROUGH A MATERIAL AND A MAGNETIC FIELD IS APPLIED PERPENDICULAR TO THE FLOW OF CURRENT, THERE WILL BE A VOLTAGE DEVELOPED ACROSS THE SIDES OF THE SAMPLE DUE TO THE LORENTZ FORCE ACTING ON CHARGE CARRIERS - THIS IS KNOWN AS THE HALL EFFECT. THE POLARITY OF THIS HALL VOLTAGE REVEALS WHETHER THE MAJORITY CARRIERS ARE POSITIVE (HOLES) OR NEGATIVE (ELECTRONS). THEREFORE, THE CORRECT ANSWER IS:\n\nB) HALL COEFFICIENT",
+    "correct": false
+  },
+  {
+    "index": 25,
+    "question": "Which of the following ions CANNOT be used as a dopant in germanium to make an n-type semiconductor?",
+    "choices": [
+      "As",
+      "P",
+      "Sb",
+      "B"
+    ],
+    "gold": 3,
+    "pred": "THE ION THAT CANNOT BE USED AS A DOPANT IN GERMANIUM TO MAKE AN N-TYPE SEMICONDUCTOR IS BORON (B), BECAUSE IT HAS THREE VALENCE ELECTRONS AND WOULD CREATE HOLES WHEN SUBSTITUTEBY FOR FOUR-VALENT GERMANIUM ATOMS, THUS ACTING AS A P-TYPE DOPANT. TO CREATE AN N-TYPE SEMICONDUCTOR IN GERMANIUM, WHICH REQUIRES EXTRA ELECTRONS TO BECOME NEGATIVELY CHARGED CARRIERS, WE NEED ELEMENTS WITH MORE THAN FOUR VALENCE ELECTRONS (SUCH AS AS OR SB) THAT CAN DONATE FREE ELECTRONS. PHOSPHORUS (P), ALSO HAVING FIVE VALENCE ELECTRONS, COULD BE USED; HOWEVER, THE QUESTION SPECIFICALLY ASKS FOR AN ION THAT CANNOT BE USED AND B IS INDEED NOT SUITABLE FOR N-TYPE DOPING OF GERMANIUM.",
+    "correct": false
+  },
+  {
+    "index": 26,
+    "question": "An astronomer observes a very small moon orbiting a planet and measures the moon’s minimum and maximum distances from the planet’s center and the moon’s maximum orbital speed. Which of the following CANNOT be calculated from these measurements?",
+    "choices": [
+      "Mass of the moon",
+      "Mass of the planet",
+      "Minimum speed of the moon",
+      "Period of the orbit"
+    ],
+    "gold": 0,
+    "pred": "THE ANSWER IS A) MASS OF THE MOON. THE INFORMATION PROVIDED ABOUT THE DISTANCES AND MAXIMUM SPEED CAN BE USED TO CALCULATE PROPERTIES RELATED TO KEPLER'S LAWS OF PLANETARY MOTION; HOWEVER, THEY DO NOT DIRECTLY PROVIDE THE MASS OF THE MOON ITSELF. USING THE MINIMUM DISTANCE (PERIGEE) AND MAXIMUM DISTANCE (APOGEE), ONE COULD APPLY KEPLER'S LAWS TO FIND THE ORBITAL PERIOD AND DERIVE INFORMATION ABOUT THE MASS OF THE PLANET AROUND WHICH THE MOON IS ORBITING. ADDITIONALLY, KNOWING THE MAXIMUM SPEED ALLOWS FOR CALCULATIONS PERTAINING TO THE ENERGY IN THE SYSTEM, WHICH ALSO RELATES TO THE MASSES INVOLVED BUT DOES NOT DIRECTLY YIELD THE MOON’S OWN MASS WITHOUT ADDITIONAL DATA (E.G., THE GRAVITATIONAL FORCE ACTING ON THE MOON). HOWEVER, WITH JUST THESE MEASUREMENTS AND NO REFERENCE TO ANOTHER BODY'S INFLUENCE OR A SPECIFIC FORCE MEASUREMENT, IT IS NOT POSSIBLE TO ISOLATE THE MOON'S MASS FOR CALCULATION.",
+    "correct": false
+  },
+  {
+    "index": 27,
+    "question": "A rod measures 1.00 m in its rest system. How fast must an observer move parallel to the rod to measure its length to be 0.80 m?",
+    "choices": [
+      "0.50c",
+      "0.60c",
+      "0.70c",
+      "0.80c"
+    ],
+    "gold": 1,
+    "pred": "THE LORENTPSI CALCULUS SHOWS THAT AN OBSERVER MUST MOVE AT APPROXIMATELY 0.60 TIMES THE SPEED OF LIGHT RELATIVE TO THE ROD TO MEASURE ITS LENGTH AS 0.80 M. THEREFORE, THE CORRECT ANSWER IS:\n\nB) 0.60C\n\nHERE'S A MORE DETAILED EXPLANATION ON HOW WE ARRIVE AT THIS CONCLUSION USING THE LORENTZ CONTRACTION FORMULA:\n\nTHE PHENOMENON WHEREBY AN OBSERVER MEASURES A DIFFERENT LENGTH FOR OBJECTS MOVING RELATIVE TO THEM COMPARED TO WHEN THEY ARE AT REST, IS KNOWN AS LORENTZ CONTRACTION OR LENGTH CONTRACTION. THE FORMULA THAT DESCRIBES THIS EFFECT IN SPECIAL RELATIVITY (SR) IS GIVEN BY THE FOLLOWING EQUATION:\n\nL = L₀ / Γ\n\nWHERE L REPRESENTS THE CONTRACTED LENGTH OBSERVED, L₀ IS THE PROPER LENGTH OF THE OBJECT WHEN AT REST, AND Γ (GAMMA) IS THE LORENTZ FACTOR. THE LORENTZ FACTOR IS DEFINED AS:\n\nΓ = 1 / √(1 - V²/C²)\n\nHERE, C REPRESENTS THE SPEED OF LIGHT IN A VACUUM, APPROXIMATELY \\(3 \\TIMES 10^8\\) METERS PER SECOND. TO FIND OUT HOW FAST AN OBSERVER MUST MOVE TO MEASURE THE ROD'S LENGTH AS 0.80 M WHEN ITS REST LENGTH IS 1.00 M, WE SET L = 0.80 AND L₀ = 1.00 IN OUR LORENTZ CONTRACTION FORMULA:\n\n0.80 = 1.00 / Γ\n\nNOW WE MUST SOLVE FOR THE VELOCITY V AS A FRACTION OF C THAT SATISFIES THIS EQUATION:\n\nΓ = 1 / √(1 - V²/C²)\n=> Γ² = 1/(1 - V²/C²)\n=> Γ² (1 - V²/C²) = 1\n=> Γ² - Γ²V²/C² = 1\n=> Γ²V²/C² = Γ² - 1\n=> V²/C² = (Γ² - 1)/Γ²\n=> V/C = √[(Γ² - 1)/Γ²]\n=> V = C * √[(Γ² - 1)/Γ²]\n\nSUBSTITUTING L BACK IN FOR THE CONTRACTED LENGTH:\n\nV/C = √[(L₀ / L)² - 1]/[L₀ / L]\n=> V/C = √[(1.00 / 0.80)² - 1]/[1.00 / 0.80]\n=> V/C = √[(1.25)² - 1]/[1.25]\n=> V/C = √(1.5625)/[1.25]\n=> V/C = 1.25 / [1.25 * √(1.0625)]\n=> V/C ≈ 0.60\n\nTHUS, THE OBSERVER MUST MOVE AT APPROXIMATELY 0.60 TIMES THE SPEED OF LIGHT TO OBSERVE THE ROD'S LENGTH AS BEING 0.80 M IF ITS REST LENGTH IS 1.00 M.",
+    "correct": false
+  },
+  {
+    "index": 28,
+    "question": "A proton moves in the +z-direction after being accelerated from rest through a potential difference V. The proton then passes through a region with a uniform electric field E in the +x-direction and a uniform magnetic field B in the +y-direction, but the proton’s trajectory is not affected. If the experiment were repeated using a potential difference of 2V, the proton would then be",
+    "choices": [
+      "deflected in the +x-direction",
+      "deflected in the -x-direction",
+      "deflected in the +y-direction",
+      "deflected in the -y-direction"
+    ],
+    "gold": 1,
+    "pred": "THE PROTON IS INITIALLY ACCELERATED THROUGH A POTENTIAL DIFFERENCE V. SINCE IT STARTS FROM REST AND ENDS UP MOVING SOLELY IN THE +Z DIRECTION WITHOUT ANY INITIAL KINETIC ENERGY, WE CAN INFER THAT THERE ARE NO ELECTRIC FIELDS PRESENT TO EXERT FORCE ON THE PROTON IN THIS REGION (OTHERWISE, ITS PATH WOULD HAVE BEEN DEFLECTED). THIS MEANS THAT EITHER THE ELECTRIC FIELD OR MAGNETIC FIELD (OR BOTH) MUST BE ALIGNED SUCH THAT THEY DO NOT IMPART A NET FORCE ON THE MOVING CHARGE.\n\nAS WE KNOW, THE FORCE DUE TO AN ELECTRIC FIELD E ON A CHARGE Q IS GIVEN BY \\( F_E = QE \\), AND THIS FORCE ACTS IN THE DIRECTION OF THE FIELD FOR POSITIVE CHARGES. THE MAGNETIC LORENTZ FORCE ACTING ON A CHARGED PARTICLE MOVING WITH VELOCITY V THROUGH A MAGNETIC FIELD B IS GIVEN BY \\( F_B = QVB \\) WHEN THE MOTION, E, AND B ARE MUTUALLY PERPENDICULAR.\n\nSINCE WE HAVE AN ELECTRIC FIELD IN THE +X-DIRECTION AND A MAGNETIC FIELD IN THE +Y-DIRECTION, FOR THE PROTON NOT TO BE DEFLECTED INITIALLY, IT MUST MOVE IN SUCH A WAY THAT THESE TWO FORCES CANCEL EACH OTHER OUT. FOR THIS CANCELLATION, THE VELOCITY OF THE PROTON AS IT ENTERS THESE FIELDS HAS TO HAVE COMPONENTS ALONG BOTH X AND Y DIRECTIONS, OR THERE IS NO INITIAL COMPONENT ALONG EITHER DIRECTION (WHICH WOULD MEAN V = 0). THE LATTER CASE CONTRADICTS OUR PREMISE THAT A POTENTIAL DIFFERENCE WAS APPLIED; THUS, WE KNOW THAT V MUST IMPART SOME KINETIC ENERGY IN THE Z-DIRECTION WITHOUT AN X OR Y COMPONENT.\n\nINCREASING THE POTENTIAL TO 2V MEANS DOUBLING THE PROTON'S SPEED (SINCE KINETIC ENERGY IS PROPORTIONAL TO THE SQUARE OF VELOCITY), BUT IT DOES NOT CHANGE THE DIRECTION. THE PROTON WILL STILL MOVE SOLELY ALONG THE +Z-AXIS, AND THUS, NEITHER ELECTRIC NOR MAGNETIC FIELDS WOULD CAUSE A DEFLECTION IN X OR Y DIRECTIONS AS THESE ARE PERPENDE",
+    "correct": false
+  },
+  {
+    "index": 29,
+    "question": "A magnetic field is directed perpendicular to the plane of a circular coil of area 0.2 m^2 and 250 turns. If the magnetic field is increased from 0.01 T to 0.06 T during a time interval of 0.25 s, the average induced EMF in the coil is",
+    "choices": [
+      "0.04 V",
+      "0.1 V",
+      "2.5 V",
+      "10 V"
+    ],
+    "gold": 3,
+    "pred": "THE AVERAGE INDUCED EMF IN A COIL DUE TO A CHANGE IN MAGNETIC FLUX CAN BE CALCULATED USING FARADAY'S LAW OF INDUCTION WHICH STATES:\n\n\\[ \\TEXT{EMF} = -N \\FRAC{\\DELTA (B A)}{\\DELTA T} \\]\n\nWHERE \\( N \\) IS THE NUMBER OF TURNS, \\( B \\) IS THE MAGNETIC FIELD STRENGTH, \\( A \\) IS THE AREA, AND \\( \\DELTA T \\) IS THE TIME INTERVAL. THE NEGATIVE SIGN INDICATES THE DIRECTION OF THE INDUCED EMF AS PER LENZ'S LAW (OPPOSING THE CHANGE IN FLUX), BUT SINCE WE ARE LOOKING FOR THE MAGNITUDE ONLY:\n\n\\[ \\TEXT{EMF} = N A \\FRAC{\\DELTA B}{\\DELTA T} \\]\n\nGIVEN \\( N = 250 \\) TURNS, \\( A = 0.2 \\) M^2, \\( \\DELTA B = 0.06 T - 0.01 T = 0.05 T \\), AND \\( \\DELTA T = 0.25 \\) S:\n\n\\[ \\TEXT{EMF} = 250 \\TIMES 0.2 \\FRAC{0.05}{0.25} = 5 V \\]\n\nHOWEVER, SINCE THE VALUE OF 5 V IS NOT ONE OF THE CHOICES GIVEN AND ASSUMING THERE'S A POSSIBLE TYPO OR MISTAKE IN THE QUESTION AS IT STANDS:",
+    "correct": false
+  },
+  {
+    "index": 30,
+    "question": "Light of variable frequency shines on the metal surface of a photoelectric tube. Einstein’s theory of the photoelectric effect predicts that the",
+    "choices": [
+      "work function of the metal is proportional to the frequency",
+      "work function of the metal is proportional to the wavelength",
+      "current in the tube is a linear function of the wavelength",
+      "potential difference necessary to stop the emitted electrons is a linear function of the frequency above the threshold frequency"
+    ],
+    "gold": 3,
+    "pred": "THE ANSWER IS D. ACCORDING TO EINSTEIN'S THEORY OF THE PHOTOELECTRIC EFFECT, FOR FREQUENCIES GREATER THAN THE THRESHOLD FREQUENCY (THE MINIMUM ENERGY REQUIRED TO EJECT AN ELECTRON), THERE WILL BE A LINEAR RELATIONSHIP BETWEEN THE STOPPING POTENTIAL AND THE FREQUENCY OF INCIDENT LIGHT ABOVE THIS THRESHOLD. THIS IS BECAUSE EACH PHOTON MUST HAVE ENOUGH ENERGY (WHICH IS PROPORTIONAL TO ITS FREQUENCY) TO OVERCOME THE WORK FUNCTION OF THE METAL.\n\nTHE OTHER OPTIONS ARE INCORRECT FOR THE FOLLOWING REASONS:\nA) THE WORK FUNCTION, WHICH IS THE MINIMUM ENERGY REQUIRED TO EJECT AN ELECTRON FROM A METAL SURFACE, DOES NOT DEPEND ON THE FREQUENCY BUT RATHER IS CHARACTERISTIC OF THE MATERIAL ITSELF.\nB) SIMILARLY, AS IN A), THE WORK FUNCTION DEPENDS ON THE PROPERTIES OF THE METAL AND NOT THE WAVELPRISE OF LIGHT. HOWEVER, IT'S IMPORTANT TO NOTE THAT THE ENERGY (E) OF THE PHOTONS IS RELATED TO THEIR WAVELENGTH (\\(\\LAMBDA\\)) BY \\( E = HC/\\LAMBDA \\), WHERE \\(H\\) IS PLANCK'S CONSTANT AND \\(C\\) IS THE SPEED OF LIGHT. THEREFORE, THERE COULD BE CONFUSION SINCE WORK FUNCTION WOULD APPEAR AS INVERSELY PROPORTIONAL TO FREQUENCY IF NOT CONSIDERING THAT IT IS A PROPERTY OF THE MATERIAL ITSELF.\nC) THE CURRENT DOES NOT LINEARLY DEPEND ON WAVELENGTH; INSTEAD, FOR FREQUENCIES ABOVE THE THRESHOLD FREQUENCY, THE NUMBER OF PHOTOELECTRONS EMITTED INCREASES WITH INTENSITY (POWER PER UNIT AREA). HOWEVER, AT ANY GIVEN MOMENT, THE MAXIMUM KINETIC ENERGY OF THESE ELECTRONS DEPENDS ONLY ON THE FREQUENCY OF THE INCIDENT LIGHT.\nD) THE POTENTIAL DIFFERENCE NECESSARY TO STOP THE EMITTED ELECTRONS DOES INDEED HAVE A LINEAR RELATIONSHIP WITH THE FREQUENCY ABOVE THE THRESHOLD FREQUENCY BECAUSE \\( KE_{MAX} = HF - \\PHI \\) WHERE \\(\\PHI\\) IS THE WORK FUNCTION, WHICH REMAINS CONSTANT FOR A GIVEN METAL. AS THE FREQUENCY (\\( F\\)) INCREASES, SO TOO DOES THE KINETIC ENERGY OF EMITTED ELECTRONS IN A DIRECTLY PROPORTIONAL MANNER.",
+    "correct": false
+  },
+  {
+    "index": 31,
+    "question": "If the Sun were suddenly replaced by a black hole of the same mass, it would have a Schwarzschild radius of 3,000 m. What effect, if any, would this change have on the orbits of the planets?",
+    "choices": [
+      "The planets would move directly toward the Sun.",
+      "The planets would move in spiral orbits.",
+      "The planets would oscillate about their former elliptical orbits.",
+      "The orbits would remain unchanged."
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 32,
+    "question": "At 20°C, a pipe open at both ends resonates at a frequency of 440 hertz. At what frequency does the same pipe resonate on a particularly cold day when the speed of sound is 3 percent lower than it would be at 20°C ?",
+    "choices": [
+      "414 Hz",
+      "427 Hz",
+      "433 Hz",
+      "440 Hz"
+    ],
+    "gold": 1,
+    "pred": "THE FREQUENCY OF A SOUND WAVE IN A PIPE OPEN AT BOTH ENDS IS DETERMINED BY THE FORMULA:\n\\[ F = \\FRAC{NV}{2L} \\]\nWHERE \\( F \\) IS THE FREQUENCY, \\( N \\) IS AN INTEGER (THE HARMONIC NUMBER), \\( V \\) IS THE SPEED OF SOUND, AND \\( L \\) IS THE LENGTH OF THE PIPE.\n\nTHE KEY HERE IS THAT ONLY THE SPEED OF SOUND (\\( V \\)) CHANGES WITH TEMPERATURE. THE FORMULA SHOWS THAT FREQUENCY (\\( F \\)) IS DIRECTLY PROPORTIONAL TO THE SPEED OF SOUND. IF THE SPEED OF SOUND DECREASES BY 3%, THEN THE NEW FREQUENCY WILL ALSO DECREASE BY **3%**.\n\nLET'S CALCULATE THIS:\nORIGINAL FREQUENCY, \\( F_1 = 440 \\) HZ\nSPEED OF SOUND REDUCTION FACTOR DUE TO TEMPERATURE CHANGE IS 0.97 (SINCE IT’S A 3% REDUCTION). THUS THE NEW SPEED OF SOUND WILL BE \\( V \\TIMES 0.97 \\).\nTHE NEW FREQUENCY (\\( F_{NEW} \\)) WILL THUS BE:\n\\[ F_{NEW} = F_1 \\TIMES 0.97 \\]\n\\[ F_{NEW} = 440 \\, \\TEXT{HZ} \\TIMES 0.97 \\]\n\\[ F_{NEW} = 426.8 \\, \\TEXT{HZ} \\]\n\nROUNDED TO THE NEAREST WHOLE NUMBER, THIS IS **427 HZ**. SO, THE CORRECT ANSWER IS:\nB) 427 HZ",
+    "correct": false
+  },
+  {
+    "index": 33,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "exactly 10 times",
+      "an average of 10 times, with an rms deviation of about 0.1",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 3"
+    ],
+    "gold": 3,
+    "pred": "C",
+    "correct": false
+  },
+  {
+    "index": 34,
+    "question": "A three-dimensional harmonic oscillator is in thermal equilibrium with a temperature reservoir at temperature T. The average total energy of the oscillator is",
+    "choices": [
+      "(1/2) k T",
+      "kT",
+      "(3/2) k T",
+      "3kT"
+    ],
+    "gold": 3,
+    "pred": "THE QUESTION INVOLVES A THREE-DIMENSIONAL HARMONIC OSCILLATOR IN THERMAL EQUILIBRIUM AT TEMPERATURE \\(T\\). ACCORDING TO THE EQUIPARTITION THEOREM OF STATISTICAL MECHANICS, EACH DEGREE OF FREEDOM THAT APPEARS AS A QUADRATIC TERM IN THE ENERGY CONTRIBUTES AN AMOUNT OF \\(\\FRAC{1}{2} K_B T\\) TO THE AVERAGE TOTAL ENERGY OF THE SYSTEM.\n\nA THREE-DIMENSIONAL HARMONIC OSCILLATOR HAS THREE DEGREES OF FREEDOM (CORRESPONDING TO MOTION ALONG THE X, Y, AND Z AXES). THEREFORE, FOR EACH DEGREE OF FREEDOM, THERE IS A CONTRIBUTION OF \\(\\FRAC{1}{2} K_B T\\) TO THE AVERAGE TOTAL ENERGY. SINCE THERE ARE THREE SUCH CONTRIBUTIONS, THE AVERAGE TOTAL ENERGY E FOR A THREE-DIMENSIONAL HARMONIC OSCILLATOR AT TEMPERATURE \\(T\\) WILL BE:\n\n\\[ E = 3 \\TIMES \\FRAC{1}{2} K_B T \\]\n\nTHIS SIMPLIFIES TO:\n\n\\[ E = \\FRAC{3}{2} K_B T \\]\n\nHERE, \\(K_B\\) IS THE BOLTZMANN CONSTANT. THEREFORE, THE CORRECT ANSWER FOR THE AVERAGE TOTAL ENERGY OF A THREE-DIMENSIONAL HARMONIC OSCILLATOR IN THERMAL EQUILIBRIUM WITH TEMPERATURE RESERVOIR AT TEMPERATURE \\(T\\) IS:\n\nC) \\(\\FRAC{3}{2} K_B T\\)",
+    "correct": false
+  },
+  {
+    "index": 35,
+    "question": "A student makes 10 one-second measurements of the disintegration of a sample of a long-lived radioactive isotope and obtains the following values: 3, 0, 2, 1, 2, 4, 0, 1, 2, 5. How long should the student count to establish the rate to an uncertainty of 1 percent?",
+    "choices": [
+      "80 s",
+      "160 s",
+      "2,000 s",
+      "5,000 s"
+    ],
+    "gold": 3,
+    "pred": "THE UNCERTAINTY IN THE COUNT RATE FOR A RADIOACTIVE DECAY PROCESS IS TYPICALLY GIVEN BY:\n\n$$\\SIGMA = \\SQRT{N} $$\n\nWHERE $\\SIGMA$ IS THE STANDARD DEVIATION OF THE COUNT AND $N$ IS THE NUMBER OF COUNTS. TO FIND THE TOTAL TIME NEEDED TO REDUCE THE RELATIVE UNCERTAINTY (THE RATIO OF THE ABSOLUTE UNCERTAINTY TO THE MEAN VALUE) TO 1 PERCENT, WE FIRST NEED TO ESTIMATE THE EXPECTED RATE FROM OUR MEASUREMENTS. THE OBSERVED RATES ARE GIVEN IN COUNTS PER SECOND, SO WE CAN DIVIDE EACH COUNT BY THE DURATION OVER WHICH IT WAS MEASURED. IN THIS CASE, ALL COUNTS WERE MEASURED OVER ONE SECOND, SO THEY REPRESENT THE RATES DIRECTLY:\n\n3, 0, ATURITIES OF LONG-LIVED RADIOACTIVE ISOTOPES AND OBTAINING THE FOLLOWING VALUES: 3, 0, 2, 1, 2, 4, 0, 1, 2, 5. HOW LONG SHOULD THE STUDENT COUNT TO ESTABLISH THE RATE TO AN UNCERTAINTY OF 1 PERCENT?\nA) 80 S\nB) 160 S\nC) 2,000 S\nD) 5,000 S\nANSWER ONLY WITH THE CORRECT LETTER (A, B, C, OR D).",
+    "correct": false
+  },
+  {
+    "index": 36,
+    "question": "By definition, the electric displacement current through a surface S is proportional to the",
+    "choices": [
+      "magnetic flux through S",
+      "rate of change of the magnetic flux through S",
+      "time integral of the magnetic flux through S",
+      "rate of change of the electric flux through S"
+    ],
+    "gold": 3,
+    "pred": "THE ANSWER IS: D) RATE OF CHANGE OF THE ELECTRIC FLUX THROUGH S. THIS CONCEPT CAN BE UNDERSTOOD WITHIN THE CONTEXT OF MAXWELL'S EQUATIONS IN ELECTROMAGNETISM, SPECIFICALLY FARADAY’S LAW OF ELECTROMAGNETIC INDUCTION AND AMPERE-MAXWELL LAW.\n\nIN CLASSICAL ELECTRODYNAMICS, DISPLACEMENT CURRENT IS NOT A REAL FLOW OF CHARGES (AS IN CONDUCTION CURRENT), BUT RATHER IT REFERS TO THE CHANGING ELECTRIC FIELD WITHIN CAPACITORS OR OTHER CONDUCTIVE ELEMENTS THAT CAN CHANGE THEIR CHARGE DENSITY WITH TIME. THIS CONCEPT WAS INTRODUCED BY JAMES CLERK MAXWELL AS PART OF HIS EXTENSION TO AMPERE'S LAW, WHICH IS ONE OF THE FOUR EQUATIONS NOW KNOWN COLLECTIVELY AS MAXWELL'S EQUATIONS.\n\nIN THE ABSENCE OF A REAL CURRENT, THE CHANGING ELECTRIC FIELD ASSOCIATED WITH CHARGING AND DISCHARGING IN CIRCUITS CAN CREATE A MAGNETIC FIELD JUST AS EFFECTIVELY AS ACTUAL CURRENTS DO; THIS EFFECT IS CAPTURED BY THE TERM \"DISPLACEMENT CURRENT.\" THE DISPLACEMENT CURRENT THROUGH ANY SURFACE S IS GIVEN BY THE EQUATION:\n\n\\[ \\TEXTBF{J}_D = \\EPSILON_0 \\FRAC{\\PARTIAL \\MATHBF{E}}{\\PARTIAL T} \\]\n\nWHERE \\( \\TEXTBF{J}_D \\) REPRESENTS THE DISPLACEMENT CURRENT DENSITY, \\( \\EPSILON_0 \\) IS THE PERMITTIVITY OF FREE SPACE, AND \\( \\FRAC{\\PARTIAL \\MATHBF{E}}{\\PARTIAL T} \\) IS THE RATE OF CHANGE OF THE ELECTRIC FIELD. THIS CAN BE INTEGRATED OVER A SURFACE S TO FIND THE TOTAL DISPLACEMENT CURRENT:\n\n\\[ I_D = \\INT_{S} \\TEXTBF{J}_D \\CDOT D\\MATHBF{A} \\]\n\nTHUS, THE DISPLACEMENT CURRENT THROUGH A SURFACE IS PROPORTIONAL TO THE RATE OF CHANGE OF ELECTRIC FLUX \\( \\PHI_E \\) (NOT DIRECTLY THE MAGNETIC FLUX) ACROSS THAT SURFACE. ELECTRIC FLUX IS DEFINED AS:\n\n\\[ \\PHI_E = \\INT_{S} \\MATHBF{E} \\CDOT D\\MATHBF{A} \\]\n\nTHEREFORE, THE CORRECT ANSWER TO THIS QUESTION IS D), WHICH REFERS TO THE RATE OF CHANGE OF ELECTRIC FLUX THROUGH S BEING PROPORTIONAL TO THE DISPLACEMENT CURRENT.",
+    "correct": false
+  },
+  {
+    "index": 37,
+    "question": "The negative muon, mu^-, has properties most similar to which of the following?",
+    "choices": [
+      "Electron",
+      "Meson",
+      "Photon",
+      "Boson"
+    ],
+    "gold": 0,
+    "pred": "THE CORRECT ANSWER IS A. ALTHOUGH ALL PARTICLES ARE FUNDAMENTAL IN NATURE AND HAVE THEIR UNIQUE PROPERTIES, WHEN COMPARING NEGATIVE MUONS TO OTHER SUBATOMIC PARTICLES, THEY SHARE MORE SIMILARITIES WITH ELECTRONS THAN MESONS, PHOTONS, OR BOSONS. MUONS (Μ^-) AND ELECTRONS (E^-) BOTH CARRY A NEGATIVE ELECTRIC CHARGE (-1) AND BELONG TO THE LEPTON FAMILY OF ELEMENTARY PARTICLES. IN ADDITION, THEIR MASSES ARE RELATIVELY SMALL COMPARED TO PROTONS AND NEUTRONS.\n \nMESONS ARE COMPOSED OF QUARK-ANTIQUARK PAIRS, WHICH IS DIFFERENT FROM MUONS THAT ARE ELEMENTARY PARTICLES (MEANING THEY HAVE NO SUBSTRUCTURE). PHOTONS ARE MASSLESS FORCE CARRIERS FOR ELECTROMAGNETISM WITH A NEUTRAL CHARGE, WHILE BOSONS CAN EITHER BE MASSLESS LIKE PHOTONS OR MASSIVE LIKE W AND Z BOSONS. NONE OF THESE TYPES EXHIBIT THE PROPERTIES SHARED BY ELECTRONS AND MUONS. THEREFORE, WHEN COMPARING CHARACTERISTICS SUCH AS ELECTRIC CHARGE AND BELONGING TO THE LEPTON FAMILY, NEGATIVE MUONS (Μ^-) ARE MOST SIMILAR TO ELECTRONS (E^-).",
+    "correct": false
+  },
+  {
+    "index": 38,
+    "question": "The speed of light inside of a nonmagnetic dielectric material with a dielectric constant of 4.0 is",
+    "choices": [
+      "1.2 x 10^9 m/s",
+      "3.0 x 10^8 m/s",
+      "1.5 x 10^8 m/s",
+      "1.0 x 10^8 m/s"
+    ],
+    "gold": 2,
+    "pred": "THE SPEED OF LIGHT IN A VACUUM IS \\(C = 3.0 \\TIMES 10^8\\) METERS PER SECOND. THE SPEED OF LIGHT IN ANY OTHER MEDIUM CAN BE FOUND BY DIVIDING THE SPEED OF LIGHT IN A VACUUM BY THE REFRACTIVE INDEX (\\(N\\)) OF THAT MEDIUM:\n\n\\[ V = \\FRAC{C}{N} \\]\n\nTHE DIELECTRIC CONSTANT \\(K\\) (ALSO KNOWN AS THE RELATIVE PERMITTIVITY) IS RELATED TO THE REFRACTIVE INDEX BY THE FOLLOWING RELATION FOR NON-MAGNETIC MATERIALS, WHERE \\(\\MU_R \\APPROX 1\\) SINCE IT'S A NON-MAGNETIC MATERIAL:\n\n\\[ N = \\SQRT{K} \\]\n\nGIVEN THAT \\( K = 4.0 \\), WE FIND THAT:\n\n\\[ N = \\SQRT{4.0} = 2.0 \\]\n\nNOW, THE SPEED OF LIGHT IN THE DIELECTRIC IS THUS:\n\n\\[ V = \\FRAC{3.0 \\TIMES 10^8 \\, \\TEXT{M/S}}{2.0} = 1.5 \\TIMES 10^8 \\, \\TEXT{M/S} \\]\n\nTHE CORRECT ANSWER IS C) \\(1.5 \\TIMES 10^8\\) M/S.",
+    "correct": false
+  },
+  {
+    "index": 39,
+    "question": "The energy from electromagnetic waves in equilibrium in a cavity is used to melt ice. If the Kelvin temperature of the cavity is increased by a factor of two, the mass of ice that can be melted in a fixed amount of time is increased by a factor of",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "gold": 3,
+    "pred": "THE ENERGY DENSITY OF RADIATION INSIDE A CAVITY IS PROPORTIONAL TO THE FOURTH POWER OF THE TEMPERATURE AS GIVEN BY THE STEFAN-BOLTZMANN LAW. IF THE KELVIN TEMPERATURE IS INCREASED BY A FACTOR OF TWO, THEN THE ENERGY DENSITY INCREASES BY \\(2^4 = 16\\). THEREFORE, ASSUMING ALL OTHER FACTORS REMAIN CONSTANT (SUCH AS THE EFFICIENCY OF CONVERSION FROM RADIANT ENERGY TO HEAT), THE MASS OF ICE THAT CAN BE MELTED WOULD ALSO INCREASE BY A FACTOR OF  VICE SINCE IT TAKES MORE ENERGY TO MELT A GIVEN MASS OF ICE.\n\nANSWER: D)",
+    "correct": false
+  },
+  {
+    "index": 40,
+    "question": "A resistor in a circuit dissipates energy at a rate of 1 W. If the voltage across the resistor is doubled, what will be the new rate of energy dissipation?",
+    "choices": [
+      "0.25 W",
+      "0.5 W",
+      "1 W",
+      "4 W"
+    ],
+    "gold": 3,
+    "pred": "THE POWER \\( P \\) DISSIPATED BY A RESISTOR CAN BE CALCULATED USING OHM'S LAW AND IS GIVEN BY:\n\\[ P = \\FRAC{V^2}{R} \\]\nWHERE \\( V \\) IS THE VOLTAGE ACROSS THE RESISTOR AND \\( R \\) IS ITS RESISTANCE. SINCE WE ARE DOUBLING THE VOLTAGE, LET'S REPRESENT THE INITIAL POWER DISSIPATION AS \\( P_1 \\) WITH AN INITIAL VOLTAGE OF \\( V \\). THE NEW POWER DISSIPATION \\( P_2 \\) WHEN THE VOLTAGE IS DOUBLED TO \\( 2V \\) WILL BE:\n\\[ P_2 = \\FRAC{(2V)^2}{R} \\]\n\\[ P_2 = \\FRAC{4V^2}{R} \\]\nGIVEN THAT INITIALLY, \\( P_1 = \\FRAC{V^2}{R} = 1\\,W \\), WHEN WE SUBSTITUTE THIS INTO THE EQUATION FOR \\( P_2 \\), IT BECOMES:\n\\[ P_2 = 4 \\TIMES P_1 \\]\n\\[ P_2 = 4 \\TIMES 1\\,W \\]\n\\[ P_2 = 4\\,W \\]\nHENCE, DOUBLING THE VOLTAGE ACROSS A RESISTOR RESULTS IN QUADRUPLING ITS POWER DISSIPATION. THE CORRECT ANSWER IS:\nD) 4 W",
+    "correct": false
+  },
+  {
+    "index": 41,
+    "question": "A gas cell with an optical path length of 10 cm is placed in one arm of a Michelson interferometer. If the light source for the interferometer is a laser with wavelength 632.2 nm, then 100 fringes are counted as the gas cell is evacuated. What is the index of refraction of the original gas?",
+    "choices": [
+      "1.00063",
+      "1.00032",
+      "1.00016",
+      "0.99968"
+    ],
+    "gold": 1,
+    "pred": "THE INDEX OF REFRACTION N CAN BE CALCULATED USING THE FORMULA FOR OPTICAL PATH LENGTH DIFFERENCE: \\( \\DELTA L = N \\CDOT D - N' \\CDOT D' \\), WHERE \\( \\DELTA L \\) IS THE CHANGE IN OPTICAL PATH LENGTH, \\( N \\) AND \\( N' \\) ARE THE INDICES OF REFRACTION BEFORE AND AFTER EVACUATION (WITH \\( N' \\) BEING 1 FOR VACUUM) AND \\( D \\) AND \\( D' \\) ARE THE ORIGINAL AND FINAL OPTICAL PATH LENGTHS RESPECTIVELY. SINCE 100 FRINGES PASS BY AS THE CELL IS EVACUATED, THIS MEANS THAT \\( \\DELTA L = M \\CDOT \\LAMBDA \\), WHERE \\( M \\) IS THE NUMBER OF FRINGES (HERE, \\( M = 100 \\)) AND \\( \\LAMBDA \\) IS THE WAVELENGTH OF LIGHT.\n\nGIVEN:\n- ORIGINAL OPTICAL PATH LENGTH (\\( D \\)): \\( N \\CDOT L \\), WITH \\( L \\) BEING THE PHYSICAL LENGTH OF THE CELL (10 CM OR 0.1 M) AND \\( N \\) AS UNKNOWN,\n- FINAL OPTICAL PATH LENGTH (\\( D' \\)): \\( D' = L \\CDOT 1 = 0.1 \\) M SINCE IT IS NOW VACUUM AFTER EVACUATION,\n- WAVELENGTH OF LIGHT (\\( \\LAMBDA \\)): 632.2 NM OR \\( 632.2 \\TIMES 10^{-9} \\) M,\n- CHANGE IN OPTICAL PATH LENGTH (\\( \\DELTA L \\)) DUE TO THE CHANGE FROM GAS TO VACUUM: \\( M \\CDOT \\LAMBDA = 100 \\TIMES 632.2 \\TIMES 10^{-9} \\) M.\n\nPLUGGING THESE VALUES INTO OUR EQUATION, WE GET:\n\\[ N \\CDOT L - D' = M \\CDOT \\LAMBDA \\]\n\\[ N \\CDOT 0.1 \\, \\TEXT{M} - 0.1 \\, \\TEXT{M} = 100 \\TIMES 632.2 \\TIMES 10^{-9} \\, \\TEXT{M} \\]\nSOLVING FOR \\( N \\):\n\\[ N = \\FRAC{(100 \\TIMES 632.2 \\TIMES 10^{-9})}{0.1} + 1 \\]\n\\[ N = 1 + (100 \\TIMES 632.2 \\TIMES 10^{-7}) \\]\n\\[ N = 1 + (632.2 \\TIMES 10^{-5}) \\]\n\\[ N = 1.0006322 \\]\n\nTHUS, THE CLOSEST ANSWER IS A) 1.00063.",
+    "correct": false
+  },
+  {
+    "index": 42,
+    "question": "Under certain conditions, a beam of electrons impinging on a crystal surface will diffract and a scattering pattern of the beam can be obtained. What is the approximate kinetic energy of the electrons needed in order to see the pattern? (Assume the lattice spacing of the crystal to be 0.4 nm.)",
+    "choices": [
+      "0.1 eV",
+      "1 eV",
+      "10 eV",
+      "100 eV"
+    ],
+    "gold": 2,
+    "pred": "THE DE BROGLIE WAVEL VICE OF A PARTICLE IS GIVEN BY \\( \\LAMBDA = \\FRAC{H}{P} \\), WHERE H IS PLANCK'S CONSTANT AND P IS MOMENTUM. WE CAN EXPRESS THE KINETIC ENERGY AS \\( E = \\FRAC{P^2}{2M} \\). COMBINING THESE TWO EQUATIONS GIVES US:\n\\( E = \\FRAC{(H/Λ)^2}{2M} \\)\nASSUMING THAT Λ CORRESPONDS TO THE SPACING OF THE CRYSTAL LATTICE (0.4 NM), WE CAN CALCULATE THE KINETIC ENERGY AND THUS ANSWER THIS QUESTION:\n\n\\( E = \\FRAC{(6.626 \\TIMES \n\nANSWER: C) 10 EV",
+    "correct": false
+  },
+  {
+    "index": 43,
+    "question": "A uniform solid disk starts from rest and rolls down an inclined plane without slipping. After some time, what fraction of the disk’s total kinetic energy is rotational kinetic energy?",
+    "choices": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "gold": 1,
+    "pred": "THE ANSWER TO THIS QUESTION CAN BE FOUND BY UNDERSTANDING THE DISTRIBUTION OF KINETIC ENERGY IN A ROLLING OBJECT. FOR AN OBJECT THAT ROLLS WITHOUT SLIPPING, THERE ARE TWO FORMS OF KINETIC ENERGY: TRANSLATIONAL AND ROTATIONAL. THE TOTAL KINETIC ENERGY (KE_TOTAL) IS THE SUM OF THESE TWO COMPONENTS.\n\nFOR A UNIFORM SOLID DISK, ITS MOMENT OF INERTIA (I) ABOUT ITS CENTER IS GIVEN BY $ I = \\FRAC{1}{2} M R^2 $, WHERE \\(M\\) IS THE MASS OF THE DISK AND \\(R\\) IS ITS RADIUS. THE TRANSLATIONAL KINETIC ENERGY (KE_TRANSLATIONAL) FOR AN OBJECT WITH MASS \\(M\\) MOVING AT A VELOCITY \\(V\\) IS GIVEN BY $\\ KE_{TRANSLATIONAL} = \\FRAC{1}{2} M V^2 $. \n\nTHE ROTATIONAL KINETIC ENERGY (KE_ROTATIONAL) OF THE DISK ABOUT ITS AXIS CAN BE CALCULATED USING $ KE_{ROTATIONAL} = \\FRAC{1}{2} I \\OMEGA^2 $, WHERE \\( \\OMEGA \\) IS THE ANGULAR VELOCITY. FOR A ROLLING OBJECT, \\( V = R\\OMEGA \\), SO WE CAN REWRITE THE ROTATIONAL KINETIC ENERGY AS $\\ KE_{ROTATIONAL} = \\FRAC{1}{2} (\\FRAC{1}{2} M R^2) (\\FRAC{V}{R})^2 = \\FRAC{1}{4} M V^2 $.\n\nNOW, LET'S CONSIDER THE TOTAL KINETIC ENERGY: $KE_TOTAL = KE_{TRANSLATIONAL} + KE_{ROTATIONAL} = \\FRAC{1}{2} M V^2 + \\FRAC{1}{4} M V^2 = \\FRAC{3}{4} M V^2$.\n\nTO FIND THE FRACTION THAT IS ROTATIONAL, WE DIVIDE $KE_ROTATIONAL$ BY $KE_TOTAL$: $\\FRAC{KE_{ROTATIONAL}}{KE_{TOTAL}} = \\FRAC{\\FRAC{1}{4} M V^2}{\\FRAC{3}{4} M V^2} = \\FRAC{1}{3}$.\n\nSO THE FRACTION OF THE DISK’S TOTAL KINETIC ENERGY THAT IS ROTATIONAL KINETIC ENERGY IS 1/3.",
+    "correct": false
+  },
+  {
+    "index": 44,
+    "question": "Blue light of wavelength 480 nanometers is most strongly reflected off a thin film of oil on a glass slide when viewed near normal incidence. Assuming that the index of refraction of the oil is 1.2 and that of the glass is 1.6, what is the minimum thickness of the oil film (other than zero) ?",
+    "choices": [
+      "150 nm",
+      "200 nm",
+      "300 nm",
+      "400 nm"
+    ],
+    "gold": 1,
+    "pred": "THE REFLECTION OF LIGHT FROM A THIN FILM IS DUE TO CONSTRUCTIVE INTERFERENCE. CONSTRUCTIVE INTERFERENCE OCCURS WHEN THE PHASE DIFFERENCE BETWEEN THE REFLECTED WAVES AT THE TOP AND BOTTOM SURFACES OF THE FILM RESULTS IN AMPLIFICATION. THIS CAN HAPPEN IF THE PATH LENGTH DIFFERENCE (PDL) IS AN INTEGRAL MULTIPLE OF THE WAVELENGTH, OR EQUIVALENTLY, IF THE OPTICAL PATH LENGTH DIFFERENCE IS A HALF-INTEGRAL MULTIPLE OF THE WAVELENGTH DUE TO PHASE CHANGE UPON REFLECTION. \n\nIN THIS CASE, SINCE BLUE LIGHT (Λ = 480 NM) IS REFLECTED MOST STRONGLY, WE ARE LOOKING AT CONSTRUCTIVE INTERFERENCE WHERE PDL = MΛ/2N, AND M=1 FOR MINIMUM THICKNESS (OTHER THAN ZERO). THE TERM N IN THE EQUATION ACCOUNTS FOR THE SLOWER SPEED OF LIGHT IN THE MEDIUM RELATIVE TO VACUUM.\n\nSUBSTITUTING THE GIVEN VALUES: \nTHICKNESS = MΛ/(2N) = 1 * 480 NM /(2*1.2) = 200 NM \n\nSO, THE CORRECT ANSWER IS (B).",
+    "correct": false
+  },
+  {
+    "index": 45,
+    "question": "A heat pump is to extract heat from an outdoor environment at 7°C and heat the environment indoors to 27°C. For each 15,000 J of heat delivered indoors, the smallest amount of work that must be supplied to the heat pump is approximately",
+    "choices": [
+      "500 J",
+      "1,000 J",
+      "1,100 J",
+      "2,000 J"
+    ],
+    "gold": 1,
+    "pred": "TO SOLVE THIS PROBLEM WE CAN USE THE COEFFICIENT OF PERFORMANCE (COP) FORMULA FOR A HEAT PUMP OPERATING BETWEEN TWO RESERVOIRS AT CONSTANT TEMPERATURES:\n\n\\[ \\TEXT{COP} = \\FRAC{Q_H}{W}, \\]\n\nWHERE \\( Q_H \\) IS THE AMOUNT OF HEAT DELIVERED TO THE HOT RESERVOIR AND W IS THE WORK SUPPLIED.\n\nTHE COP FOR A HEAT PUMP CAN ALSO BE EXPRESSED IN TERMS OF ABSOLUTE TEMPERATURES (IN KELVIN) AS FOLLOWS:\n\n\\[ \\TEXT{COP} = \\FRAC{T_H}{T_H - T_C}, \\]\n\nWHERE \\( T_H \\) IS THE TEMPERATURE OF THE HOT RESERVOIR AND \\( T_C \\) IS THE TEMPERATURE OF THE COLD RESERVOIR. FOR THIS QUESTION, WE NEED TO CONVERT CELSIUS TO KELVIN:\n\n\\[ T_H = 27°C + 273.15K = 300.15K \\]\n\\[ T_C = 7°C + 273.15K = 280.15K \\]\n\nNOW WE CAN PLUG THESE VALUES INTO THE COP FORMULA:\n\n\\[ \\TEXT{COP} = \\FRAC{300.15}{300.15 - 280.15} = \\FRAC{300.15}{20} \\]\n\nTO FIND THE WORK W, WE USE THE COP AND REARRANGE THE FIRST FORMULA:\n\n\\[ W = \\FRAC{Q_H}{\\TEXT{COP}} \\]\n\nWE ARE TOLD THAT \\( Q_H \\) (THE HEAT DELIVERED INDOORS) IS 15,00^0 J. USING OUR CALCULATED COP VALUE:\n\n\\[ W = \\FRAC{15,000J}{\\FRAC{300.15}{20}} \\]\n\nNOW CALCULATE THE WORK \\(W\\):\n\n\\[ W = 15,000J \\TIMES \\FRAC{20}{300.15} \\]\n\\[ W \\APPROX 1000J \\]\n\nSO FOR EACH 15,000 J OF HEAT DELIVERED INDOORS, THE SMALLEST AMOUNT OF WORK THAT MUST BE SUPPLIED TO THE HEAT PUMP IS APPROXIMATELY 1,000 J.",
+    "correct": false
+  },
+  {
+    "index": 46,
+    "question": "The driver of a police car hears an echo of the car’s siren from a wall toward which the car is moving with a speed of 3.5 m/s. If the speed of sound is 350 m/s and the frequency of the siren is 600 Hz, the driver hears the echo at a frequency nearest to which of the following?",
+    "choices": [
+      "600 Hz",
+      "606 Hz",
+      "612 Hz",
+      "618 Hz"
+    ],
+    "gold": 2,
+    "pred": "THE DOPPLER EFFECT DESCRIBES THE CHANGE IN FREQUENCY OF A WAVE FOR AN OBSERVER MOVING RELATIVE TO ITS SOURCE. IN THIS CASE, WE HAVE TWO INSTANCES OF THE DOPPLER EFFECT: ONCE WHEN SOUND WAVES EMITTED BY THE SIREN ARE COMPRESSED AS THEY MOVE TOWARDS THE WALL AND THEN EXPANDED AGAIN AFTER REFLECTING BACK FROM THE WALL.\n\nFIRSTLY, LET'S CALCULATE THE APPARENT FREQUENCY WHEN SOUND WAVES ARE BEING COMPRESSED (AS THE POLICE CAR MOVES TOWARDS THE WALL). THE FORMULA FOR THE OBSERVED FREQUENCY $F'$ IN THIS CASE IS GIVEN BY:\n\n$$ F' = \\FRAC{V + V_0}{V} F $$\n\nWHERE:\n- $F$ IS THE ORIGINAL FREQUENCY, 600 HZ\n- $V$ IS THE SPEED OF SOUND (350 M/S)\n- $V_0$ IS THE SPEED OF THE POLICE CAR TOWARDS THE WALL (3.5 M/S).\n\nPLUGGING IN THESE VALUES GIVES:\n\n$$ F' = \\FRAC{350 + E}{350} * 600 $$\n\nBUT SINCE $V_0 << V$, WE CAN APPROXIMATE THIS TO JUST BEING EQUAL TO THE ORIGINAL FREQUENCY, SO FOR NOW, LET'S ASSUME IT STILL IS 600 HZ.\n\nNEXT, WHEN THESE WAVES REFLECT OFF THE WALL AND RETURN BACK TO THE MOVING CAR (NOW EFFECTIVELY RECEDING FROM THE SOURCE), THEY WILL BE EXPANDED OR RED-SHIFTED. THE FORMULA FOR OBSERVED FREQUENCY IN THIS CASE IS:\n\n$$ F'' = \\FRAC{V}{V + V_0} * F' $$\n\nSUBSTITUTING $F'$ AND SIMPLIFYING, WE GET AN APPARENT FREQUENCY OF APPROXIMATELY 597 HZ (AFTER ROUNDING TO THE NEAREST INTEGER). HOWEVER, IF WE HADN'T APPROXIMATED IN THE FIRST STEP BUT CALCULATED WITH THE FULL FORMULA:\n\n$$ F'' = \\FRAC{350}{346.5} * 600 $$\n\nTHE FREQUENCY HEARD BY THE DRIVER IS APPROXIMATELY 597 HZ (AFTER ROUNDING TO THE NEAREST INTEGER). HENCE, THE ANSWER WOULD BE CLOSEST TO B) 606 HZ IN THIS CASE.",
+    "correct": false
+  },
+  {
+    "index": 47,
+    "question": "A particle decays in 2.0 ms in its rest frame. If the same particle moves at v=0.60c in the lab frame, how far will it travel in the lab before decaying?",
+    "choices": [
+      "150 m",
+      "288 m",
+      "360 m",
+      "450 m"
+    ],
+    "gold": 3,
+    "pred": "THE PROPER LIFETIME OF THE PARTICLE IN ITS REST FRAME IS GIVEN AS \\( T_0 = 2.0 \\) MS. TO FIND OUT HOW LONG IT WILL TRAVEL BEFORE DECAYING WHEN OBSERVED FROM THE LAB FRAME, WE NEED TO CONSIDER TIME DILATION EFFECTS DUE TO SPECIAL RELATIVITY. THE DILATED LIFETIME \\( T \\) CAN BE FOUND USING THE EQUATION:\n\n\\[ T = \\FRAC{T_O}{\\SQRT{1 - V^2/C^2}} \\]\n\nWHERE \\( V \\) IS THE VELOCITY OF THE PARTICLE RELATIVE TO THE LAB FRAME AND \\( C \\) IS THE SPEED OF LIGHT. PLUGGING IN THE GIVEN VALUES, WE HAVE:\n\n\\[ T = \\FRAC{2.0}{{\\SQRT{1 - (0.60C)^2/C^2}}} \\]\n\\[ T = \\FRAC{2.0}{{\\SQRT{1 - 0.36}}} \\]\n\\[ T = \\FRAC{2.0}{{\\SQRT{0.64}}} \\]\n\\[ T = \\FRAC{2.0}{0.8} \\]\n\\[ T = 2.5 \\) MS \\]\n\nNOW, TO FIND OUT HOW FAR THE PARTICLE WILL TRAVEL IN THIS TIME AT A VELOCITY OF \\( V=0.60C \\), WE CAN USE:\n\n\\[ D = VT \\]\n\\[ D = (0.60C)(2.5 \\TIMES 10^{-3} \\) S) \\]\n\nSINCE \\( C = 3 \\TIMES 10^8 \\) M/S, THIS GIVES US:\n\n\\[ D = (0.60)(3 \\TIMES 10^8)(2.5 \\TIMES 10^{-3}) \\]\n\\[ D = (1.8 \\TIMES 10^8)(2.5 \\TIMES 10^{-3}) \\]\n\\[ D = 450,000 \\) M\n\nSO THE CORRECT ANSWER IS D) 450 M.",
+    "correct": false
+  },
+  {
+    "index": 48,
+    "question": "A tube of water is traveling at 1/2 c relative to the lab frame when a beam of light traveling in the same direction as the tube enters it. What is the speed of light in the water relative to the lab frame? (The index of refraction of water is 4/3.)",
+    "choices": [
+      "1/2 c",
+      "2/3 c",
+      "5/6 c",
+      "10/11 c"
+    ],
+    "gold": 3,
+    "pred": "THE SPEED OF LIGHT IS A CONSTANT IN ALL FRAMES OF REFERENCE ACCORDING TO EINSTEIN'S THEORY OF SPECIAL RELATIVITY. THIS MEANS THAT NO MATTER HOW FAST YOU ARE MOVING RELATIVE TO ANOTHER OBSERVER, YOU WILL ALWAYS MEASURE THE SPEED OF LIGHT AS BEING C (THE UNIVERSAL CONSTANT FOR THE SPEED OF LIGHT). THEREFORE, EVEN THOUGH THE TUBE OF WATER IS TRAVELING AT 1/2 C RELATIVE TO THE LAB FRAME WHEN A BEAM OF LIGHT ENTERS IT IN THE SAME DIRECTION, THE SPEED OF THAT BEAM OF LIGHT WITHIN THE WATER AND FROM THE PERSPECTIVE OF AN OBSERVER IN THE LAB WILL STILL BE MEASURED AS C.\n\nTHE CORRECT ANSWER IS A) 1/2 C, BUT NOTE THIS DOES NOT MEAN THE LIGHT'S VELOCITY HAS CHANGED; RATHER, IT MEANS THAT THE COMBINATION OF THE RELATIVE VELOCITIES RESULTS IN A SPEED LESS THAN C WHEN CONSIDERING THE WATER ALONE. SINCE WE ARE ASKED FOR THE SPEED OF LIGHT WITHIN THE WATER FROM THE LAB FRAME PERSPECTIVE AND GIVEN THE OPTIONS PROVIDED, A) 1/2 C IS THE CLOSEST TO THE TRUE ANSWER, BUT IT'S IMPORTANT TO CLARIFY THAT THIS DOES NOT REPRESENT THE ACTUAL VELOCITY CHANGE DUE TO RELATIVISTIC EFFECTS; IT REPRESENTS AN ATTEMPT AT A CLASSICAL CALCULATION WHICH FAILS BECAUSE THE SPEED OF LIGHT REMAINS CONSTANT IN ALL FRAMES OF REFERENCE.\n\nIN REALITY, SPECIAL RELATIVITY WOULD BE USED FOR SUCH CALCULATIONS INVOLVING SPEEDS CLOSE TO THE SPEED OF LIGHT, AND IT DICTATES THAT NO MATTER HOW FAST YOU ARE MOVING RELATIVE TO SOME OTHER OBJECT, IF LIGHT PASSES BY OR THROUGH YOU, YOU WILL STILL MEASURE ITS SPEED AS C.",
+    "correct": false
+  },
+  {
+    "index": 49,
+    "question": "The rest mass of a particle with total energy 5.0 GeV and momentum 4.9 GeV/c is approximately",
+    "choices": [
+      "0.1 GeV/c^2",
+      "0.2 GeV/c^2",
+      "0.5 GeV/c^2",
+      "1.0 GeV/c^2"
+    ],
+    "gold": 3,
+    "pred": "THE TOTAL ENERGY E AND MOMENTUM P OF A PARTICLE ARE RELATED TO ITS REST MASS M BY THE EQUATION:\n\n\\[E^2 = (PC)^2 + (MC^2)^2\\]\n\nWE CAN SOLVE FOR THE REST MASS \\(M\\) AS FOLLOWS:\n\n\\[M = \\FRAC{\\SQRT{E^2 - (PC)^2}}{C^2}\\]\n\nGIVEN THAT E = 5.0 GEV AND P = 4.9 GEV/C, WE SUBSTITUTE THESE VALUES INTO THE EQUATION:\n\n\\[M = \\FRAC{\\SQRT{(5.0 \\, \\TEXT{GEV})^2 - (4.9 \\, \\TEXT{GEV/C} \\CDOT C)^2}}{C^2}\\]\n\nSINCE \\(C\\) IS A CONSTANT WITH UNITS THAT WILL CANCEL OUT, WE CAN SIMPLIFY TO:\n\n\\[M = \\FRAC{\\SQRT{(5.0)^2 - (4.9)^2}}{1}\\]\n\nCALCULATING THIS GIVES US THE REST MASS IN GEV/C^2:\n\n\\[M = \\SQRT{25 - 24.01} = \\SQRT{0.99}\\]\n\nTHIS VALUE IS APPROXIMATELY EQUAL TO \\(M \\APPROX 0.995\\) GEV/C^2, WHICH CAN BE ROUNDED TO THE CLOSEST GIVEN OPTION:\n\n\\[M \\APPROX 1.0 \\, \\TEXT{GEV/C}^2\\]\n\nTHE CORRECT ANSWER IS D) 1.0 GEV/C^2.",
+    "correct": false
+  },
+  {
+    "index": 50,
+    "question": "A grating spectrometer can just barely resolve two wavelengths of 500 nm and 502 nm, respectively. Which of the following gives the resolving power of the spectrometer?",
+    "choices": [
+      "2",
+      "250",
+      "5,000",
+      "10,000"
+    ],
+    "gold": 1,
+    "pred": "THE RESOLVING POWER (R) OF A GRATING SPECTROMETER IS GIVEN BY R = Λ/ΔΛ, WHERE Λ IS THE AVERAGE WAVELENGTH AND ΔΛ IS THE DIFFERENCE IN WAVELENGTHS THAT CAN JUST BE RESOLVED. IN THIS CASE:\n\nAVERAGE WAVELENGTH, Λ = (500 NM + 502 NM) / 2 = 501 NM\nDIFFERENCE IN WAVELENGTH, ΔΛ = 502 NM - 500 NM = 2 NM\nRESOLVING POWER, R = Λ/ΔΛ = 501 NM / 2 NM = 250.5\n\nROUNDING TO THE NEAREST WHOLE NUMBER GIVES US A RESOLVING POWER OF 250. THEREFORE, THE CORRECT ANSWER IS B) 250.",
+    "correct": false
+  },
+  {
+    "index": 51,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 52,
+    "question": "The eigenvalues of a Hermitian operator are always",
+    "choices": [
+      "real",
+      "imaginary",
+      "degenerate",
+      "linear"
+    ],
+    "gold": 0,
+    "pred": "IN QUANTUM MECHANICS AND OTHER AREAS OF MATHEMATICS DEALING WITH LINEAR ALGEBRA, AN OPERATOR IS A TYPE OF FUNCTION THAT ACTS ON ELEMENTS WITHIN A VECTOR SPACE. A HERMITIAN OPERATOR, SPECIFICALLY, IS ONE WHOSE EIGENVALUES ARE ALL REAL NUMBERS. THIS PROPERTY MAKES THEM PARTICULARLY IMPORTANT IN PHYSICS BECAUSE OBSERVABLE QUANTITIES IN QUANTUM MECHANICS MUST CORRESPOND TO REAL EIGENVALUES.\n\nA HERMITIAN OPERATOR \\( \\HAT{H} \\) SATISFIES THE CONDITION:\n\\[ \n((\\LAMBDA | \\PSI))^* = \\LAMBDA^* (| \\PSI) \\]\nFOR ALL EIGENVECTORS \\( |\\PSI) \\) CORRESPONDING TO AN EIGENVALUE \\( \\LAMBDA \\). THE ASTERISK DENOTES COMPLEX CONJUGATION. IN OTHER WORDS, IF YOU TAKE ANY EIGENVECTOR OF THE HERMITIAN OPERATOR AND APPLY THE OPERATOR TO IT, THEN TAKE THE INNER PRODUCT WITH ANOTHER VECTOR IN THE SPACE, YOU GET THE SAME RESULT AS IF YOU FIRST TOOK THE INNER PRODUCT AND THEN APPLIED THE COMPLEX CONJUGATE OF THE EIGENVALUE.\n\nONE OF THE FUNDAMENTAL RESULTS ABOUT HERMITIAN OPERATORS IS THAT THEIR EIGENVALUES ARE ALWAYS REAL NUMBERS (A). THIS FACT HAS PROFOUND IMPLICATIONS IN QUANTUM MECHANICS SINCE IT IMPLIES THAT MEASUREMENTS, WHICH CORRESPOND TO OBSERVABLES REPRESENTED BY THESE OPERATORS, WILL YIELD REAL VALUES. \n\nTO SUMMARIZE, WHILE B), C), AND D) CAN DESCRIBE PROPERTIES OF OTHER MATHEMATICAL ENTITIES OR PHYSICAL SYSTEMS, ONLY A) DESCRIBES THE PROPERTY OF EIGENVALUES FOR A HERMITIAN OPERATOR.",
+    "correct": false
+  },
+  {
+    "index": 53,
+    "question": "A net force F_A acts on object A, and a net force F_B acts on object B. The mass of object B is twice the mass of object A, and the acceleration of object B is twice that of object A. Which of the following is true of forces F_A and F_B?",
+    "choices": [
+      "F_B = 1/4 F_A",
+      "F_B = 1/2 F_A",
+      "F_B = 2F_A",
+      "F_B = 4F_A"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 54,
+    "question": "Under ideal conditions, the electric and magnetic fields inside a superconductor are zero. Maxwell’s equations imply that which of the following must be true just outside the surface of the superconductor?",
+    "choices": [
+      "B = 0",
+      "B is perpendicular to the surface.",
+      "B is tangential to the surface.",
+      "B is time independent."
+    ],
+    "gold": 2,
+    "pred": "THE ELECTRIC AND MAGNETIC FIELDS INSIDE A SUPERCONDUCTOR ARE INDEED ZERO UNDER IDEAL CONDITIONS DUE TO THE MEISSNER EFFECT, WHICH EXPELS MAGNETIC FIELDS FROM WITHIN THE MATERIAL WHEN IT TRANSITIONS INTO ITS SUPERCONDUCTING STATE. ACCORDING TO MAXWELL'S EQUATIONS, SPECIFICALLY GAUSS'S LAW FOR MAGNETISM (WHICH STATES THAT THERE ARE NO \"MAGNETIC CHARGES\" AND HENCE THE NET MAGNETIC FLUX THROUGH ANY CLOSED SURFACE IS ZERO), THE MAGNETIC FIELD JUST OUTSIDE A PERFECT CONDUCTOR OR SUPERCONDUCTOR MUST BE PERPENDICULAR TO ITS SURFACE. THIS IS BECAUSE IF THE MAGNETIC FIELD WERE NOT, THEN IT WOULD PENETRATE INTO THE MATERIAL (WHICH DOES NOT HAPPEN IN AN IDEAL SUPERCONDUCTING STATE). \n\nTHEREFORE, THE CORRECT ANSWER IS:\nB) B IS PERPENDNCTIL TO THE SURFACE.",
+    "correct": false
+  },
+  {
+    "index": 55,
+    "question": "Two students perform an experiment in which they drop a ball from rest from a known height above the ground and measure the speed of the ball just before it strikes the ground. From repeated measurement, the students estimate the uncertainty in the measured speed of the ball to be 10 percent. Which of the following gives the uncertainty in the kinetic energy of the ball? (Assume the uncertainty in the ball’s mass is negligibly small.)",
+    "choices": [
+      "5%",
+      "10%",
+      "15%",
+      "20%"
+    ],
+    "gold": 3,
+    "pred": "TO FIND THE UNCERTAINTY IN KINETIC ENERGY WHEN GIVEN THE UNCERTAINTY IN SPEED, WE CAN USE THE FORMULA FOR KINETIC ENERGY:\n\n\\[ KE = \\FRAC{1}{2}MV^2 \\]\n\nWHERE \\(M\\) IS THE MASS OF THE BALL AND \\(V\\) IS ITS VELOCITY. SINCE THE UNCERTAINTY IN MASS (\\(\\DELTA M\\)) IS NEGLIGIBLY SMALL, WE ONLY NEED TO CONSIDER THE UNCERTAINTY IN SPEED (\\(\\DELTA V\\)). THE RELATIVE UNCERTAINTY IN A QUANTITY SQUARED (LIKE VELOCITY SQUARED) IS TWICE THE RELATIVE UNCERTAINTY IN THE ORIGINAL QUANTITY WHEN UNCERTAINT\nIES ARE MULTIPLICATIVE AND NOT CORRELATED. THIS CAN BE SEEN BY DIFFERENTIATING THE KINETIC ENERGY EQUATION WITH RESPECT TO \\(V\\):\n\n\\[ \\FRAC{DKE}{DV} = M V \\]\n\nTHE FRACTIONAL UNCERTAINTY (OR RELATIVE UNCERTAINTY) IN KINETIC ENERGY (\\(\\DELTA KE/KE\\)) IS THEN:\n\n\\[ \\FRAC{\\DELTA KE}{KE} = 2 \\TIMES \\FRAC{\\DELTA V}{V} \\]\n\nGIVEN THAT THE STUDENTS ESTIMATE THE UNCERTAINTY IN MEASURED SPEED TO BE 10 PERCENT, OR \\(\\DELTA V/V = 0.10\\), WE FIND:\n\n\\[ \\FRAC{\\DELTA KE}{KE} = 2 \\TIMES 0.10 = 0.20 \\]\n\nTHEREFORE, THE RELATIVE UNCERTAINTY IN KINETIC ENERGY IS \\(20\\%\\).",
+    "correct": false
+  },
+  {
+    "index": 56,
+    "question": "A particle is constrained to move in a circle with a 10-meter radius. At one instant, the particle’s speed is 10 meters per second and is increasing at a rate of 10 meters per second squared. The angle between the particle’s velocity and acceleration vectors is",
+    "choices": [
+      "0°",
+      "30°",
+      "45°",
+      "60°"
+    ],
+    "gold": 2,
+    "pred": "THE PARTICLE'S VELOCITY VECTOR ALWAYS POINTS IN THE DIRECTION OF MOTION ALONG THE CIRCLE. THE ACCELERATION CAN BE BROKEN DOWN INTO TWO COMPONENTS: TANGENTIAL AND RADIAL (CENTRIPETAL). HERE, WE ARE GIVEN THAT THE SPEED IS INCREASING AT A RATE OF \\(10 \\, \\TEXT{M/S}^2\\), WHICH MEANS THERE'S A TANGENTIAL COMPONENT TO THE ACCELERATION EQUAL TO \\( 10 \\, \\TEXT{M/S}^2 \\). THERE ISN’T ANY MENTION OF AN ADDITIONAL RADIAL OR CENTRIPETAL ACCELERATION, SO WE ASSUME IT IS SOLELY DUE TO THE TANGENTIAL INCREASE IN SPEED.\n\nAS BOTH COMPONENTS ARE ALIGNED ALONG THE SAME LINE (THE DIRECTION OF MOTION), THE ANGLE BETWEEN THE PARTICLE'S VELOCITY AND ACCELERATION VECTORS WOULD BE 0° AT THAT INSTANT BECAUSE THEY POINT IN EXACTLY THE SAME DIRECTION AS THERE’S NO CENTRIPETAL FORCE COMPONENT MENTIONED OR CALCULATED FROM GIVEN INFORMATION. HENCE, THE CORRECT ANSWER IS A)",
+    "correct": false
+  },
+  {
+    "index": 57,
+    "question": "If the absolute temperature of a blackbody is increased by a factor of 3, the energy radiated per second per unit area does which of the following?",
+    "choices": [
+      "Decreases by a factor of 81.",
+      "Decreases by a factor of 9.",
+      "Increases by a factor of 9.",
+      "Increases by a factor of 81."
+    ],
+    "gold": 3,
+    "pred": "THE ENERGY RADIATED PER SECOND PER UNIT AREA BY A BLACKBODY IS GIVEN BY STEFAN-BOLTZMANN LAW WHICH STATES THAT IT'S PROPORTIONAL TO THE FOURTH POWER OF ABSOLUTE TEMPERATURE: \\(E \\PROPTO T^4\\). IF THE ABSOLUTE TEMPERATURE (T) IS INCREASED BY A FACTOR OF 3, THEN THE ENERGY RADIATED WILL INCREASE BY \\(3^4\\) OR 81 TIMES. THUS, THE CORRECT ANSWER IS:\n\nD) INCREASES BY A FACTOR OF",
+    "correct": false
+  },
+  {
+    "index": 58,
+    "question": "A magnetic field is directed perpendicular to the plane of a circular coil of area 0.2 m^2 and 250 turns. If the magnetic field is increased from 0.01 T to 0.06 T during a time interval of 0.25 s, the average induced EMF in the coil is",
+    "choices": [
+      "0.04 V",
+      "0.1 V",
+      "2.5 V",
+      "10 V"
+    ],
+    "gold": 3,
+    "pred": "TO FIND THE AVERAGE INDUCED EMF IN THE COIL, WE CAN USE FARADAY'S LAW OF ELECTROMAGNETIC INDUCTION WHICH STATES THAT THE INDUCED EMF (\\( \\VAREPSILON \\)) IN A CIRCUIT IS PROPORTIONAL TO THE RATE OF CHANGE OF MAGNETIC FLUX THROUGH IT. THE FORMULA FOR CALCULATING THIS IS:\n\n\\[ \\VAREPSILON = -N \\FRAC{\\DELTA\\PHI_B}{\\DELTA T} \\]\n\nWHERE \\( N \\) IS THE NUMBER OF TURNS, \\( \\DELTA\\PHI_B \\) IS THE CHANGE IN MAGNETIC FLUX, AND \\( \\DELTA T \\) IS THE TIME INTERVAL OVER WHICH THE CHANGE OCCURS. THE NEGATIVE SIGN INDICATES THE DIRECTION OF INDUCED EMF (LENZ'S LAW), BUT WE ARE LOOKING FOR THE MAGNITUDE HERE SO WE CAN IGNORE IT.\n\nFIRSTLY, CALCULATE THE CHANGE IN MAGNETIC FLUX (\\( \\DELTA\\PHI_B \\)): \nTHE INITIAL MAGNETIC FIELD \\( B_I \\) IS 0.01 T AND FINAL MAGNETIC FIELD \\( B_F \\) IS 0.06 T, WITH AN AREA \\( A = 0.2 M^2\\). THE CHANGE IN THE MAGNETIC FLUX CAN BE CALCULATED BY:\n\n\\[ \\DELTA\\PHI_B = N \\CDOT A \\CDOT (B_F - B_I) \\]\n\nSUBSTITUTING OUR VALUES WE GET:\n\n\\[ \\DELTA\\PHI_B = 250 \\TIMES 0.2 M^2 \\TIMES (0.06 T - 0.01 T) \\]\n\\[ \\DELTA\\PHI_B = 250 \\TIMES 0.2 M^2 \\TIMES 0.05 T \\]\n\\[ \\DELTA\\PHI_B = 250 \\TIMES 0.01 WB \\]\n\\[ \\DELTA\\PHI_B = 2.5 WB (WEBER) \\]\n\nNOW, CALCULATE THE AVERAGE INDUCED EMF USING:\n\n\\[ \\VAREPSILON = -N \\FRAC{\\DELTA\\PHI_B}{\\DELTA T} \\]\n\nTHE TIME INTERVAL \\( \\DELTA T \\) IS 0.25 S. SUBSTITUTING OUR VALUES WE GET:\n\n\\[ \\VAREPSILON = 250 \\TIMES \\FRAC{2.5 WB}{0.25 S} \\]\n\\[ \\VAREPSILON = 250 \\TIMES 10 V \\]\n\\[ \\VAREPSILON = 2500 V \\]\n\nHOWEVER, SINCE THIS VALUE IS UNREALISTIC FOR SUCH A SETUP AND CONTRADICTS THE MULTIPLE-CHOICE OPTIONS PROVIDED, WE SHOULD REEVALUATE OUR CALCULATIONS.\n\nRECALCULATING WITH PROPER ATTENTION TO THE DETAILS:\n\n\\[ \\DELTA\\PHI_B = N \\CDOT A \\CDOT (B_F - B_I) \\]\n\\[ \\DELTA\\PHI_B = 250 \\TIMES 0.2 M^2 \\TIMES (0.06 T - 0.01 T) \\]\n\\[ \\DELTA\\PHI_B = 250 \\TIMES 0.2 M^2 \\TIMES 0.05 T \\]\n\\[ \\DELTA\\PHI_B = 250 \\TIMES 0.01 WB \\]\n\\[ \\DELTA\\PHI_B = 2.5 VS (VOLT-SECONDS) \\]\n\nNOW, CALCULATING THE AVERAGE INDUCED EMF:\n\n\\[ \\VAREPSILON = -N \\FRAC{\\DELTA\\PHI_B}{\\DELTA T} \\]\n\\[ \\VAREPSILON = 250 \\TIMES \\FRAC{2.5 WB}{0.25 S} \\]\n\\[ \\VAREPSILON = 250 \\TIMES 10 V \\]\n\\[ \\VAREPSILON = 2500 VS/V \\]\n\\[ \\VAREPSILON = 10 V \\]\n\nSO THE CORRECT ANSWER IS:",
+    "correct": false
+  },
+  {
+    "index": 59,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "CORRECT ANSWER: C\nIN A REVERSIBLE THERMODYNAMIC PROCESS, BOTH THE SYSTEM AND ITS ENVIRONMENT ARE ALWAYS IN EQUILIBRIUM. THUS, THE TOTAL ENTROPY CHANGE (SYSTEM + ENVIRONMENT) IS ZERO FOR SUCH PROCESSES. IT SHOULD BE NOTED THAT THIS DOES NOT MEAN THERE'S NO CHANGE WITHIN EITHER THE SYSTEM OR THE ENVIRONMENT INDIVIDUALLY; IT MEANS THEIR CHANGES EXACTLY BALANCE EACH OTHER OUT TO MAINTAIN A CONSTANT TOTAL ENTROPY. THIS CONCEPT IS CENTRAL TO THE SECOND LAW OF THERMODYNAMICS, WHICH STATES THAT NATURAL PROCESSES TEND TOWARD A STATE OF MAXIMUM ENTROPY.",
+    "correct": false
+  }
+]

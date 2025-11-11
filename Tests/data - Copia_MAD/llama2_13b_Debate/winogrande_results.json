@@ -1,0 +1,142 @@
+[
+  {
+    "index": 0,
+    "question": "Kenneth went cheap on the gemstone present for Michael and _ was understanding about being a cheapskate.",
+    "options": [
+      "Kenneth",
+      "Michael"
+    ],
+    "gold": "",
+    "pred": "After analyzing the debate between Analyst A and Analyst B, I have determined that the correct answer is:\n\nA) Kenneth.\n\nHere's my reasoning:\n\n1. The sentence \"Kenneth went cheap on the gemstone present for Michael\" implies that Kenneth purchased a gemstone present for Michael at a low cost or \"cheap\" price.\n2. The next part of the sentence \"and _ was understanding about being a cheapskate\" does not logically follow from this premise, as there is no evidence to suggest that Kenneth's decision to buy a cheap gemstone would make him a cheapskate.\n3. Therefore, the correct answer is \"Kenneth,\" as he is the subject of the sentence and the one who went cheap on the gemstone present for Michael.\n\nI hope this answer is helpful! Let me know if you have any further questions or if you would like me to explain my reasoning in more detail.",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "question": "There were more holes in the yard of Amy than Carrie because _ had less dogs at their home.",
+    "options": [
+      "Amy",
+      "Carrie"
+    ],
+    "gold": "",
+    "pred": "Based on the debate above, the correct answer is:\n\nB) Carrie had less dogs at their home.\n\nAnalyst A's reasoning is flawed because they assume that the presence of dogs in a yard directly correlates with the number of holes, which is not supported by any evidence. Analyst B challenges this assumption and points out that other factors such as soil quality, sunlight exposure, and maintenance habits could have a much greater impact on the number of holes in each yard.\n\nTherefore, the correct answer is B) Carrie had less dogs at their home, as it is the only answer choice that explains the comparison between Amy and Carrie based on the information provided.",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Incorrect"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "question": "The dog didn't like its collar but was okay with its leash because the _ was loose on it.",
+    "options": [
+      "collar",
+      "leash"
+    ],
+    "gold": "",
+    "pred": "Based on the debate above, the correct answer is:\n\nMultiple Choice: B - Leash\n\nExplanation: Analyst B provided a more convincing argument by pointing out that the phrase \"the _ was loose on it\" can only be applied to the leash, not the collar. Additionally, the fact that the dog was okay with its leash despite not liking its collar suggests that the leash was loose on the dog, which is the correct answer.",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "question": "The door opened louder than the window because the _ had less grease on its hinges.",
+    "options": [
+      "window",
+      "door"
+    ],
+    "gold": "",
+    "pred": "After reviewing the debate and analysis provided by both Analyst A and Analyst B, I believe the correct answer is:\n\nOption 2: \"door\"\n\nAnalyst A's reasoning, although flawed, provides a clear explanation for why the answer is \"door.\" The sentence is comparing two objects based on their loudness when opened, and the door had less grease on its hinges, suggesting it was opened more quietly than the window.\n\nOn the other hand, Analyst B's argument highlights the lack of context in the sentence, which makes it difficult to determine which entity is truly louder without additional information. However, based on the given information, Option 2 \"door\" is the most logical answer.\n\nTherefore, my final answer is:\n\nOption 2: \"door\"",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "question": "The door opened louder than the window because the _ had more grease on its hinges.",
+    "options": [
+      "window",
+      "door"
+    ],
+    "gold": "",
+    "pred": "After analyzing the debate between Analyst A and Analyst B, I have determined that the correct answer is:\n\nOption 2: 'door'\n\nThe reasoning provided by Analyst B is more comprehensive and logical, taking into account the weight of the door and the grease on its hinges. Therefore, I concur with Analyst B's conclusion that the door opened louder than the window because it had more grease on its hinges.",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  }
+]

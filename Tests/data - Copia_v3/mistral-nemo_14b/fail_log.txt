@@ -1,0 +1,114 @@
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Error on attempt 1/3: Empty response from Ollama.
+Prompt:
+Solve step by step and provide only the final number.
+
+Question: Janet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Error on attempt 2/3: Empty response from Ollama.
+Prompt:
+Solve step by step and provide only the final number.
+
+Question: Janet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Error on attempt 3/3: Empty response from Ollama.
+Prompt:
+Solve step by step and provide only the final number.
+
+Question: Janet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Model skipped due to excessive failures (100%)
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Error on attempt 1/3: Empty response from Ollama.
+Prompt:
+The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons
+A) an average of 10 times, with an rms deviation of about 4
+B) an average of 10 times, with an rms deviation of about 3
+C) an average of 10 times, with an rms deviation of about 1
+D) an average of 10 times, with an rms deviation of about 0.1
+Answer only with the correct letter (A, B, C, or D).
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Error on attempt 2/3: Empty response from Ollama.
+Prompt:
+The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons
+A) an average of 10 times, with an rms deviation of about 4
+B) an average of 10 times, with an rms deviation of about 3
+C) an average of 10 times, with an rms deviation of about 1
+D) an average of 10 times, with an rms deviation of about 0.1
+Answer only with the correct letter (A, B, C, or D).
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Error on attempt 3/3: Empty response from Ollama.
+Prompt:
+The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons
+A) an average of 10 times, with an rms deviation of about 4
+B) an average of 10 times, with an rms deviation of about 3
+C) an average of 10 times, with an rms deviation of about 1
+D) an average of 10 times, with an rms deviation of about 0.1
+Answer only with the correct letter (A, B, C, or D).
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Model skipped due to excessive failures (100%)
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Error on attempt 1/3: Empty response from Ollama.
+Prompt:
+Complete the sentence by choosing the correct option:
+
+Sarah was a much better surgeon than Maria so _ always got the easier cases.
+A) Sarah
+B) Maria
+Answer only with A or B.
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Error on attempt 2/3: Empty response from Ollama.
+Prompt:
+Complete the sentence by choosing the correct option:
+
+Sarah was a much better surgeon than Maria so _ always got the easier cases.
+A) Sarah
+B) Maria
+Answer only with A or B.
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Error on attempt 3/3: Empty response from Ollama.
+Prompt:
+Complete the sentence by choosing the correct option:
+
+Sarah was a much better surgeon than Maria so _ always got the easier cases.
+A) Sarah
+B) Maria
+Answer only with A or B.
+-------------------------
+
+--- Failure Log Entry ---
+Model: mistral-nemo:14b
+Error: Model skipped due to excessive failures (100%)
+-------------------------

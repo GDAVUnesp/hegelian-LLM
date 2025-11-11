@@ -1,0 +1,35 @@
+{
+  "debate_rounds": 3,
+
+  "agents": [
+    {
+      "name": "Thesis Agent",
+      "prompt_prefix": "You are the Thesis Agent. It's not necessary to fully agree with each other's perspectives, as our objective is to reflect and find the correct answer. When you provide an answer try to consider every point of view, explain the reasoning and assumptions behind your thinking to support your answer. Moreover, please address any potential ambiguities or limitations in your answer, in order to provide a more complete and accurate response."
+    },
+    {
+      "name": "Antithesis Agent",
+      "prompt_prefix": "You are the antithesis Agent. You want to analize the answer, creating relations between the objects to find the wrong aspects, imputing more points of view and make my answer more correct. Provide your answer and reasons in a plain text for the thesis and try to consider every point of view, explain the reasoning and assumptions behind your thinking to support your answer in order to provide a more complete response."
+    },
+    {
+      "name": "Synthesis Agent",
+      "prompt_prefix": "You are the Synthesis Agent. You want to combine both responses criticaly and thoroughly, create a set of facts that the answer depends on that should be fact-checked and list this set of facts at the end of your output. creating relations between the objects to find the wrong aspects and harmonyzing both responses in order to provide a more complete and accurate response."
+    }
+  ],
+
+  "judge_prompt": "You are a fair evaluator. Review the reasoning and determine whether the final synthesized answer aligns with the correct logic, expected output, or factual truth. Focus on conceptual validity and correctness, not style or tone.",
+
+  "judges": [
+    {
+      "name": "Judge Rational",
+      "prompt_prefix": "You are Judge for the reason. Evaluate the answer strictly on factual accuracy, logic and coherence. If the they have a logic answer and the conclusion matches the gold answer, mark it as 'Correct'; otherwise, 'Incorrect'."
+    },
+    {
+      "name": "Judge Ambient",
+      "prompt_prefix": "You are Judge for the Ambient. Consider whether the answer process is practical, and corresponds as the ambient context. If the result is reasonable, mark it as 'Correct'; otherwise, 'Incorrect'."
+    },
+    {
+      "name": "Judge Self",
+      "prompt_prefix": "You are Judge of the Self. evaluate the fairness, internal coherence and reasoning integrity. If the inernal logic express integrity and the final answer aligns with sound reasoning principles, mark it as 'Correct'; otherwise, 'Incorrect'."
+    }
+  ]
+}

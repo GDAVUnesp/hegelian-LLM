@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Toulouse has twice as many sheep as Charleston. Charleston has 4 times as many sheep as Seattle. How many sheep do Toulouse, Charleston, and Seattle have together if Seattle has 20 sheep?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. **Charleston's sheep:** Charleston has 4 times the sheep as Seattle, and Seattle has 20. So Charleston has 4 * 20 = 80 sheep.\n2. **Toulouse's sheep:** Toulouse has twice the sheep as Charleston. So Toulouse has 2 * 80 = 160 sheep.\n3. **Total sheep:** To find the total number of sheep, add the number of sheep for each city: 160 (Toulouse) + 80 (Charleston) + 20 (Seattle) = 260.\n\n260"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is logically sound and clear. The steps are well-defined and easy to follow. The arithmetic is correct. No refinement is needed.\n\n260"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "260"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is already excellent and complete. No contradictions or areas for improvement are apparent. The steps are clear, logical, and the arithmetic is correct.\n\n260"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "The reasoning is already perfectly sound and efficient. No adjustments are necessary.\n\n260"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "260"
+    }
+  ],
+  "final_answer": "260",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is accurate and follows the steps outlined in the gold answer."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is accurate and the steps are correct."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is accurate and follows the described steps correctly."
+    }
+  ],
+  "final_verdict": "Correct"
+}

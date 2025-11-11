@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Marie ordered one chicken meal that costs $12, 5 packs of milk that costs $3 each, 4 apples that cost $1.50 each, and some boxes of pizza. Marie paid a total of $50. How many boxes of pizza did Marie order if each box costs $8.50?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. Calculate the cost of the chicken meal: 1 * $12 = $12\n2. Calculate the cost of the milk: 5 * $3 = $15\n3. Calculate the cost of the apples: 4 * $1.50 = $6\n4. Calculate the total cost of the chicken meal, milk, and apples: $12 + $15 + $6 = $33\n5. Subtract the cost of the chicken meal, milk, and apples from the total amount Marie paid: $50 - $33 = $17\n6. Divide the remaining amount by the cost of each box of pizza: $17 / $8.50 = 2\n\n2"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is logically sound and arrives at the correct answer. It's clear, step-by-step, and easy to follow. No refinement is necessary.\n\n2"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "2"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is excellent and complete. No contradictions or areas for improvement are present. The steps are clear, the calculations are accurate, and the final answer is correct.\n\n2"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "2"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "2"
+    }
+  ],
+  "final_answer": "2",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe solution is logically sound and arithmetically accurate, leading to the correct final answer."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is accurate and the steps are clearly shown, leading to the correct final answer of 2. The embedded calculations are also correct."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe solution correctly calculates the cost of each item, sums them, and determines the number of pizza boxes based on the total paid. The final answer of 2 is accurate."
+    }
+  ],
+  "final_verdict": "Correct"
+}

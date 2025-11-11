@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Grandma Jones baked 5 apple pies for the fireman's luncheon.  She cut each pie into 8 pieces and set the five pies out on the buffet table for the guests to serve themselves.  At the end of the evening, after the guests had taken and eaten their pieces of pie, there were 14 pieces of pie remaining.  How many pieces were taken by the guests?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. Calculate the total number of pie pieces: 5 pies * 8 pieces/pie = 40 pieces.\n2. Subtract the remaining pieces from the total pieces: 40 pieces - 14 pieces = 26 pieces.\n\n26"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is sound and clear. No refinement is needed.\n\n26"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "26"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is already very clear and logically sound. There's no need for refinement.\n\n26"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "26"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "26"
+    }
+  ],
+  "final_answer": "26",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer correctly calculates the total pieces (40) and subtracts the remaining pieces (14) to find the number taken (26)."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct. The solution accurately calculates the total number of pie pieces and subtracts the remaining pieces to find the number taken by the guests."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer correctly calculates the total number of pie pieces (40) and subtracts the remaining pieces (14) to find the number taken by the guests (26)."
+    }
+  ],
+  "final_verdict": "Correct"
+}

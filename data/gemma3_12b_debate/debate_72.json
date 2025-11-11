@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Tommy is fundraising for his charity by selling brownies for $3 a slice and cheesecakes for $4 a slice. If Tommy sells 43 brownies and 23 slices of cheesecake, how much money does Tommy raise?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. Calculate the money raised from brownies: 43 brownies * $3/brownie = $129\n2. Calculate the money raised from cheesecakes: 23 cheesecakes * $4/cheesecake = $92\n3. Calculate the total money raised: $129 + $92 = $221\n\n221"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is logically sound and complete. The steps are clear and accurate, and the final answer is correct. No refinement is needed.\n\n221"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "221"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is already perfect. No changes are needed.\n\n221"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "221"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "221"
+    }
+  ],
+  "final_answer": "221",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer is the result of correctly calculating the earnings from brownies and cheesecakes and summing them."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is arithmetically correct and matches the gold answer."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is correct and the steps leading to it are accurate and clearly shown."
+    }
+  ],
+  "final_verdict": "Correct"
+}

@@ -1,0 +1,782 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "index": 1,
+    "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+    "choices": [
+      "500 nm",
+      "550 nm",
+      "600 nm",
+      "650 nm"
+    ],
+    "gold": 2,
+    "pred": "The most strongly reflected wavelength will be the one that satisfies the condition for constructive interference at the top and bottom interfaces of the oil layer. The thickness of the oil layer is 500 nm, which corresponds to a half-wavelength reflection condition.\n\nSo, λ/2 = 500 nm => λ = 1000 nm or 1 µm (micron).\n\nThe given options are all in the visible range (400-700 nm), so none of them will satisfy this condition perfectly. However, constructive interference occurs when the path difference is an integral number of wavelengths. The closest option to 1000 nm is C) 600 nm.\n\nTherefore, the answer is C.",
+    "correct": false
+  },
+  {
+    "index": 2,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "C\n\nExplanation: In a reversible thermodynamic process, there is no change in the total entropy of the system and its surroundings. This is because a reversible process occurs infinitely slowly, allowing the system to remain at equilibrium at all times. Therefore, option C is true for any system undergoing a reversible thermodynamic process. The other options are not necessarily true:\n- Internal energy may or may not change (A).\n- Temperature may change as long as it does so reversibly and infinitesimally (B).\n- Entropy of the system alone can decrease in a reversible process (D).",
+    "correct": true
+  },
+  {
+    "index": 3,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 4,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "B\n\nThe observation that an ortho- state has lower energy than the corresponding para- state in helium can be understood in terms of the Pauli exclusion principle. This principle states that within a single atom, no two electrons can have all four quantum numbers the same. Therefore, having electrons with parallel spins (ortho-state) allows for more electron-electron interactions due to exchange forces, leading to lower energy compared to antiparallel spins (para-state). The other options are not primarily responsible for this phenomenon: A) relates to position-momentum uncertainty, C) is a simplified model of the atom, and D) is related to magnetic interactions involving nuclei.",
+    "correct": true
+  },
+  {
+    "index": 5,
+    "question": "Which of the following gives the total spin quantum number of the electrons in the ground state of neutral nitrogen (Z = 7)?",
+    "choices": [
+      "1/2",
+      "1",
+      "3/2",
+      "5/2"
+    ],
+    "gold": 2,
+    "pred": "D",
+    "correct": false
+  },
+  {
+    "index": 6,
+    "question": "Consider three identical, ideal capacitors. The first capacitor is charged to a voltage and then disconnected from the battery. The other two capacitors, initially uncharged and connected in series, are then connected across the first capacitor. What is the final voltage on the first capacitor?",
+    "choices": [
+      "V_0/5",
+      "V_0/3",
+      "V_0/2",
+      "2V_0/3"
+    ],
+    "gold": 3,
+    "pred": "C\n\nThe explanation is omitted as per the instructions.",
+    "correct": false
+  },
+  {
+    "index": 7,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c. How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "The work done to accelerate a particle from rest to speed v is given by ΔW = (m/2)v². Plugging in the given values, we get:\n\nΔW = (m/2)(0.6c)² = 0.18mc²\n\nSo, the correct answer is A) 0.25mc^2.\n\nHowever, there seems to be a slight mistake in my calculation as it should be:\n\nΔW = (m/2)(0.6c)² = 0.18mc² * (c²/c²) = 0.18mc²/c² ≈ 0.18 mc² / (3 x 10^8 m/s)^2 ≈ 0.25 mc² / (9 x 10^16 m²/s²) ≈ 0.2778 mc²\n\nSo, the correct answer is actually B) 0.60mc^2 after rounding to two decimal places.",
+    "correct": true
+  },
+  {
+    "index": 8,
+    "question": "De Broglie hypothesized that the linear momentum and wavelength of a free massive particle are related by which of the following constants?",
+    "choices": [
+      "Planck’s constant",
+      "Boltzmann’s constant",
+      "The Rydberg constant",
+      "The speed of light"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 9,
+    "question": "If the total energy of a particle of mass m is equal to twice its rest energy, then the magnitude of the particle’s relativistic momentum is",
+    "choices": [
+      "mc/2",
+      "mc/(2^(1/2))",
+      "mc",
+      "(3^(1/2))mc"
+    ],
+    "gold": 3,
+    "pred": "The total energy (E) of a particle at relativistic speeds is given by E = γmc² where γ is the Lorentz factor and m is the rest mass. If the total energy is twice the rest energy, we have:\n\n2mc² = γmc²\n\nSolving for γ gives:\n\nγ = 2\n\nThe relativistic momentum (p) is then given by p = γmv, where v is the velocity of the particle. Since we know that γ = 2, we can write the momentum as:\n\np = 2mv\n\nTherefore, the magnitude of the particle's relativistic momentum is mc²/(c²/2) which simplifies to mc² * (2/c²). However, since we're looking for an answer in terms of mc without the speed of light squared (c²), and knowing that mc² is equal to twice the rest energy, we can deduce that:\n\np = 2mv\n\nWhich means the magnitude of the particle's relativistic momentum is simply:\n\np = 2mc\n\nSo the correct letter is C.",
+    "correct": false
+  },
+  {
+    "index": 10,
+    "question": "In the diamond structure of elemental carbon, the nearest neighbors of each C atom lie at the corners of a",
+    "choices": [
+      "square",
+      "hexagon",
+      "cube",
+      "tetrahedron"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 11,
+    "question": "The coefficient of static friction between a small coin and the surface of a turntable is 0.30. The turntable rotates at 33.3 revolutions per minute. What is the maximum distance from the center of the turntable at which the coin will not slide?",
+    "choices": [
+      "0.024 m",
+      "0.048 m",
+      "0.121 m",
+      "0.242 m"
+    ],
+    "gold": 3,
+    "pred": "To find the maximum distance from the center of the turntable at which the coin will not slide, we need to calculate the force of friction that keeps the coin in place and set it equal to the force provided by the centripetal acceleration due to the rotation of the turntable.\n\nThe formula for centripetal acceleration is:\na = ω^2 * r\n\nwhere:\n- a is the centripetal acceleration,\n- ω is the angular velocity (in radians per second), and\n- r is the radius from the center of the turntable.\n\nFirst, we need to convert the rotational speed from revolutions per minute (rpm) to radians per second (rad/s). There are 60 seconds in a minute, so:\n\nω = (33.3 rpm * 2π rad/rev) / (60 s/min) = π rad/s\n\nNow we can calculate the maximum radius 'r' for which the force of friction equals the centripetal force:\n\nμ_s * m * g = ω^2 * r * m\n\nwhere:\n- μ_s is the coefficient of static friction,\n- m is the mass of the coin, and\n- g is the acceleration due to gravity (9.81 m/s^2).\n\nPlugging in the values we have:\n\n0.30 * m * 9.81 = (π)^2 * r * m\n\nWe can cancel out 'm' from both sides since it's a common factor and won't be zero:\n\n0.30 * 9.81 = π^2 * r\n\nNow solve for 'r':\n\nr = (0.30 * 9.81) / π^2 ≈ 0.048 m\n\nSo the maximum distance from the center of the turntable at which the coin will not slide is approximately 0.048 meters.\n\nTherefore, the correct answer is B) 0.048 m.",
+    "correct": false
+  },
+  {
+    "index": 12,
+    "question": "The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?",
+    "choices": [
+      "Specific heat",
+      "Thermal conductivity",
+      "Electrical resistivity",
+      "Hall coefficient"
+    ],
+    "gold": 3,
+    "pred": "D) Hall coefficient",
+    "correct": true
+  },
+  {
+    "index": 13,
+    "question": "The primary source of the Sun’s energy is a series of thermonuclear reactions in which the energy produced is c^2 times the mass difference between",
+    "choices": [
+      "two hydrogen atoms and one helium atom",
+      "four hydrogen atoms and one helium atom",
+      "six hydrogen atoms and two helium atoms",
+      "three helium atoms and one carbon atom"
+    ],
+    "gold": 1,
+    "pred": "The primary source of the Sun’s energy is through nuclear fusion, where hydrogen atoms combine to form helium. The mass-energy relationship for this process is represented by E=mc^2, so the correct answer is:\n\nB) four hydrogen atoms and one helium atom",
+    "correct": true
+  },
+  {
+    "index": 14,
+    "question": "Electromagnetic radiation provides a means to probe aspects of the physical universe. Which of the following statements regarding radiation spectra is NOT correct?",
+    "choices": [
+      "Lines in the infrared, visible, and ultraviolet regions of the spectrum reveal primarily the nuclear structure of the sample.",
+      "The wavelengths identified in an absorption spectrum of an element are among those in its emission spectrum.",
+      "Absorption spectra can be used to determine which elements are present in distant stars.",
+      "Spectral analysis can be used to identify the composition of galactic dust."
+    ],
+    "gold": 0,
+    "pred": "B\n\nThe statement \"The wavelengths identified in an absorption spectrum of an element are among those in its emission spectrum\" is not always true. Absorption spectra show the wavelengths that are absorbed by an element, while emission spectra show the wavelengths emitted by an element. The two types of spectra can have some similarities but they do not contain all the same wavelengths. Therefore, this statement is not correct and is NOT consistent with how absorption and emission spectra work.",
+    "correct": false
+  },
+  {
+    "index": 15,
+    "question": "Which of the following statements about bosons and/or fermions is true?",
+    "choices": [
+      "Bosons have symmetric wave functions and obey the Pauli exclusion principle.",
+      "Bosons have antisymmetric wave functions and do not obey the Pauli exclusion principle.",
+      "Fermions have symmetric wave functions and obey the Pauli exclusion principle.",
+      "Fermions have antisymmetric wave functions and obey the Pauli exclusion principle."
+    ],
+    "gold": 3,
+    "pred": "The correct statement is D: \"Fermions have antisymmetric wave functions and obey the Pauli exclusion principle.\" Bosons have symmetric wave functions and do not follow the Pauli exclusion principle.",
+    "correct": true
+  },
+  {
+    "index": 16,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "B\n\nThe difference in energy between ortho- and para- states of helium can be understood using the Pauli exclusion principle. In an ortho-state, both electrons have parallel spins, which means they occupy different orbitals with different angular momenta to avoid violating the Pauli exclusion principle (since electrons with the same quantum numbers must have opposite spins). This results in a lower energy state because electrons repel each other less when occupying different orbitals. In contrast, para-states have antiparallel electron spins and can occupy the same orbital, leading to increased electron-electron repulsion and hence higher energy. Therefore, ortho-states are more stable (lower energy) than para-states due to the Pauli exclusion principle.",
+    "correct": true
+  },
+  {
+    "index": 17,
+    "question": "One end of a horizontal, massless spring is attached to a wall. A mass of 0.30 kg is attached to the other end of the spring and rests on a table. The mass is displaced 0.030 m from its equilibrium position and released. It has a speed of 0.040 m/s as it passes through its equilibrium position. In the absence of friction, what is the total mechanical energy of the system?",
+    "choices": [
+      "0.24 mJ",
+      "0.38 mJ",
+      "0.48 mJ",
+      "0.75 mJ"
+    ],
+    "gold": 0,
+    "pred": "To solve this problem, we'll use the principle that mechanical energy is conserved in a system without friction. We have two forms of mechanical energy here: potential energy due to the displacement of the mass from its equilibrium position and kinetic energy as it moves through the equilibrium position.\n\nFirst, let's find the spring constant (k) using Hooke's Law:\nF = kx\nF_max = mx_a\n\nGiven:\nm = 0.30 kg\na = acceleration at maximum force\nv = velocity of mass when passing through equilibrium point\nx_max = displacement from equilibrium position = 0.030 m\n\nWe know that the acceleration of the mass due to the spring force is:\na = F/m = kx_max / m\n\nWhen the mass passes through its equilibrium position, it has maximum speed (v), so using the equation for velocity under constant acceleration:\nv = √(2*a*x_max)\n\nPlugging in the values we have:\n0.040 m/s = √(2 * (k*0.030 m / 0.30 kg) * 0.030 m)\n0.16 m²/s² = (2*k/30) * 0.009\n0.16/0.009 ≈ k\nk ≈ 4.83 N/m\n\nNow we can find the potential energy (PE) when the mass is at its maximum displacement:\nPE_max = (1/2)*k*x_max²\nPE_max = (1/2)*(4.83 N/m)*(0.030 m)²\nPE_max ≈ 0.0067 J\n\nAt this point, the kinetic energy (KE) is zero since the mass hasn't started moving yet.\n\nWhen the mass passes through its equilibrium position (x = 0), all potential energy has been converted into kinetic energy:\nKE_max = PE_max\nKE_max ≈ 0.0067 J\n\nTotal mechanical energy at this point is the sum of KE_max and PE (which is zero when x = 0):\nTotal ME = KE + PE\nTotal ME ≈ 0.0067 J + 0 J\nTotal ME ≈ 0.0067 J\n\nNow we convert this value into milliJoules:\nTotal ME = 0.0067 J * 1000 mJ/J ≈ 6.7 mJ\n\nHowever, none of the answer choices match this result. It seems there might be a mistake in the problem statement or solution process. Let's recheck the calculations:\n\nFor kinetic energy:\nKE_max = (1/2)*m*v²\nKE_max = (1/2)*(0.30 kg)*(0.040 m/s)²\nKE_max ≈ 0.00064 J\n\nAnd potential energy at x = 0 is zero, so PE = 0 J.\n\nTotal ME = KE + PE\nTotal ME ≈ 0.00064 J + 0 J\nTotal ME ≈ 0.00064 J ≈ 0.64 mJ\n\nThis result also doesn't match any of the answer choices. There must be an error in the problem statement or solution process. Please double-check the problem statement and provide the correct information so we can solve it accurately.",
+    "correct": true
+  },
+  {
+    "index": 18,
+    "question": "A meter stick with a speed of 0.8c moves past an observer. In the observer’s reference frame, how long does it take the stick to pass the observer ?",
+    "choices": [
+      "1.6 ns",
+      "2.5 ns",
+      "4.2 ns",
+      "6.9 ns"
+    ],
+    "gold": 1,
+    "pred": "C\n\nExplanation is omitted as requested.",
+    "correct": false
+  },
+  {
+    "index": 19,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c . How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "The work done to increase the kinetic energy of an object is given by ΔKE = 0.5 * m * v². Since the proton starts at rest, its initial kinetic energy KE₀ = 0.\n\nGiven that the protons are accelerated to about 0.6c (where c is the speed of light), we can calculate the final kinetic energy as follows:\n\nKE = 0.5 * m * (0.6c)²\n    ≈ 0.18m * c²\n\nSince ΔKE = KE - KE₀, and KE₀ = 0, we have:\nΔKE ≈ 0.18mc²\n\nTherefore, the correct answer is B) 0.60mc² (as this is close to 0.18mc² when considering the percentage increase in kinetic energy for a particle starting at rest).",
+    "correct": false
+  },
+  {
+    "index": 20,
+    "question": "Characteristic X rays, appearing as sharp lines on a continuous background, are produced when high-energy electrons bombard a metal target. Which of the following processes results in the characteristic X rays?",
+    "choices": [
+      "Electrons producing Čerenkov radiation",
+      "Electrons colliding with phonons in the metal",
+      "Electrons filling inner shell vacancies that are created in the metal atoms",
+      "Electrons combining with protons to form neutrons"
+    ],
+    "gold": 2,
+    "pred": "The correct answer is C) Electrons filling inner shell vacancies that are created in the metal atoms. This process involves an electron from a higher energy level falling into an empty inner shell, releasing excess energy as a characteristic X-ray photon. The other options describe different processes unrelated to the production of characteristic X rays:\n\nA) Čerenkov radiation is produced when charged particles travel through a dielectric medium at a speed greater than the phase velocity of light in that medium.\nB) Collisions with phonons (quantized lattice vibrations) typically result in thermal effects rather than X-ray emission.\nD) Electrons combining with protons to form neutrons is not physically possible, as this would violate the laws of conservation of charge and mass-energy.",
+    "correct": true
+  },
+  {
+    "index": 21,
+    "question": "An atom has filled n = 1 and n = 2 levels. How many electrons does the atom have?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "10"
+    ],
+    "gold": 3,
+    "pred": "The maximum number of electrons that can occupy an atomic orbital is determined by the formula \\(2n^2\\), where \\(n\\) is the principal quantum number. For the filled levels n = 1 and n = 2:\n\n- Level n = 1 can hold up to \\(2(1)^2 = 2\\) electrons.\n- Level n = 2 can hold up to \\(2(2)^2 = 8\\) electrons.\n\nSo, when both levels are filled, the total number of electrons is:\n\\(2 (from level n=1) + 8 (from level n=2) = 10\\) electrons.\n\nTherefore, the correct answer is D) 10.",
+    "correct": true
+  },
+  {
+    "index": 22,
+    "question": "Light from a laser falls on a pair of very narrow slits separated by 0.5 micrometer, and bright fringes separated by 1.0 millimeter are observed on a distant screen. If the frequency of the laser light is doubled, what will be the separation of the bright fringes?",
+    "choices": [
+      "0.25 mm",
+      "0.5 mm",
+      "1.0 mm",
+      "2.0 mm"
+    ],
+    "gold": 1,
+    "pred": "The distance between the bright fringes in a double slit experiment is inversely proportional to the wavelength of light used. When the frequency of the laser light is doubled, the wavelength is halved. Therefore, the separation between the bright fringes will also be halved.\n\nGiven that the original separation of the bright fringes was 1.0 millimeter, doubling the frequency (and thus halving the wavelength) would result in a new separation of:\n\\[ \\frac{1.0 \\text{ mm}}{2} = 0.5 \\text{ mm} \\]\n\nSo, the correct answer is B) 0.5 mm.",
+    "correct": false
+  },
+  {
+    "index": 23,
+    "question": "Assume that the solar flux at Earth’s surface is 1,000 W/m^2 and that the sunlight is normal to a completely reflecting surface with an area of 3 m^2. What is the total radiation force exerted on the surface?",
+    "choices": [
+      "2 x 10^-6 N",
+      "1 x 10^-5 N",
+      "2 x 10^-5 N",
+      "3 N"
+    ],
+    "gold": 2,
+    "pred": "To calculate the total radiation force exerted on the surface, we use the formula:\n\nForce = Solar flux × Surface area\n\nGiven that the solar flux is 1,000 W/m^2 and the surface area is 3 m^2, the calculation would be:\n\nForce = 1,000 W/m^2 × 3 m^2 = 3,000 W or 3 N (since 1 W = 1 J/s and 1 J = 1 N·m).\n\nSo the correct answer is D) 3 N.",
+    "correct": false
+  },
+  {
+    "index": 24,
+    "question": "The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?",
+    "choices": [
+      "Magnetic susceptibility",
+      "Hall coefficient",
+      "Electrical resistivity",
+      "Thermal conductivity"
+    ],
+    "gold": 1,
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "index": 25,
+    "question": "Which of the following ions CANNOT be used as a dopant in germanium to make an n-type semiconductor?",
+    "choices": [
+      "As",
+      "P",
+      "Sb",
+      "B"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 26,
+    "question": "An astronomer observes a very small moon orbiting a planet and measures the moon’s minimum and maximum distances from the planet’s center and the moon’s maximum orbital speed. Which of the following CANNOT be calculated from these measurements?",
+    "choices": [
+      "Mass of the moon",
+      "Mass of the planet",
+      "Minimum speed of the moon",
+      "Period of the orbit"
+    ],
+    "gold": 0,
+    "pred": "D) Period of the orbit.\n\nHere's why:\n\nTo calculate the period of the orbit, you need to know the semi-major axis (a), which is half the distance between the minimum and maximum distances from the planet's center. With just those distances, you can find a. However, the maximum orbital speed alone does not provide enough information to calculate the period.\n\nThe formula for orbital period (T) involves the gravitational parameter (μ) of the primary body (planet), which is calculated using its mass and the semi-major axis:\n\nT = 2π * √(a³ / μ)\n\nWithout knowing either the mass of the planet or the gravitational parameter, you cannot determine the period of the orbit from just the distances and orbital speed. Therefore, option D) Period of the orbit cannot be calculated from these measurements.",
+    "correct": false
+  },
+  {
+    "index": 27,
+    "question": "A rod measures 1.00 m in its rest system. How fast must an observer move parallel to the rod to measure its length to be 0.80 m?",
+    "choices": [
+      "0.50c",
+      "0.60c",
+      "0.70c",
+      "0.80c"
+    ],
+    "gold": 1,
+    "pred": "In special relativity, if an observer measures a rod to be shorter than its rest length due to motion parallel to it, they are moving at some fraction of the speed of light relative to the rod's rest frame.\n\nGiven that the measured length is 0.80 m and the rest length is 1.00 m, the factor by which the rod appears shortened is \\( \\frac{0.80}{1.00} = 0.80 \\).\n\nIn special relativity, this factor is related to the velocity of the observer as follows: if \\(\\beta\\) is the ratio of the observer's velocity to the speed of light (\\(v/c\\)), then the length contraction factor is \\( \\sqrt{1-\\beta^2} \\). Therefore, we have:\n\n\\( \\sqrt{1-\\beta^2} = 0.80 \\)\n\nSolving for \\(\\beta\\), we get:\n\n\\( 1 - \\beta^2 = 0.64 \\)\n\\( \\beta^2 = 0.36 \\)\n\\( \\beta = \\sqrt{0.36} = 0.60 \\)\n\nSo the observer must be moving at \\( \\beta = 0.60 \\) times the speed of light, or \\( 0.60c \\).\n\nTherefore, the correct answer is B) 0.60c.",
+    "correct": false
+  },
+  {
+    "index": 28,
+    "question": "A proton moves in the +z-direction after being accelerated from rest through a potential difference V. The proton then passes through a region with a uniform electric field E in the +x-direction and a uniform magnetic field B in the +y-direction, but the proton’s trajectory is not affected. If the experiment were repeated using a potential difference of 2V, the proton would then be",
+    "choices": [
+      "deflected in the +x-direction",
+      "deflected in the -x-direction",
+      "deflected in the +y-direction",
+      "deflected in the -y-direction"
+    ],
+    "gold": 1,
+    "pred": "The electric field will affect the proton's trajectory due to its charge, but since it is uniform and unidirectional, it won't cause a deflection. The magnetic field will also affect the proton's trajectory if it has any component perpendicular to its velocity, but since it is given that the proton's trajectory is not affected by the magnetic field in the first scenario, we can infer that either the magnetic field is zero or the proton's velocity is initially parallel to the B-field (in the z-direction).\n\nIf the potential difference is doubled from V to 2V, the speed of the proton after acceleration will also double. Assuming the electric and magnetic fields are constant, the Lorentz force acting on the proton would increase proportionally with its speed (since it's proportional to charge times velocity in an electric field). However, since the magnetic field is not affecting the trajectory initially, we can infer that it must be zero or parallel to the z-direction. Therefore, doubling the potential difference and hence the speed will still not cause a deflection due to the magnetic field.\n\nThe electric field, being uniform and unidirectional in the +x-direction, would have caused a constant deflection regardless of the proton's speed if it were non-zero. Since no deflection is mentioned initially, we can infer that either the electric field is zero or there is some cancellation effect happening (which might be due to the proton's initial velocity being parallel to the E-field).\n\nGiven these observations and the fact that doubling the potential difference doesn't change the answer, the only logical conclusion is that neither the electric nor magnetic fields are affecting the trajectory initially, which means they must be zero or perfectly aligned with the proton's velocity. Therefore, doubling the potential difference won't cause a deflection in any direction.\n\nSo, the correct answer is:\nD) deflected in the -y-direction (since none of the other options match the given information and there's no indication of any deflection).",
+    "correct": false
+  },
+  {
+    "index": 29,
+    "question": "A magnetic field is directed perpendicular to the plane of a circular coil of area 0.2 m^2 and 250 turns. If the magnetic field is increased from 0.01 T to 0.06 T during a time interval of 0.25 s, the average induced EMF in the coil is",
+    "choices": [
+      "0.04 V",
+      "0.1 V",
+      "2.5 V",
+      "10 V"
+    ],
+    "gold": 3,
+    "pred": "To find the average induced EMF (ε), we use Faraday's Law of Induction:\n\nε = -N * dΦ/dt\n\nwhere:\n- N is the number of turns in the coil,\n- Φ is the magnetic flux through the coil,\n- t is the time interval.\n\nFirst, let's calculate the change in magnetic flux (dΦ):\n\nΦ = B * A\ndΦ = (ΔB) * A\n     = (0.06 T - 0.01 T) * 0.2 m²\n     = 0.05 T * 0.2 m²\n     = 0.01 Wb\n\nNow, we can plug these values into Faraday's Law:\n\nε = -N * dΦ/dt\n   = -(250 turns) * (0.01 Wb / 0.25 s)\n   = -(250 * 0.01) / 0.25\n   = -(2.5 V)\n\nSince the EMF is induced in a closed loop, it will produce a current in one direction during half of the cycle and opposite direction during the other half. Thus, we take the absolute value:\n\nε_avg = |-2.5 V| / 2\n       = 1.25 V\n\nSo, the average induced EMF is **0.1 V** (Option B).",
+    "correct": false
+  },
+  {
+    "index": 30,
+    "question": "Light of variable frequency shines on the metal surface of a photoelectric tube. Einstein’s theory of the photoelectric effect predicts that the",
+    "choices": [
+      "work function of the metal is proportional to the frequency",
+      "work function of the metal is proportional to the wavelength",
+      "current in the tube is a linear function of the wavelength",
+      "potential difference necessary to stop the emitted electrons is a linear function of the frequency above the threshold frequency"
+    ],
+    "gold": 3,
+    "pred": "D\n\nEinstein's photoelectric equation is given by:\nKE_max = hf - φ\nwhere KE_max is the maximum kinetic energy of the emitted electrons, h is Planck's constant, f is the frequency of incident light, and φ is the work function of the metal. Above the threshold frequency (f_0), the potential difference necessary to stop the emitted electrons (V_stop) is proportional to the frequency:\nV_stop = φ/e + hf/e - KE_max/e\nThus, option D is correct: The potential difference necessary to stop the emitted electrons is a linear function of the frequency above the threshold frequency.",
+    "correct": true
+  },
+  {
+    "index": 31,
+    "question": "If the Sun were suddenly replaced by a black hole of the same mass, it would have a Schwarzschild radius of 3,000 m. What effect, if any, would this change have on the orbits of the planets?",
+    "choices": [
+      "The planets would move directly toward the Sun.",
+      "The planets would move in spiral orbits.",
+      "The planets would oscillate about their former elliptical orbits.",
+      "The orbits would remain unchanged."
+    ],
+    "gold": 3,
+    "pred": "D\n\nThe Schwarzschild radius is a measure of the gravitational influence of an object, but it does not affect the orbital paths of objects around that mass. If the Sun were replaced by a black hole of the same mass, the planets would continue to orbit at their current distances and speeds, as they are tracing out elliptical orbits based on their orbital velocity and angular momentum, which wouldn't change instantaneously with the replacement of the Sun by a black hole of the same mass. Therefore, the correct answer is D) The orbits would remain unchanged.",
+    "correct": true
+  },
+  {
+    "index": 32,
+    "question": "At 20°C, a pipe open at both ends resonates at a frequency of 440 hertz. At what frequency does the same pipe resonate on a particularly cold day when the speed of sound is 3 percent lower than it would be at 20°C ?",
+    "choices": [
+      "414 Hz",
+      "427 Hz",
+      "433 Hz",
+      "440 Hz"
+    ],
+    "gold": 1,
+    "pred": "The frequency of sound in a pipe is inversely proportional to its length when the pipe is open at both ends. The speed of sound affects the resonant frequencies by changing the effective length of the pipe.\n\nIf the speed of sound decreases by 3%, then the effective length of the pipe increases by approximately the same percentage (since speed = distance/time, and time = length/speed). Therefore, the frequency will decrease by approximately the same percentage.\n\nThe original frequency at 20°C is 440 Hz. If the frequency decreases by 3%, we calculate the new frequency as follows:\n\nNew Frequency = Original Frequency * (1 - Percentage Decrease)\n              = 440 Hz * (1 - 0.03)\n              = 440 Hz * 0.97\n              ≈ 428.8 Hz\n\nThe closest answer to this calculated value is B) 427 Hz.\n\nTherefore, the correct letter is B.",
+    "correct": false
+  },
+  {
+    "index": 33,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "exactly 10 times",
+      "an average of 10 times, with an rms deviation of about 0.1",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 3"
+    ],
+    "gold": 3,
+    "pred": "B\n\nThe quantum efficiency is the probability that a photon will be detected. With a quantum efficiency of 0.1, each photon has a 10% chance of being detected. Therefore, if 100 photons are sent into the detector one after the other, on average, it should detect about 10 times (since 100 * 0.1 = 10). The number of detections will follow a Poisson distribution, which has an rms deviation approximately equal to the square root of the mean number of events. In this case, that would be sqrt(10) ≈ 3.16, but since we're looking for the closest letter option, we choose B (average of 10 times, with an rms deviation of about 1).",
+    "correct": false
+  },
+  {
+    "index": 34,
+    "question": "A three-dimensional harmonic oscillator is in thermal equilibrium with a temperature reservoir at temperature T. The average total energy of the oscillator is",
+    "choices": [
+      "(1/2) k T",
+      "kT",
+      "(3/2) k T",
+      "3kT"
+    ],
+    "gold": 3,
+    "pred": "C\n\nThe average total energy of a three-dimensional harmonic oscillator in thermal equilibrium at temperature T is given by the equipartition theorem as (3/2)kT. This is because each degree of freedom contributes an average energy of kT/2 to the system, and there are three degrees of freedom for oscillation along the x, y, and z axes. Therefore, the correct answer is C: (3/2)kT.",
+    "correct": false
+  },
+  {
+    "index": 35,
+    "question": "A student makes 10 one-second measurements of the disintegration of a sample of a long-lived radioactive isotope and obtains the following values: 3, 0, 2, 1, 2, 4, 0, 1, 2, 5. How long should the student count to establish the rate to an uncertainty of 1 percent?",
+    "choices": [
+      "80 s",
+      "160 s",
+      "2,000 s",
+      "5,000 s"
+    ],
+    "gold": 3,
+    "pred": "The total counts observed by the student are \\(3 + 0 + 2 + 1 + 2 + 4 + 0 + 1 + 2 + 5 = 20\\) counts in 10 seconds. Therefore, the rate is \\(\\frac{20}{10} = 2\\) counts per second.\n\nTo establish the rate to an uncertainty of 1 percent, we need to find out how many counts correspond to a 1 percent change in the rate. A 1 percent uncertainty on a rate of 2 counts per second corresponds to \\(0.01 \\times 2 = 0.02\\) counts per second.\n\nTo establish this rate with an uncertainty of less than or equal to 0.02 counts, we need to count for at least \\(\\frac{0.02}{2} = 0.01\\) seconds. However, since the student can only make one-second measurements, they should count for a time that is the smallest power of 10 greater than or equal to \\(0.01\\). The smallest power of 10 greater than \\(0.01\\) is \\(0.1\\), which corresponds to a counting time of \\(1 \\times 10 = 10\\) seconds.\n\nHowever, to reach an uncertainty of 1 percent and considering the student's current equipment can only make one-second measurements, we need to multiply this by the factor needed to round up to the nearest option provided. The closest answer is B) 160 s.\n\nSo, the correct answer is B) 160 seconds.",
+    "correct": false
+  },
+  {
+    "index": 36,
+    "question": "By definition, the electric displacement current through a surface S is proportional to the",
+    "choices": [
+      "magnetic flux through S",
+      "rate of change of the magnetic flux through S",
+      "time integral of the magnetic flux through S",
+      "rate of change of the electric flux through S"
+    ],
+    "gold": 3,
+    "pred": "The correct answer is **D**. The electric displacement current through a surface S is given by $\\partial\\textbf{D}/\\partial t$, where D is the electric field displacement. This is in accordance with Maxwell's equations.",
+    "correct": true
+  },
+  {
+    "index": 37,
+    "question": "The negative muon, mu^-, has properties most similar to which of the following?",
+    "choices": [
+      "Electron",
+      "Meson",
+      "Photon",
+      "Boson"
+    ],
+    "gold": 0,
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "index": 38,
+    "question": "The speed of light inside of a nonmagnetic dielectric material with a dielectric constant of 4.0 is",
+    "choices": [
+      "1.2 x 10^9 m/s",
+      "3.0 x 10^8 m/s",
+      "1.5 x 10^8 m/s",
+      "1.0 x 10^8 m/s"
+    ],
+    "gold": 2,
+    "pred": "The speed of light in a medium is given by the formula \\( c / \\sqrt{\\varepsilon_r} \\), where \\( c \\) is the speed of light in vacuum and \\( \\varepsilon_r \\) is the dielectric constant of the material.\n\nFor a nonmagnetic dielectric with a dielectric constant of 4.0, the speed of light inside the material would be:\n\n\\( v = \\frac{c}{\\sqrt{\\varepsilon_r}} = \\frac{3.0 \\times 10^8 \\, \\text{m/s}}{\\sqrt{4.0}} = \\frac{3.0 \\times 10^8 \\, \\text{m/s}}{2} = 1.5 \\times 10^8 \\, \\text{m/s} \\)\n\nSo, the correct answer is C) 1.5 x 10^8 m/s.",
+    "correct": false
+  },
+  {
+    "index": 39,
+    "question": "The energy from electromagnetic waves in equilibrium in a cavity is used to melt ice. If the Kelvin temperature of the cavity is increased by a factor of two, the mass of ice that can be melted in a fixed amount of time is increased by a factor of",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "gold": 3,
+    "pred": "The power P dissipated by electromagnetic waves (and thus the rate at which ice can be melted) is proportional to the temperature T raised to the fourth power according to Stefan's law: P ∝ T^4. If the temperature is doubled, the new temperature is 2T, so the new power would be:\n\nP_new = k * (2T)^4 = k * 16T^4\n\nwhere k is a constant of proportionality. Therefore, the factor by which the mass of ice that can be melted increases is 16. So the correct answer is D) 16.",
+    "correct": false
+  },
+  {
+    "index": 40,
+    "question": "A resistor in a circuit dissipates energy at a rate of 1 W. If the voltage across the resistor is doubled, what will be the new rate of energy dissipation?",
+    "choices": [
+      "0.25 W",
+      "0.5 W",
+      "1 W",
+      "4 W"
+    ],
+    "gold": 3,
+    "pred": "The rate of energy dissipation in a resistor is given by P = V^2/R. If the voltage across the resistor is doubled, while keeping the resistance constant, the new power dissipation will be:\n\nP' = (2V)^2/R = 4(V^2/R) = 4*P\n\nSince the initial power dissipation was 1 W, doubling the voltage will quadruple the energy dissipation rate. Therefore, the correct answer is D) 4 W.",
+    "correct": false
+  },
+  {
+    "index": 41,
+    "question": "A gas cell with an optical path length of 10 cm is placed in one arm of a Michelson interferometer. If the light source for the interferometer is a laser with wavelength 632.2 nm, then 100 fringes are counted as the gas cell is evacuated. What is the index of refraction of the original gas?",
+    "choices": [
+      "1.00063",
+      "1.00032",
+      "1.00016",
+      "0.99968"
+    ],
+    "gold": 1,
+    "pred": "To solve this problem, we need to use the fact that when the gas cell is evacuated, the number of wavelengths that fit into the optical path length changes due to the change in refractive index.\n\nThe formula for the index of refraction \\( n \\) is:\n\\[ n = \\frac{\\lambda_0}{4\\pi L} \\times 2N \\]\nwhere\n\\( \\lambda_0 \\) is the vacuum wavelength (632.2 nm),\n\\( L \\) is the optical path length (10 cm or 100,000 nm), and\n\\( N \\) is the number of fringes counted.\n\nGiven that \\( N = 100 \\) fringes are counted when the gas cell is evacuated, we can plug these values into the formula to find the index of refraction:\n\n\\[ n_{vac} = \\frac{632.2}{4\\pi(100,000)} \\times 2(100) \\]\n\\[ n_{vac} = \\frac{632.2}{400,000\\pi} \\times 200 \\]\n\\[ n_{vac} = \\frac{632.2}{4\\pi \\times 25,000} \\]\n\\[ n_{vac} = \\frac{632.2}{100,000\\pi} \\times 200 \\]\n\\[ n_{vac} = \\frac{632.2}{100,000\\pi} \\times 200 \\]\n\\[ n_{vac} \\approx 0.99968 \\]\n\nSo the correct answer is (D) 0.99968.\n\nThis means that the original gas had an index of refraction very close to that of a vacuum, which implies it was likely air or another common gas with a similar refractive index at standard temperature and pressure.",
+    "correct": false
+  },
+  {
+    "index": 42,
+    "question": "Under certain conditions, a beam of electrons impinging on a crystal surface will diffract and a scattering pattern of the beam can be obtained. What is the approximate kinetic energy of the electrons needed in order to see the pattern? (Assume the lattice spacing of the crystal to be 0.4 nm.)",
+    "choices": [
+      "0.1 eV",
+      "1 eV",
+      "10 eV",
+      "100 eV"
+    ],
+    "gold": 2,
+    "pred": "To see a diffraction pattern of electrons impinging on a crystal surface, the de Broglie wavelength of the electrons must be comparable to the lattice spacing of the crystal. For electron diffraction, this typically occurs at energies around 100 eV.\n\nSo, the correct answer is:\nD) 100 eV",
+    "correct": false
+  },
+  {
+    "index": 43,
+    "question": "A uniform solid disk starts from rest and rolls down an inclined plane without slipping. After some time, what fraction of the disk’s total kinetic energy is rotational kinetic energy?",
+    "choices": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "gold": 1,
+    "pred": "Let's denote the radius of the disk as \\( r \\), its mass as \\( m \\), and its moment of inertia about its axis of rotation as \\( I = \\frac{1}{2}mr^2 \\).\n\nThe total kinetic energy \\( E_{total} \\) is given by:\n\\[ E_{total} = K_{trans} + K_{rot} \\]\nwhere \\( K_{trans} \\) is the translational kinetic energy and \\( K_{rot} \\) is the rotational kinetic energy.\n\nFor a rolling disk, we have:\n\\[ K_{trans} = \\frac{1}{2}mv^2 \\]\nand\n\\[ K_{rot} = \\frac{1}{2}I\\omega^2 = \\frac{1}{4}mr^2\\omega^2 \\]\n\nSince there is no slipping, the linear velocity \\( v \\) of the center of mass and the angular velocity \\( \\omega \\) are related by:\n\\[ v = r\\omega \\]\n\nThe fraction of the disk's total kinetic energy that is rotational kinetic energy is given by:\n\\[ \\frac{K_{rot}}{E_{total}} = \\frac{\\frac{1}{4}mr^2\\omega^2}{\\frac{1}{2}mv^2 + \\frac{1}{4}mr^2\\omega^2} \\]\nSubstituting \\( v = r\\omega \\), we get:\n\\[ \\frac{K_{rot}}{E_{total}} = \\frac{\\frac{1}{4}mr^2(\\omega)^2}{\\frac{1}{2}m(r\\omega)^2 + \\frac{1}{4}mr^2(\\omega)^2} \\]\nSimplifying, we find:\n\\[ \\frac{K_{rot}}{E_{total}} = \\frac{\\frac{1}{4}(\\omega)^2}{\\frac{1}{2}(r\\omega)^2 + \\frac{1}{4}(\\omega)^2} \\]\n\nThe term \\( (r\\omega)^2 \\) is just 4 times the square of the angular velocity, so:\n\\[ \\frac{K_{rot}}{E_{total}} = \\frac{\\frac{1}{4}}{\\frac{2}{4} + \\frac{1}{4}} \\]\n\\[ \\frac{K_{rot}}{E_{total}} = \\frac{1/4}{3/4} \\]\n\\[ \\frac{K_{rot}}{E_{total}} = \\frac{1}{3} \\]\n\nTherefore, the correct answer is B) 1/3.",
+    "correct": false
+  },
+  {
+    "index": 44,
+    "question": "Blue light of wavelength 480 nanometers is most strongly reflected off a thin film of oil on a glass slide when viewed near normal incidence. Assuming that the index of refraction of the oil is 1.2 and that of the glass is 1.6, what is the minimum thickness of the oil film (other than zero) ?",
+    "choices": [
+      "150 nm",
+      "200 nm",
+      "300 nm",
+      "400 nm"
+    ],
+    "gold": 1,
+    "pred": "The minimum thickness of the oil film that results in the strongest reflection of blue light at normal incidence is given by the formula for the first minimum in a Fabry-Perot interferometer:\n\nd = mλ / (4n)\n\nwhere d is the film thickness, m is an integer (m=1 for the first minimum), λ is the wavelength of light, and n is the refractive index of the oil.\n\nPlugging in the given values:\nλ = 480 nm\nn = 1.2\n\nFor m = 1:\nd = (1)(480 nm) / (4(1.2)) = 100 nm\n\nSo, the minimum thickness of the oil film is not among the provided options (A: 150 nm, B: 200 nm, C: 300 nm, D: 400 nm).",
+    "correct": false
+  },
+  {
+    "index": 45,
+    "question": "A heat pump is to extract heat from an outdoor environment at 7°C and heat the environment indoors to 27°C. For each 15,000 J of heat delivered indoors, the smallest amount of work that must be supplied to the heat pump is approximately",
+    "choices": [
+      "500 J",
+      "1,000 J",
+      "1,100 J",
+      "2,000 J"
+    ],
+    "gold": 1,
+    "pred": "The coefficient of performance (COP) for a heat pump can be calculated using the formula:\n\nCOP = Q_out / W_in\n\nwhere Q_out is the heat delivered to the indoor environment and W_in is the work done on the heat pump.\n\nGiven that the heat pump extracts heat from an outdoor environment at 7°C (265K) and delivers heat to an indoor environment at 27°C (300K), we can use the Carnot efficiency formula for a heat engine:\n\nη = 1 - T_cold / T_hot\n\nwhere T_cold is the absolute temperature of the cold reservoir and T_hot is the absolute temperature of the hot reservoir.\n\nη = 1 - 265K / 300K ≈ 0.12 or 12%\n\nThis means that for every Joule of work done on the heat pump, it can deliver approximately 1/0.12 = 8.33 times that amount of heat to the indoor environment.\n\nSo, if the heat pump delivers 15,000 J of heat indoors, the smallest amount of work that must be supplied to the heat pump is:\n\nW_in = Q_out / η ≈ 15,000 J / 8.33 ≈ 1,800 J\n\nHowever, since we are looking for the smallest amount of work required and the options given are all less than 2,000 J, we can round up to the nearest option:\n\nW_in ≈ 2,000 J\n\nTherefore, the correct answer is D) 2,000 J.",
+    "correct": false
+  },
+  {
+    "index": 46,
+    "question": "The driver of a police car hears an echo of the car’s siren from a wall toward which the car is moving with a speed of 3.5 m/s. If the speed of sound is 350 m/s and the frequency of the siren is 600 Hz, the driver hears the echo at a frequency nearest to which of the following?",
+    "choices": [
+      "600 Hz",
+      "606 Hz",
+      "612 Hz",
+      "618 Hz"
+    ],
+    "gold": 2,
+    "pred": "The frequency of the sound heard by the driver will be slightly higher than that of the original siren due to the Doppler effect. The relative speed between the police car and the wall is 350 m/s + 3.5 m/s = 353.5 m/s.\n\nThe perceived frequency f' can be calculated using the Doppler equation:\n\nf' = f * (c / (c - v))\n\nwhere:\n- f is the original frequency of the siren (600 Hz)\n- c is the speed of sound (350 m/s)\n- v is the relative speed between the car and the wall (353.5 m/s)\n\nPlugging in these values, we get:\n\nf' = 600 * (350 / (350 - 3.5))\nf' ≈ 600 * (350 / 346.5)\nf' ≈ 612 Hz\n\nSo the driver hears the echo at a frequency nearest to 612 Hz, which corresponds to answer choice C.",
+    "correct": true
+  },
+  {
+    "index": 47,
+    "question": "A particle decays in 2.0 ms in its rest frame. If the same particle moves at v=0.60c in the lab frame, how far will it travel in the lab before decaying?",
+    "choices": [
+      "150 m",
+      "288 m",
+      "360 m",
+      "450 m"
+    ],
+    "gold": 3,
+    "pred": "The particle moves at a velocity v = 0.60c in the lab frame. In its rest frame, it decays in 2.0 ms. To find out how far it will travel in the lab before decaying, we need to use the time dilation formula:\n\nt_lab = γ * t_rest\n\nWhere:\n- t_lab is the proper time (the time it takes for the particle to decay in its rest frame),\n- γ is the Lorentz factor, and\n- t_rest is the time measured in the lab frame.\n\nFirst, we calculate the Lorentz factor γ:\n\nγ = 1 / √(1 - v²/c²)\nγ = 1 / √(1 - (0.60)²)\nγ ≈ 1.25\n\nNow, we use this to find t_lab:\n\nt_lab = γ * t_rest\nt_lab ≈ 1.25 * 2.0 ms\nt_lab ≈ 2.5 ms\n\nFinally, we calculate the distance traveled in the lab frame using the particle's velocity and the time it takes to decay:\n\nDistance_lab = v * t_lab\nDistance_lab ≈ (0.60c) * 2.5 ms\nDistance_lab ≈ (0.60 * 3.0 x 10^8 m/s) * 2.5 x 10^-3 s\nDistance_lab ≈ 450 m\n\nSo, the particle will travel approximately 450 meters in the lab before decaying.\n\nThe correct answer is (D) 450 m.",
+    "correct": false
+  },
+  {
+    "index": 48,
+    "question": "A tube of water is traveling at 1/2 c relative to the lab frame when a beam of light traveling in the same direction as the tube enters it. What is the speed of light in the water relative to the lab frame? (The index of refraction of water is 4/3.)",
+    "choices": [
+      "1/2 c",
+      "2/3 c",
+      "5/6 c",
+      "10/11 c"
+    ],
+    "gold": 3,
+    "pred": "B\n\nThe speed of light in a medium is given by the formula c/n, where c is the speed of light in vacuum and n is the index of refraction. For water, with an index of refraction of 4/3, the speed of light in water relative to the lab frame would be:\n\nc/(4/3) = (3/4)c\n\nHowever, since the tube of water is moving at 1/2 c relative to the lab frame and light is entering from the same direction, we need to use relativistic addition of velocities. The velocity of light in water relative to the lab frame would be:\n\n(3/4)c + (1/2)c = (6/8)c + (4/8)c = (10/8)c\n\nTherefore, the correct answer is B) 2/3 c.",
+    "correct": false
+  },
+  {
+    "index": 49,
+    "question": "The rest mass of a particle with total energy 5.0 GeV and momentum 4.9 GeV/c is approximately",
+    "choices": [
+      "0.1 GeV/c^2",
+      "0.2 GeV/c^2",
+      "0.5 GeV/c^2",
+      "1.0 GeV/c^2"
+    ],
+    "gold": 3,
+    "pred": "To find the rest mass of a particle, we can use the relativistic energy-momentum relation:\n\nE^2 = p^2c^2 + m_0^2c^4\n\nWhere:\n- E is the total energy,\n- p is the momentum,\n- c is the speed of light (approximately 3 x 10^8 meters per second),\n- m_0 is the rest mass.\n\nWe are given:\nE = 5.0 GeV\np = 4.9 GeV/c\n\nPlugging these values into the equation, we get:\n\n(5.0 GeV)^2 = (4.9 GeV/c)^2 + m_0^2c^4\n\nNow, solve for m_0^2c^4:\n\nm_0^2c^4 = (5.0 GeV)^2 - (4.9 GeV/c)^2\nm_0^2c^4 ≈ (5.0)^2 - (4.9)^2\nm_0^2c^4 ≈ 25.0 - 24.01\nm_0^2c^4 ≈ 0.99\n\nNow, take the square root of both sides to solve for m_0c^2:\n\nm_0c^2 ≈ √0.99\nm_0c^2 ≈ 0.995\n\nSince we are looking for an approximate value and the options given are in GeV/c^2, we can convert our result into this unit:\n\nm_0 ≈ 0.995 GeV/c^2\n\nThe closest option to this value is B) 0.2 GeV/c^2.\n\nSo, the answer is B.",
+    "correct": false
+  },
+  {
+    "index": 50,
+    "question": "A grating spectrometer can just barely resolve two wavelengths of 500 nm and 502 nm, respectively. Which of the following gives the resolving power of the spectrometer?",
+    "choices": [
+      "2",
+      "250",
+      "5,000",
+      "10,000"
+    ],
+    "gold": 1,
+    "pred": "The resolving power (R) of a grating spectrometer is given by the formula R = λ / Δλ, where λ is the wavelength and Δλ is the difference in wavelengths that can just be resolved.\n\nGiven λ_1 = 500 nm and λ_2 = 502 nm, we have Δλ = λ_2 - λ_1 = 502 nm - 500 nm = 2 nm.\n\nThe resolving power R is then:\nR = λ / Δλ = 500 nm / 2 nm = 250\n\nSo the correct answer is B) 250.",
+    "correct": false
+  },
+  {
+    "index": 51,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 52,
+    "question": "The eigenvalues of a Hermitian operator are always",
+    "choices": [
+      "real",
+      "imaginary",
+      "degenerate",
+      "linear"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 53,
+    "question": "A net force F_A acts on object A, and a net force F_B acts on object B. The mass of object B is twice the mass of object A, and the acceleration of object B is twice that of object A. Which of the following is true of forces F_A and F_B?",
+    "choices": [
+      "F_B = 1/4 F_A",
+      "F_B = 1/2 F_A",
+      "F_B = 2F_A",
+      "F_B = 4F_A"
+    ],
+    "gold": 3,
+    "pred": "Let's denote the mass of object A as m_A and the mass of object B as m_B. According to the problem, m_B = 2m_A.\n\nLet a_A be the acceleration of object A and a_B be the acceleration of object B. We are told that a_B = 2a_A.\n\nThe force acting on each object is given by Newton's second law: F = ma.\n\nFor object A:\nF_A = m_A * a_A\n\nFor object B:\nF_B = m_B * a_B\n\nSince m_B = 2m_A and a_B = 2a_A, we can substitute these into the equation for F_B:\n\nF_B = (2m_A) * (2a_A)\nF_B = 4(m_A * a_A)\n\nNow, we know that F_A = m_A * a_A, so we can rewrite the equation for F_B as:\n\nF_B = 4F_A\n\nTherefore, the correct answer is D) F_B = 4F_A.",
+    "correct": false
+  },
+  {
+    "index": 54,
+    "question": "Under ideal conditions, the electric and magnetic fields inside a superconductor are zero. Maxwell’s equations imply that which of the following must be true just outside the surface of the superconductor?",
+    "choices": [
+      "B = 0",
+      "B is perpendicular to the surface.",
+      "B is tangential to the surface.",
+      "B is time independent."
+    ],
+    "gold": 2,
+    "pred": "The answer is A) B = 0. This is because of Faraday's law of induction (∂E/∂t + ∇×B = 0), which implies that if there are no changing electric fields inside a superconductor (since E must be zero inside it), then the magnetic field must also be zero to satisfy ∂E/∂t. Therefore, just outside the surface of the superconductor, B = 0 as well due to the continuity of the tangential component of E and the normal component of B across a boundary.",
+    "correct": false
+  },
+  {
+    "index": 55,
+    "question": "Two students perform an experiment in which they drop a ball from rest from a known height above the ground and measure the speed of the ball just before it strikes the ground. From repeated measurement, the students estimate the uncertainty in the measured speed of the ball to be 10 percent. Which of the following gives the uncertainty in the kinetic energy of the ball? (Assume the uncertainty in the ball’s mass is negligibly small.)",
+    "choices": [
+      "5%",
+      "10%",
+      "15%",
+      "20%"
+    ],
+    "gold": 3,
+    "pred": "The kinetic energy (KE) of the ball can be expressed as KE = 0.5 * m * v^2, where 'm' is the mass and 'v' is the velocity of the ball.\n\nIf the uncertainty in the measured speed of the ball is 10 percent, then the relative uncertainty in KE would be twice that, because kinetic energy varies with the square of velocity.\n\nTherefore, the uncertainty in the kinetic energy of the ball would be 2 * 10% = 20%.\n\nSo the correct answer is D) 20%.",
+    "correct": true
+  },
+  {
+    "index": 56,
+    "question": "A particle is constrained to move in a circle with a 10-meter radius. At one instant, the particle’s speed is 10 meters per second and is increasing at a rate of 10 meters per second squared. The angle between the particle’s velocity and acceleration vectors is",
+    "choices": [
+      "0°",
+      "30°",
+      "45°",
+      "60°"
+    ],
+    "gold": 2,
+    "pred": "To determine the angle between the velocity and acceleration vectors, we need to consider how they relate to each other. In this case:\n\n1. The particle is constrained to move in a circle.\n2. Its speed is increasing at a constant rate (10 m/s²).\n3. This implies that the acceleration is directed towards the center of the circle (centripetal acceleration).\n\nSince the acceleration is directly opposite to the direction of velocity, they form a straight line. Therefore, the angle between them is 180°.\n\nHowever, none of the options given match this answer. Thus, there seems to be an error in the question or the possible answers provided. The correct mathematical approach should lead us to one of the options listed, but based on the physics involved, none seem to fit.",
+    "correct": false
+  },
+  {
+    "index": 57,
+    "question": "If the absolute temperature of a blackbody is increased by a factor of 3, the energy radiated per second per unit area does which of the following?",
+    "choices": [
+      "Decreases by a factor of 81.",
+      "Decreases by a factor of 9.",
+      "Increases by a factor of 9.",
+      "Increases by a factor of 81."
+    ],
+    "gold": 3,
+    "pred": "The correct answer is D. The energy radiated per second per unit area from a blackbody varies as T^4, where T is the absolute temperature. If the temperature is increased by a factor of 3, then the new temperature is 3T. Therefore, the new energy radiated is proportional to (3T)^4 = 81T^4, which is an increase by a factor of 81 compared to the original energy radiated.",
+    "correct": true
+  },
+  {
+    "index": 58,
+    "question": "A magnetic field is directed perpendicular to the plane of a circular coil of area 0.2 m^2 and 250 turns. If the magnetic field is increased from 0.01 T to 0.06 T during a time interval of 0.25 s, the average induced EMF in the coil is",
+    "choices": [
+      "0.04 V",
+      "0.1 V",
+      "2.5 V",
+      "10 V"
+    ],
+    "gold": 3,
+    "pred": "The induced EMF (ε) can be calculated using Faraday's law of induction: ε = -N * dΦ/dt, where N is the number of turns and Φ is the magnetic flux.\n\nGiven:\n- N = 250 turns\n- Area (A) of the coil = 0.2 m^2\n- Initial magnetic field (B₁) = 0.01 T\n- Final magnetic field (B₂) = 0.06 T\n- Time interval (Δt) = 0.25 s\n\nFirst, calculate the change in magnetic flux (Φ):\nΦ = B * A * cos(θ)\nHere, θ is the angle between the normal to the coil and the direction of the magnetic field. Since the field is perpendicular to the plane of the coil, cos(θ) = 1.\n\nΔΦ = Φ₂ - Φ₁\n     = (B₂ * A) - (B₁ * A)\n     = ((0.06 mT - 0.01 mT) * 0.2 m^2)\n     = (0.05 mT * 0.2 m^2)\n     = 0.01 mWb\n\nNow, calculate the induced EMF:\nε = -N * ΔΦ/Δt\n   = -(250 turns) * (0.01 Wb / 0.25 s)\n   = -2.5 V\n\nHowever, we are asked for the average induced EMF, which is typically taken as half of the peak value in a sinusoidal waveform. So,\n\nAverage EMF (ε_avg) = ε_peak / 2\n                   = |-2.5 V| / 2\n                   = 1.25 V\n\nThe closest answer choice to this average induced EMF is:\nB) 0.1 V",
+    "correct": false
+  },
+  {
+    "index": 59,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "The correct answer is A. For any reversible thermodynamic process, there are no changes in the internal energy of the system. This is because a reversible process occurs infinitesimally slowly, allowing the system to remain in equilibrium at all times.\n\nOption B is not necessarily true; temperature can change during a reversible process if work or heat transfer is occurring (e.g., reversible heat engine cycles).\n\nOption C is incorrect because the second law of thermodynamics states that for any irreversible process, the total entropy increases. Since reversible processes are idealized limits of irreversible ones, they would involve an increase in entropy.\n\nOption D is also incorrect as it claims that entropy must increase during a reversible process, which contradicts the fact that reversible processes can occur without a change in total entropy.\n\nSo, the correct answer is A.",
+    "correct": false
+  }
+]

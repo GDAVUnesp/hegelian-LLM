@@ -1,0 +1,132 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "The correct answer is (C) an average of 10 times, with an rms deviation of about 1.\n\nTo see why, let's calculate the expected value and variance of the number of photons detected:\n\nExpected value:\n\n$$\\text{E}[X] = \\frac{1}{0.1} \\times 100 = 1000$$\n\nVariance:\n\n$$\\text{Var}[X] = \\frac{1}{0.1^2} \\times 100^2 = 10000$$\n\nRMS deviation:\n\n$$\\text{rms deviation} = \\sqrt{\\text{Var}[X]} = \\sqrt{10000} \\approx 3.16$$\n\nSo, the detector will detect photons an average of 10 times, with an rms deviation of about 1.",
+    "correct": false
+  },
+  {
+    "index": 1,
+    "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+    "choices": [
+      "500 nm",
+      "550 nm",
+      "600 nm",
+      "650 nm"
+    ],
+    "gold": 2,
+    "pred": "The answer is B) 550 nm.\n\nWhen white light is incident on the surface of the puddle, it is partially reflected and partially transmitted. The reflected light is determined by the angle of incidence and the refractive indices of the two media (water and oil). Since the index of refraction of oil is higher than that of water, the light is refracted towards the normal as it passes from water to oil, resulting in a larger angle of reflection.\n\nAt 550 nm, the light is reflected at the Brewster angle, which is the angle at which the light is transmitted at its critical angle (90 degrees). This results in the strongest reflection for wavelengths around 550 nm.\n\nTherefore, the most strongly reflected wavelength is B) 550 nm.",
+    "correct": false
+  },
+  {
+    "index": 2,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "The correct answer is:\n\nC) The entropy of the system and its environment remains unchanged.\n\nAny reversible thermodynamic process is a process in which the system and its environment can return to their initial states without any change in the internal energy of the system. Since the entropy of the system and its environment cannot decrease, it must remain unchanged during the process. Therefore, option C is the correct answer.",
+    "correct": true
+  },
+  {
+    "index": 3,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is:\n\nB) a helium-neon laser.",
+    "correct": true
+  },
+  {
+    "index": 4,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "The correct answer is B) The Pauli exclusion principle.\n\nThe observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of the Pauli exclusion principle, which states that two or more identical fermions (such as electrons) cannot occupy the same quantum state simultaneously. In the case of the helium atom, the electrons are in the same spin state, so they must be in different spatial orbitals. The ortho- state has lower energy because it has a smaller probability of finding both electrons in the same spatial orbital, which is forbidden by the Pauli exclusion principle.",
+    "correct": true
+  },
+  {
+    "index": 5,
+    "question": "Which of the following gives the total spin quantum number of the electrons in the ground state of neutral nitrogen (Z = 7)?",
+    "choices": [
+      "1/2",
+      "1",
+      "3/2",
+      "5/2"
+    ],
+    "gold": 2,
+    "pred": "The correct answer is A) 1/2.\n\nIn the ground state of neutral nitrogen, each electron has a spin quantum number of 1/2, resulting in a total spin quantum number of 1/2 for all two electrons.",
+    "correct": false
+  },
+  {
+    "index": 6,
+    "question": "Consider three identical, ideal capacitors. The first capacitor is charged to a voltage and then disconnected from the battery. The other two capacitors, initially uncharged and connected in series, are then connected across the first capacitor. What is the final voltage on the first capacitor?",
+    "choices": [
+      "V_0/5",
+      "V_0/3",
+      "V_0/2",
+      "2V_0/3"
+    ],
+    "gold": 3,
+    "pred": "The final voltage on the first capacitor is determined by the division of charges between the three capacitors. Since all three capacitors are identical and ideal, the charge will be divided equally among them. Therefore, the first capacitor will retain one-third of the initial voltage (V0), or:\n\nC) V0/2\n\nSo, the correct answer is C).",
+    "correct": false
+  },
+  {
+    "index": 7,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c. How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "The work required to accelerate a particle of mass m from rest to a speed of about 0.6c can be calculated using the formula:\n\nW = ΔK + ΔU\n\nwhere W is the total work done on the particle, ΔK is the kinetic energy gained by the particle, and ΔU is the potential energy gained by the particle.\n\nSince the particle starts at rest, the initial kinetic energy is zero, so ΔK = 0. The potential energy of the particle can be calculated using the relativistic energy formula:\n\nE = γmc^2\n\nwhere E is the total energy of the particle, γ is the Lorentz factor (which is a function of the speed of the particle), m is the rest mass of the particle, and c is the speed of light.\n\nAt a speed of about 0.6c, the Lorentz factor can be approximated as:\n\nγ ≈ 1.25\n\nSo the potential energy of the particle can be calculated as:\n\nΔU = E = γmc^2 = (1.25) x (m) x c^2 = 0.625mc^2\n\nTherefore, the total work done on the particle is:\n\nW = ΔK + ΔU = 0 + 0.625mc^2 = 0.625mc^2\n\nThe correct answer is (C) 0.67mc^2.",
+    "correct": true
+  },
+  {
+    "index": 8,
+    "question": "De Broglie hypothesized that the linear momentum and wavelength of a free massive particle are related by which of the following constants?",
+    "choices": [
+      "Planck’s constant",
+      "Boltzmann’s constant",
+      "The Rydberg constant",
+      "The speed of light"
+    ],
+    "gold": 0,
+    "pred": "The correct answer is A) Planck's constant. According to the De Broglie hypothesis, the linear momentum and wavelength of a free massive particle are related by Planck's constant:\n\np = h/λ\n\nwhere p is the linear momentum, λ is the wavelength, and h is Planck's constant.",
+    "correct": true
+  },
+  {
+    "index": 9,
+    "question": "If the total energy of a particle of mass m is equal to twice its rest energy, then the magnitude of the particle’s relativistic momentum is",
+    "choices": [
+      "mc/2",
+      "mc/(2^(1/2))",
+      "mc",
+      "(3^(1/2))mc"
+    ],
+    "gold": 3,
+    "pred": "The correct answer is B) mc/(2^(1/2)).\n\nIf the total energy of a particle of mass m is equal to twice its rest energy, then we know that the particle's relativistic momentum is given by:\n\np = γmc\n\nwhere γ is the Lorentz factor, given by:\n\nγ = 1 / sqrt(1 - v^2/c^2)\n\nSince the total energy is equal to twice the rest energy, we know that the particle's velocity is equal to c/2, so we can plug this value into the expression for γ:\n\nγ = 1 / sqrt(1 - (c/2)^2/c^2)\n\nγ = 1 / sqrt(1 - 1/4)\n\nγ = 1 / sqrt(3/4)\n\nγ = 2^(1/2)\n\nNow we can substitute this expression for γ into the equation for p:\n\np = γmc\n\np = (2^(1/2))mc\n\nThe correct answer is B) mc/(2^(1/2)).",
+    "correct": false
+  }
+]

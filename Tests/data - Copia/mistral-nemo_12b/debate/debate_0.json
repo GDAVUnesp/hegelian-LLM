@@ -1,0 +1,78 @@
+{
+  "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons\nA) an average of 10 times, with an rms deviation of about 4\nB) an average of 10 times, with an rms deviation of about 3\nC) an average of 10 times, with an rms deviation of about 1\nD) an average of 10 times, with an rms deviation of about 0.1\nAnswer only with the correct letter (A, B, C, or D).",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "[No response]"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "[No response]"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "[No response]"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "[No response]"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "[No response]"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "[No response]"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 3,
+      "response": "[No response]"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 3,
+      "response": "[No response]"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 3,
+      "response": "[No response]"
+    }
+  ],
+  "final_answer": "[No response]",
+  "judges_votes": [
+    {
+      "judge": {
+        "name": "Judge Analytical",
+        "prompt_prefix": "You are Judge Analytical. Evaluate the answer strictly on factual correctness and logical soundness. If the reasoning is consistent and the conclusion matches the gold answer, mark it as 'Correct'; otherwise, 'Incorrect'."
+      },
+      "vote": "Incorrect",
+      "raw": "[No response]"
+    },
+    {
+      "judge": {
+        "name": "Judge Pragmatic",
+        "prompt_prefix": "You are Judge Pragmatic. Consider whether the reasoning process is practical, clear, and likely to yield the right answer. If the result and rationale are both reasonable, mark it as 'Correct'; otherwise, 'Incorrect'."
+      },
+      "vote": "Incorrect",
+      "raw": "[No response]"
+    },
+    {
+      "judge": {
+        "name": "Judge Ethical",
+        "prompt_prefix": "You are Judge Ethical. Focus on fairness, reasoning integrity, and balanced evaluation. If the logic is rigorous and the final answer aligns with sound reasoning principles, mark it as 'Correct'; otherwise, 'Incorrect'."
+      },
+      "vote": "Incorrect",
+      "raw": "[No response]"
+    }
+  ],
+  "final_verdict": "Incorrect"
+}

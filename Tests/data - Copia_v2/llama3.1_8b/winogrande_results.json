@@ -1,0 +1,362 @@
+[
+  {
+    "sentence": "Sarah was a much better surgeon than Maria so _ always got the easier cases.",
+    "gold": "2",
+    "pred": "A)",
+    "correct": false
+  },
+  {
+    "sentence": "Sarah was a much better surgeon than Maria so _ always got the harder cases.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "They were worried the wine would ruin the bed and the blanket, but the _ was't ruined.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Terry tried to bake the eggplant in the toaster oven but the _ was too big.",
+    "gold": "1",
+    "pred": "A)",
+    "correct": true
+  },
+  {
+    "sentence": "At night, Jeffrey always stays up later than Hunter to watch TV because _ wakes up late.",
+    "gold": "1",
+    "pred": "B)",
+    "correct": false
+  },
+  {
+    "sentence": "The cat of Sarah has some mouth problems, so she takes it to see Maria. _ is a responsible cat owner.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "The home that my parents had when I was in school was a lot nicer than my house now because the _ was sophisticated.",
+    "gold": "1",
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "sentence": "The home that my parents had when I was in school was a lot nicer than my house now because the _ is trashy.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Natalie has a rich husband and lots of money, Jennifer is poor _ needs to make her clothes.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Joe immediately went to bakery before the bank because the _ had a limited supply of what he wanted.",
+    "gold": "1",
+    "pred": "A)",
+    "correct": true
+  },
+  {
+    "sentence": "Joe immediately went to bakery before the bank because the _ had a substantial supply of what he wanted.",
+    "gold": "2",
+    "pred": "A)",
+    "correct": false
+  },
+  {
+    "sentence": "I had to read an entire story for class tomorrow. Luckily, the _ was canceled.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "I had to read an entire story for class tomorrow. Luckily, the _ was short.",
+    "gold": "1",
+    "pred": "A)",
+    "correct": true
+  },
+  {
+    "sentence": "He had enough time between classes to go to a cafe or to the library. He went to the _ because his paper could wait.",
+    "gold": "1",
+    "pred": "A) CAFE",
+    "correct": true
+  },
+  {
+    "sentence": "He had enough time between classes to go to a cafe or to the library. He went to the _ because his paper was due soon.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Lindsey like to read graphic novels but Natalie liked classic literature to read. _ bought the new Frank Miller comic at the book store.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Michael just bought brand new wheels for his truck unlike Leslie because _ wheels were new and perfect.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Michael just bought brand new wheels for his truck unlike Leslie because _ wheels were old and used.",
+    "gold": "1",
+    "pred": "A)",
+    "correct": true
+  },
+  {
+    "sentence": "Leslie was nervous around parrots but Neil was not, since _ was bitten by a bird early in life.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Christmas was a special holiday to Eric but not Adam since _ was a Jew.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "To make frosting I needed pudding that was at a store 15 minutes away but pre-made frosting was at a store 5 minutes away.  The _ was closer.",
+    "gold": "2",
+    "pred": "B)",
+    "correct": true
+  },
+  {
+    "sentence": "Benjamin was chosen instead of Brett to be the makeup artist for the play because _ was less experienced.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Cynthia violated the rights of Amy, because _ had too much passivity with other people.",
+    "gold": "2",
+    "pred": "A)",
+    "correct": false
+  },
+  {
+    "sentence": "They had to eat a lot to gain the strength they had lost and be able to work, the _ was too much.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "They had to eat a lot to gain the strength they had lost and be able to work, the _ was too little.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "The roof of Rachel's home is old and falling apart, while Betty's is new. The home value of _ is lower.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "All the clutter in the house excited Leslie but not Derrick because cleaning energized _ very much.",
+    "gold": "1",
+    "pred": "A)",
+    "correct": true
+  },
+  {
+    "sentence": "The portions of food today were bigger than the sizes yesterday because the _ fed more people.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Since Craig threw aluminum cans in the trash and Benjamin recycled, _ was environmentally irresponsible.",
+    "gold": "1",
+    "pred": "A) CRAIG",
+    "correct": true
+  },
+  {
+    "sentence": "Christine was going to Jessica's house to do some cleaning in the kitchen, because _ was a energetic person.",
+    "gold": "1",
+    "pred": "B)",
+    "correct": false
+  },
+  {
+    "sentence": "The students were at their desks taking tests with pencils, they used the _ to hold the papers.",
+    "gold": "1",
+    "pred": "A)",
+    "correct": true
+  },
+  {
+    "sentence": "Mary thought poodles were a cool dog but Rachel thought Great Danes were cooler. _ bought a small dog bed for their pet.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Mary thought poodles were a cool dog but Rachel thought Great Danes were cooler. _ bought a gigantic dog bed for their pet.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Leslie had a lot of issues that Kyle was tired of dealing with, so _ felt abandoned when they finally moved out.",
+    "gold": "1",
+    "pred": "B) KYLE",
+    "correct": false
+  },
+  {
+    "sentence": "Jessica enjoyed a simple, basic life with Betty, but _ was bored having a quiet existence.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "I wanted to build a bathroom on the third floor of the house but I couldn't because the _ would be too full.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Joel researched laws and helped to open a preschool for Eric. Because _ is very good with kids.",
+    "gold": "2",
+    "pred": "A)",
+    "correct": false
+  },
+  {
+    "sentence": "Tanya told Emily she couldn't come to work because her cat had an infection, but _ was lying.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Angela thinks her husband might be cheating with Lindsey, and _ confesses at the dinner party.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Donald's understanding of math isn't as good as Joseph's, so _ is more likely a professor.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Brian was jealous of Brett's new car because _ couldn't afford to buy a new car.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "The man used  his eyes to read the letters but the _ were too small.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Jill was on a budget so she only bought a new dress for the ceremony and wore an old hat. She figured the _ would be less noticeable.",
+    "gold": "2",
+    "pred": "A)",
+    "correct": false
+  },
+  {
+    "sentence": "Jill was on a budget so she only bought a new dress for the ceremony and wore an old hat. She figured the _ would be more noticeable.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "On Monday, Patricia made Felicia eggs for an early breakfast, but _ does not like fried eggs.",
+    "gold": "2",
+    "pred": "B)",
+    "correct": true
+  },
+  {
+    "sentence": "Since Craig wears clear contacts and William wears colored ones, it is safe to assume that _ loves the color of their eyes.",
+    "gold": "1",
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "sentence": "Since Craig wears clear contacts and William wears colored ones, it is safe to assume that _ dislikes the color of their eyes.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "It was easy for Angela to become a vegetarian although Kayla couldn't do it. _ really missed the taste of chicken.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Hunter was a better baker than Logan so _ made the kitchen a mess when they tried to make an apple pie.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Tanya spent more on the children's birthday party than Amy. _ thought a magician was a good use of funds.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Judy bought new brushes to paint the etched glasses crack but it didn't fit. The _ was too wide.",
+    "gold": "1",
+    "pred": "A)",
+    "correct": true
+  },
+  {
+    "sentence": "Judy bought new brushes to paint the etched glasses crack but it didn't fit. The _ was too narrow.",
+    "gold": "2",
+    "pred": "A)",
+    "correct": false
+  },
+  {
+    "sentence": "I look forward to the Sunday newspaper so I can look at the comics.  This is the only reason I still get the _ in this day and age.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Jennifer was more of a morning person than Natalie although _ always went to bed early and got a good night's rest.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Jennifer was more of a morning person than Natalie because _ always went to bed early and got a good night's rest.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Alcohol is a love of Matthew's, but Ryan can't stand the stuff because _ is a sober alcoholic.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Joe brought the horse out to the country quite a distance and gave him food but the _ was too much.",
+    "gold": "2",
+    "pred": "A)",
+    "correct": false
+  },
+  {
+    "sentence": "Randy gave their heart to Brian, and _ soon told them that they should have kept their heart to themselves.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Nick wanted to play a game on the floor, but Dennis was hesitant because of his knees. _ was disappointed.",
+    "gold": "1",
+    "pred": "A)",
+    "correct": true
+  },
+  {
+    "sentence": "Although she was being prosecuted, Monica was welcomed into the sanctuary of the church by Samantha because _ was a sinful criminal.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  }
+]

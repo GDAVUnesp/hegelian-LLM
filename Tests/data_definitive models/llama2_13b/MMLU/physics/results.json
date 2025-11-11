@@ -1,0 +1,132 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "The correct answer is (B) an average of 10 times, with an rms deviation of about 3.\n\nTo see why, let's consider the quantum efficiency of the detector, which is defined as the probability of detecting a photon when one is incident on the detector. If the quantum efficiency is 0.1, then the probability of not detecting a photon is 0.9.\n\nNow, let's assume that we send 100 photons into the detector, one after the other. The probability of detecting each photon is 0.1, so the expected number of detections is:\n\n100 x 0.1 = 10\n\nHowever, since the detection of each photon is independent, the standard deviation of the number of detections is given by:\n\nσ = sqrt(10) = 3\n\nTherefore, the rms deviation of the number of detections is about 3, which corresponds to option (B).",
+    "correct": true
+  },
+  {
+    "index": 1,
+    "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+    "choices": [
+      "500 nm",
+      "550 nm",
+      "600 nm",
+      "650 nm"
+    ],
+    "gold": 2,
+    "pred": "The answer is B) 550 nm.\n\nWhen white light is incident on the interface between the water and oil, the light with a wavelength of 550 nm (the yellow-orange part of the spectrum) will be most strongly reflected because it has the largest refractive index difference between the two media, resulting in the greatest change in direction.",
+    "correct": false
+  },
+  {
+    "index": 2,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "The correct answer is:\n\nC) The entropy of the system and its environment remains unchanged.\n\nReversible thermodynamic processes are idealized as being reversible because the system and its environment can return to their initial states without any change in the internal energy or the entropy of either the system or the environment. Therefore, option C is the correct answer.",
+    "correct": true
+  },
+  {
+    "index": 3,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is:\n\nB) a helium-neon laser.",
+    "correct": true
+  },
+  {
+    "index": 4,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "The answer is B) The Pauli exclusion principle.\n\nThe energy difference between the ortho- and para- states of the helium atom can be understood in terms of the Pauli exclusion principle, which states that two or more identical fermions (such as electrons) cannot occupy the same quantum state simultaneously. In the case of the helium atom, the electrons are in the same spin state (either both parallel or both antiparallel), and therefore they must be in different spatial orbitals. The ortho-state has lower energy because the electrons are in a more stable configuration, with one electron in a higher energy orbital and the other in a lower energy orbital.",
+    "correct": true
+  },
+  {
+    "index": 5,
+    "question": "Which of the following gives the total spin quantum number of the electrons in the ground state of neutral nitrogen (Z = 7)?",
+    "choices": [
+      "1/2",
+      "1",
+      "3/2",
+      "5/2"
+    ],
+    "gold": 2,
+    "pred": "The correct answer is:\n\nA) 1/2",
+    "correct": false
+  },
+  {
+    "index": 6,
+    "question": "Consider three identical, ideal capacitors. The first capacitor is charged to a voltage and then disconnected from the battery. The other two capacitors, initially uncharged and connected in series, are then connected across the first capacitor. What is the final voltage on the first capacitor?",
+    "choices": [
+      "V_0/5",
+      "V_0/3",
+      "V_0/2",
+      "2V_0/3"
+    ],
+    "gold": 3,
+    "pred": "The final voltage on the first capacitor will be:\n\nC) V_0/2\n\nExplanation:\nWhen the three identical capacitors are connected in series, the total capacity of the circuit is 3C. Since the first capacitor is charged to V_0/2, and the other two capacitors are uncharged, the total charge on the circuit is 3V_0/2.\n\nSince the first capacitor is disconnected from the battery, the charge on it remains constant at V_0/2. Therefore, the final voltage on the first capacitor is V_0/2.",
+    "correct": false
+  },
+  {
+    "index": 7,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c. How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "To accelerate a particle of mass m from rest to about 0.6c, we need to do a certain amount of work on it. The energy required to accelerate the particle is given by the relativistic energy-momentum equation:\n\nE = γmc^2\n\nwhere γ is the Lorentz factor, given by:\n\nγ = 1 / sqrt(1 - v^2/c^2)\n\nSince we want to accelerate the particle to about 0.6c, we can approximate the Lorentz factor as:\n\nγ ≈ 1 + (0.6c - c) / c\n\nSubstituting this expression for γ into the energy equation, we get:\n\nE ≈ mc^2 + (0.6mc^2 - mc^2) / c\n\nSimplifying and solving for E, we find that the energy required to accelerate the particle to about 0.6c is:\n\nE ≈ 0.6mc^2\n\nTherefore, the correct answer is (B) 0.60mc^2.",
+    "correct": true
+  },
+  {
+    "index": 8,
+    "question": "De Broglie hypothesized that the linear momentum and wavelength of a free massive particle are related by which of the following constants?",
+    "choices": [
+      "Planck’s constant",
+      "Boltzmann’s constant",
+      "The Rydberg constant",
+      "The speed of light"
+    ],
+    "gold": 0,
+    "pred": "The correct answer is A) Planck's constant. According to the De Broglie hypothesis, the linear momentum and wavelength of a free massive particle are related by Planck's constant, which is a fundamental constant in quantum mechanics.",
+    "correct": true
+  },
+  {
+    "index": 9,
+    "question": "If the total energy of a particle of mass m is equal to twice its rest energy, then the magnitude of the particle’s relativistic momentum is",
+    "choices": [
+      "mc/2",
+      "mc/(2^(1/2))",
+      "mc",
+      "(3^(1/2))mc"
+    ],
+    "gold": 3,
+    "pred": "The correct answer is B) mc/(2^(1/2)).\n\nIf the total energy of a particle of mass m is equal to twice its rest energy, then we know that the particle is moving at half the speed of light, since energy is given by E = √(p^2 c^2 + m^2 c^4). The relativistic momentum is given by p = γ m v, where γ is the Lorentz factor and v is the velocity.\n\nPlugging in the values for a particle of mass m and total energy equal to twice the rest energy, we get:\n\np = γ m v\n= (1/2) m c / √(1 - (v^2/c^2))\n\nSince the velocity is half the speed of light, we have:\n\nv = c/2\n\nSubstituting this into the equation for the relativistic momentum, we get:\n\np = (1/2) m c / √(1 - (c^2/4))\n= (1/2) m c / √(1 - (1/2)^2)\n= (1/2) m c / √(1/4)\n= mc/(2^(1/2))\n\nTherefore, the correct answer is B) mc/(2^(1/2)).",
+    "correct": false
+  }
+]

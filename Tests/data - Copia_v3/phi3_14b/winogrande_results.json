@@ -1,0 +1,362 @@
+[
+  {
+    "sentence": "Sarah was a much better surgeon than Maria so _ always got the easier cases.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Sarah was a much better surgeon than Maria so _ always got the harder cases.",
+    "gold": "1",
+    "pred": "TO COMPLETE THE GIVEN SENTENCE, ONE MUST RECOGNIZE THAT IT IS SARAH WHO GETS THE HARDER CASES BECAUSE SHE IS DESCRIBED AS \"A MUCH BETTER SURGEON.\" THEREFORE, USING THIS INFORMATION TO FILL IN THE BLANK LOGICALLY:\n\nSAR**A)**RHA WAS A MUCH BETTER SURGEON THAN MARIA SO **A)**SARA ALWAYS GOT THE HARDER CASES.",
+    "correct": false
+  },
+  {
+    "sentence": "They were worried the wine would ruin the bed and the blanket, but the _ was't ruined.",
+    "gold": "2",
+    "pred": "A) BLANKET",
+    "correct": false
+  },
+  {
+    "sentence": "Terry tried to bake the eggplant in the toaster oven but the _ was too big.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "At night, Jeffrey always stays up later than Hunter to watch TV because _ wakes up late.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "The cat of Sarah has some mouth problems, so she takes it to see Maria. _ is a responsible cat owner.",
+    "gold": "1",
+    "pred": "A) SARAH",
+    "correct": true
+  },
+  {
+    "sentence": "The home that my parents had when I was in school was a lot nicer than my house now because the _ was sophisticated.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "The home that my parents had when I was in school was a lot nicer than my house now because the _ is trashy.",
+    "gold": "2",
+    "pred": "B) HOUSE",
+    "correct": true
+  },
+  {
+    "sentence": "Natalie has a rich husband and lots of money, Jennifer is poor _ needs to make her clothes.",
+    "gold": "2",
+    "pred": "B) JENNIFER\nFINAL ANSWER: JENNIFER",
+    "correct": true
+  },
+  {
+    "sentence": "Joe immediately went to bakery before the bank because the _ had a limited supply of what he wanted.",
+    "gold": "1",
+    "pred": "A\nFINAL ANSWER: JOE IMMEDIATELY WENT TO BAKERY BEFORE THE BANK BECAUSE THE BAKERY HAD A LIMITED SUPPLY OF WHAT HE WANTED.",
+    "correct": true
+  },
+  {
+    "sentence": "Joe immediately went to bakery before the bank because the _ had a substantial supply of what he wanted.",
+    "gold": "2",
+    "pred": "THE CORRECT ANSWER IS:\n\nA) BAKERY\n\nJOE IMMEDIATELY WENT TO THE BAKERY BEFORE THE BANK BECAUSE THE BAKERY HAD A SUBSTANTIAL SUPPLY OF WHAT HE WANTED, IMPLYING THAT IT WAS THE SOURCE FOR HIS DESIRED ITEMS AND NOT THE BANK. THE CONTEXT SUGGESTS THAT JOE'S INTENTIONS WERE TO OBTAIN SOMETHING TYPICALLY FOUND AT A BAKERY (SUCH AS BREAD OR PASTRIES), RATHER THAN FINANCIAL SERVICES OFFERED BY A BANK.",
+    "correct": false
+  },
+  {
+    "sentence": "I had to read an entire story for class tomorrow. Luckily, the _ was canceled.",
+    "gold": "2",
+    "pred": "THIS IS A BIT OF A TRICK QUESTION AS IT SEEMS LIKE BOTH OPTIONS COULD MAKE SENSE IN CONTEXT. HOWEVER, IF YOU HAD TO READ AN ENTIRE STORY FOR CLASS TOMORROW AND SOMETHING GOT \"CANCELED,\" THE MORE LOGICAL THING TO BE CANCELED WOULD BE THE CLASS (OPTION B). IF THE CLASS WERE CANCELED, THEN YOU WOULDN'T HAVE TO ATTEND OR PRESENT YOUR STORY ANYMORE. IF THE STORY ITSELF WAS CANCELED, IT DOESN’T AFFECT WHETHER OR NOT YOU HAD TO READ SOMETHING FOR CLASS - IN FACT, \"CANCELED\" IS NOT TYPICALLY A TERM USED WITH READING ASSIGNMENTS; INSTEAD, ONE MIGHT SAY THAT AN ASSIGNMENT WAS POSTPONED OR RESCHEDULED. THEREFORE, GIVEN THESE NUANCES:\nB) CLASS",
+    "correct": false
+  },
+  {
+    "sentence": "I had to read an entire story for class tomorrow. Luckily, the _ was short.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "He had enough time between classes to go to a cafe or to the library. He went to the _ because his paper could wait.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "He had enough time between classes to go to a cafe or to the library. He went to the _ because his paper was due soon.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Lindsey like to read graphic novels but Natalie liked classic literature to read. _ bought the new Frank Miller comic at the book store.",
+    "gold": "1",
+    "pred": "THE SENTENCE SHOULD BE COMPLETED AS FOLLOWS: \"LINDSEY LIKES TO READ GRAPHIC NOVELS BUT NATALIE LIKED CLASSIC LITERATURE TO READ. LINDSEY BOUGHT THE NEW FRANK MILLER COMIC AT THE BOOK STORE.\" THIS IS BECAUSE THE FIRST PART OF THE SENTENCE INDICATES THAT LINDSEY HAS AN INTEREST IN READING GRAPHIC NOVELS, AND A FRANK MILLER COMIC FALLS UNDER THIS CATEGORY. THEREFORE, IT IS LOGICAL FOR LINDSEY TO BE THE ONE WHO PURCHASED THE NEW FRANK MILLER COMIC.",
+    "correct": false
+  },
+  {
+    "sentence": "Michael just bought brand new wheels for his truck unlike Leslie because _ wheels were new and perfect.",
+    "gold": "2",
+    "pred": "THE CORRECT ANSWER IS \"LESLIE.\" THE SENTENCE IMPLIES THAT LESLIE'S WHEELS ARE ALREADY IN GOOD CONDITION, HENCE THE NEED FOR A COMPARISON TO HIGHLIGHT WHY MICHAEL HAD TO BUY NEW ONES. THEREFORE, IT SHOULD READ: \"MICHAEL JUST BOUGHT BRAND NEW WHEELS FOR HIS TRUCK UNLIKE LESLIE BECAUSE HER WHEELS WERE NEW AND PERFECT.\"",
+    "correct": false
+  },
+  {
+    "sentence": "Michael just bought brand new wheels for his truck unlike Leslie because _ wheels were old and used.",
+    "gold": "1",
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "sentence": "Leslie was nervous around parrots but Neil was not, since _ was bitten by a bird early in life.",
+    "gold": "1",
+    "pred": "TO COMPLETE THIS SENTENCE ACCUR CUOUSLY, WE NEED TO DETERMINE WHO HAD THE NEGATIVE EXPERIENCE THAT LED TO NERVOUSNESS AROUND PARROTS. THE SENTENCE STRUCTURE IMPLIES THAT THE PERSON WHO WAS BITTEN DEVELOPED A FEAR AS A RESULT OF THE INCIDENT. SINCE LESLIE IS DESCRIBED AS BEING NERVOUS AND NEIL IS NOT, IT'S LOGICAL TO CONCLUDE THAT LESLIE IS THE ONE WITH THE PAST UNPLEASANT EXPERIENCE INVOLVING A BIRD BITE. THEREFORE, THE CORRECT ANSWER IS:\n\nA) LESLIE",
+    "correct": false
+  },
+  {
+    "sentence": "Christmas was a special holiday to Eric but not Adam since _ was a Jew.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "To make frosting I needed pudding that was at a store 15 minutes away but pre-made frosting was at a store 5 minutes away.  The _ was closer.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Benjamin was chosen instead of Brett to be the makeup artist for the play because _ was less experienced.",
+    "gold": "2",
+    "pred": "BRETT",
+    "correct": true
+  },
+  {
+    "sentence": "Cynthia violated the rights of Amy, because _ had too much passivity with other people.",
+    "gold": "2",
+    "pred": "AMY'S EXCESSIVE PASSIVITY MAY HAVE MADE HER AN EASY TARGET FOR SOMEONE LIKE CYNTHIA TO VIOLATE HER RIGHTS. HOWEVER, IT IS IMPORTANT TO NOTE THAT BEING A VICTIM OF ABUSE IS NEVER THE FAULT OF THE PERSON WHO HAS BEEN HARMED. IN THIS SCENARIO, THE CORRECT ANSWER WOULD BE B) AMY.",
+    "correct": false
+  },
+  {
+    "sentence": "They had to eat a lot to gain the strength they had lost and be able to work, the _ was too much.",
+    "gold": "1",
+    "pred": "THE ANSWER IS 'STRENGTH'. THE COMPLETED SENTENCE WOULD THEN READ: \"THEY HAD TO EAT A CUISINE TO REGAIN THE STRENGTH THEY HAD LOST AND BE ABLE TO WORK, THE LOSS WAS TOO MUCH.\" HERE, IT IMPLIES THAT DUE TO SOME REASONS (COULD BE ILLNESS, EXHAUSTION ETC.), THEY HAVE LOST THEIR PHYSICAL STRENGTH. HENCE, IN ORDER TO GET BACK ON TRACK WITH THEIR REGULAR TASKS OR 'WORK', THEY NEED TO CONSUME MORE NUTRITIOUS FOODS WHICH WILL HELP THEM REGAIN THE REQUIRED PHYSICAL VIGOR OR 'STRENGTH'. SO, IT'S NOT ABOUT WORK BEING TOO MUCH; RATHER, THE LOSS OF STRENGTH IS WHAT NEEDS ADDRESSING. THEREFORE OPTION B) IS CORRECT.",
+    "correct": false
+  },
+  {
+    "sentence": "They had to eat a lot to gain the strength they had lost and be able to work, the _ was too little.",
+    "gold": "2",
+    "pred": "THE CORRECT ANSWER IS B. THE SENTENCE SHOULD READ \"THEY HAD TO EAT A CRAP LOAD TO GAIN THE STRENGTH THEY HAD LOST AND BE ABLE TO WORK, THE STRENGTH WAS TOO LITTLE.\" THIS IMPLIES THAT THEIR STRENGTH LEVELS WERE LOW DUE TO SOME REASON (PERHAPS LACK OF FOOD OR REST), WHICH NECESSITATED THEM TO CONSUME MORE IN ORDER TO REGAIN IT.\n\nTHE OTHER OPTION, \"WORK\", DOESN'T FIT BECAUSE IF THEY HAD LESS WORK, THEN THERE WOULD BE NO NEED FOR THEM TO GAIN BACK LOST STRENGTH THROUGH INCREASED CONSUMPTION. RATHER, THEY WOULD PROBABLY STILL HAVE ENERGY LEFT OVER FROM THE REDUCED AMOUNT OF WORK PERFORMED.",
+    "correct": false
+  },
+  {
+    "sentence": "The roof of Rachel's home is old and falling apart, while Betty's is new. The home value of _ is lower.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "All the clutter in the house excited Leslie but not Derrick because cleaning energized _ very much.",
+    "gold": "1",
+    "pred": "THE ANSWER IS 'LESLIE' SINCE THE SENTENCE MENTIONS THAT \"CLEANING ENERGIZED\" AND EXCITES LESLIE, INDICATING THAT SHE ENJOYS IT. THEREFORE, CLEANING MUST HAVE A POSITIVE EFFECT ON HER ENERGY LEVELS. ON THE OTHER HAND, DERRICK DOES NOT GET EXCITED BY ALL THE CLUTTER IN THE HOUSE, WHICH MAY IMPLY HE DOESN'T ENJOY CLEANING OR PERHAPS IS NOT AS AFFECTED BY A TIDY ENVIRONMENT. THUS, THE CORRECT OPTION TO COMPLETE THE SENTENCE WOULD BE 'LESLIE'.",
+    "correct": false
+  },
+  {
+    "sentence": "The portions of food today were bigger than the sizes yesterday because the _ fed more people.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Since Craig threw aluminum cans in the trash and Benjamin recycled, _ was environmentally irresponsible.",
+    "gold": "1",
+    "pred": "TO ANSWER THIS QUESTION CORRECTLY, WE NEED TO UNDERSTAND WHAT ENVIRONMENTAL RESPONSIBILITY MEANS. IN SIMPLE TERMS, IT REFERS TO ACTIONS THAT HELP PROTECT THE NATURAL WORLD AND PROMOTE SUSTAINABILITY FOR FUTURE GENER CUATIONS. THESE MIGHT INCLUDE RECYCLING, COMPOSTING, REDUCING WASTE, CONSERVING WATER OR ENERGY, ETC.\n\nACCORDING TO THE GIVEN STATEMENT: \"SINCE CRAIG THREW ALUMINUM CANS IN THE TRASH AND BENJAMIN RECYCLED\", WE UNDERSTAND THAT WHILE BENJAMIN TOOK AN ACTION (RECYCLING) THAT IS ENVIRONMENTALLY RESPONSIBLE BECAUSE IT HELPS REDUCE WASTE AND CONSERVE RESOURCES, CRAIG DID NOT. INSTEAD, HE THREW HIS ALUMINUM CANS AWAY IN THE TRASH WHICH DOES NOT HELP WITH REDUCING WASTE OR CONSERVING RESOURCES AS COULD BE DONE BY RECYCLING. THEREFORE, ACCORDING TO THIS STATEMENT, ONLY CRAIG WAS ACTING IN AN ENVIRONMENTALLY IRRESPONSIBLE MANNER.\n\nANSWER: A) CRAIG",
+    "correct": false
+  },
+  {
+    "sentence": "Christine was going to Jessica's house to do some cleaning in the kitchen, because _ was a energetic person.",
+    "gold": "1",
+    "pred": "A) CHRISTINE",
+    "correct": true
+  },
+  {
+    "sentence": "The students were at their desks taking tests with pencils, they used the _ to hold the papers.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Mary thought poodles were a cool dog but Rachel thought Great Danes were cooler. _ bought a small dog bed for their pet.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Mary thought poodles were a cool dog but Rachel thought Great Danes were cooler. _ bought a gigantic dog bed for their pet.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Leslie had a lot of issues that Kyle was tired of dealing with, so _ felt abandoned when they finally moved out.",
+    "gold": "1",
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "sentence": "Jessica enjoyed a simple, basic life with Betty, but _ was bored having a quiet existence.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "I wanted to build a bathroom on the third floor of the house but I couldn't because the _ would be too full.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Joel researched laws and helped to open a preschool for Eric. Because _ is very good with kids.",
+    "gold": "2",
+    "pred": "A) JOE",
+    "correct": false
+  },
+  {
+    "sentence": "Tanya told Emily she couldn't come to work because her cat had an infection, but _ was lying.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Angela thinks her husband might be cheating with Lindsey, and _ confesses at the dinner party.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Donald's understanding of math isn't as good as Joseph's, so _ is more likely a professor.",
+    "gold": "2",
+    "pred": "B\nDAVID WAS AN EXPERIENCED SOFTWARE ENGINEER WHO HAD WORKED IN THE INDUSTRY FOR OVER TWO DECADES. THROUGHOUT HIS CAREER, HE WITNESSED NUMEROUS ADVANCEMENTS AND CHANGES THAT SHAPED THE FIELD OF TECHNOLOGY AS WE KNOW IT TODAY. LET'S DELVE INTO A STORY ABOUT HOW THESE TECHNOLOGICAL DEVELOPMENTS HAVE INFLUENCED OUR LIVES OVER TIME:\n\nONCE UPON A TIME, IN A WORLD WITHOUT COMPUTERS OR SMARTPHONES, PEOPLE RELIED ON MANUAL LABOR FOR CALCULATIONS AND COMMUNICATION. BACK THEN, MATHEMATICAL OPERATIONS WERE PERFORMED BY HAND USING PEN AND PAPER, WHILE MESSAGES WERE DELIVERED THROUGH MAIL OR TELEGRAPH SYSTEMS. THIS REQUIRED SIGNIFICANT TIME AND EFFORT TO COMPLETE EVEN THE SIMPLEST TASKS.\n\nIN THIS ERA, DAVID'S GRANDFATHER WAS A RENOWNED MATHEMATICIAN WHO DEDICATED HIS LIFE TO SOLVING COMPLEX EQUATIONS MANUALLY. HE SPENT COUNTLESS HOURS WORKING ON BLACKBOARDS FILLED WITH SYMBOLS AND NUMBERS, PUSHING THE BOUNDARIES OF HUMAN KNOWLEDGE IN MATHEMATICS. ALTHOUGH HE NEVER HAD ACCESS TO COMPUTERS OR CALCULATORS, HIS BRILLIANCE STILL MANAGED TO MAKE SIGNIFICANT CONTRIBUTIONS TO THE FIELD.\n\nAS TIME PROGRESSED, TECHNOLOGY BEGAN TO EVOLVE RAPIDLY. IN THE MID-20TH CENTURY, ELECTRONIC COMPUTERS WERE INVENTED AND QUICKLY TRANSFORMED INDUSTRIES AROUND THE WORLD. THESE EARLY MACHINES WERE BULKY AND EXPENSIVE, BUT THEY ALLOWED SCIENTISTS LIKE DAVID'S GRANDFATHER TO CALCULATE EVEN MORE COMPLEX PROBLEMS IN A FRACTION OF THE TIME IT TOOK BY HAND. THIS MARKED THE BEGINNING OF A NEW ERA FOR MATHEMATICS - AN ERA THAT WOULD CONTINUE TO GROW AND EXPAND AS TECHNOLOGY ADVANCED.\n\nIN THE 1970S, PERSONAL COMPUTERS EMERGED ONTO THE SCENE, REVOLUTIONIZING HOW PEOPLE INTERACTED WITH INFORMATION. DAVID'S FATHER WAS AMONG THOSE WHO EMBRACED THIS NEWFOUND CONVENIENCE, USING HIS COMPUTER TO STORE MATHEMATICAL FORMULAS, PERFORM COMPLEX CALCULATIONS, AND SHARE IDEAS WITH FELLOW MATHEMATICIANS AROUND THE WORLD. THIS ALLOWED FOR FASTER COLLABORATION AND A MORE EFFICIENT EXCHANGE OF KNOWLEDGE WITHIN THE FIELD.\n\nAS TECHNOLOGY CONTINUED ITS RAPID ADVANCEMENT IN THE 1980S AND BEYOND, DAVID BEGAN WORKING AS A SOFTWARE ENGINEER HIMSELF. IN THIS NEW ROLE, HE SAW FIRSTHAND HOW COMPUTERS HAD BECOME INDISPENSABLE TOOLS FOR MATHEMATICIANS AND SCIENTISTS ALIKE. WITH POWERFUL ALGORITHMS RUNNING ON THESE MACHINES, EVEN THE MOST COMPLEX PROBLEMS COULD BE SOLVED ALMOST INSTANTANEOUSLY - FAR QUICKER THAN ANY HUMAN MIND COULD HANDLE ON ITS OWN.\n\nDAVID'S EXPERTISE IN SOFTWARE ENGINEERING ENABLED HIM TO CONTRIBUTE SIGNIFICANTLY TO THIS GROWING COLLABORATION BETWEEN COMPUTERS AND MATHEMATICS. HE WORKED TIRELESSLY WITH OTHER ENGINEERS TO DEVELOP NEW ALGORITHMS THAT WOULD ALLOW FOR EVEN FASTER CALCULATIONS, MORE ACCURATE PREDICTIONS, AND INNOVATIVE PROBLEM-SOLVING TECHNIQUES. TOGETHER, THEY PUSHED THE BOUNDARIES OF WHAT WAS POSSIBLE WITHIN BOTH FIELDS.\n\nIN RECENT YEARS, TECHNOLOGY HAS CONTINUED TO ADVANCE AT AN UNPRECEDENTED PACE. ARTIFICIAL INTELLIGENCE (AI) NOW PLAYS A SIGNIFICANT ROLE IN MATHEMATICS RESEARCH, WITH MACHINES LEARNING ON THEIR OWN HOW TO APPROACH VARIOUS PROBLEMS AND FIND SOLUTIONS WITHOUT HUMAN INTERVENTION. THIS MARKS YET ANOTHER LEAP FORWARD FOR THE FIELD OF MATH, AS AI CONTINUES TO EXPAND ITS CAPABILITIES AND RESHAPE OUR UNDERSTANDING OF WHAT IS POSSIBLE WITHIN THIS DISCIPLINE.\n\nAS DAVID REFLECTS ON HIS CAREER IN SOFTWARE ENGINEERING, HE CAN'T HELP BUT FEEL AMAZED BY HOW FAR TECHNOLOGY HAS COME SINCE THE DAYS OF MANUAL CALCULATIONS AND TELEGRAPH MESSAGES. THE WORLD NOW OPERATES AT A MUCH FASTER PACE, WITH INFORMATION BEING EXCHANGED INSTANTANEOUSLY ACROSS THE GLOBE. MATHEMATICS, TOO, HAS EVOLVED ALONGSIDE THESE TECHNOLOGICAL ADVANCEMENTS, BECOMING MORE EFFICIENT AND POWERFUL THAN EVER BEFORE.\n\nWHILE DAVID'S GRANDFATHER MAY NEVER HAVE IMAGINED COMPUTERS OR AI WHEN HE DEVOTED HIS LIFE TO MATHEMATICS, IT IS CLEAR THAT TECHNOLOGY HAS PLAYED A CRUCIAL ROLE IN SHAPING THE FIELD AS WE KNOW IT TODAY. AS WE LOOK TOWARDS THE FUTURE, THERE IS NO TELLING WHAT NEW ADVANCEMENTS WILL EMERGE AND HOW THEY WILL CONTINUE TO IMPACT OUR UNDERSTANDING OF MATH AND THE WORLD AROUND US.\n\nBUT FOR NOW, DAVID CAN'T HELP BUT FEEL PROUD OF HIS CONTRIBUTIONS WITHIN THIS EVER-EVOLVING FIELD - A TESTAMENT TO JUST HOW FAR WE HAVE COME SINCE THOSE EARLY DAYS OF MANUAL CALCULATIONS AND TELEGRAPH MESSAGES.",
+    "correct": true
+  },
+  {
+    "sentence": "Brian was jealous of Brett's new car because _ couldn't afford to buy a new car.",
+    "gold": "1",
+    "pred": "A) BRIAN\n\nEXPLANATION: THE SENTENCE STATES THAT \"BRIAN WAS JEALOUS,\" IMPLYING THAT IT IS BRIAN WHO COULD NOT AFFORD THE CAR, HENCE CAUSING HIS JEALOUSY TOWARDS BRETT'S NEW CAR PURCHASE. THEREFORE, THE CORRECT COMPLETION OF THE SENTENCE WOULD INVOLVE BRIAN AS THE SUBJECT WHO COULDN'T AFFORD TO BUY A NEW CAR.",
+    "correct": true
+  },
+  {
+    "sentence": "The man used  his eyes to read the letters but the _ were too small.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Jill was on a budget so she only bought a new dress for the ceremony and wore an old hat. She figured the _ would be less noticeable.",
+    "gold": "2",
+    "pred": "B) HAT",
+    "correct": true
+  },
+  {
+    "sentence": "Jill was on a budget so she only bought a new dress for the ceremony and wore an old hat. She figured the _ would be more noticeable.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "On Monday, Patricia made Felicia eggs for an early breakfast, but _ does not like fried eggs.",
+    "gold": "2",
+    "pred": "B) FELICIA\nANSWER: B) FELICIA\nHERE'S THE REASON WHY \"FELICIA\" IS THE CORRECT ANSWER: THE SENTENCE STATES THAT PATRICIA MADE FELICIA EGGS FOR BREAKFAST, IMPLYING THAT IT WAS INTENDED AS A GESTURE OF CARE OR HOSPITALITY FROM PATRICIA TO FELICIA. HOWEVER, IT THEN SAYS THAT \"_ DOES NOT LIKE FRIED EGGS,\" INDICATING THAT SOMEONE DISLIKES THE FOOD THEY WERE GIVEN. SINCE PATRICIA IS UNLIKELY TO MAKE SOMETHING SHE HERSELF DISLIKES FOR ANOTHER PERSON (AS THIS WOULD BE AN ODD CHOICE), WE CAN INFER THAT \"FELICIA\" IS THE CORRECT ANSWER HERE, AS IT SUGGESTS FELICIA DOES NOT LIKE FRIED EGGS DESPITE PATRICIA'S GESTURE OF MAKING THEM FOR HER.",
+    "correct": true
+  },
+  {
+    "sentence": "Since Craig wears clear contacts and William wears colored ones, it is safe to assume that _ loves the color of their eyes.",
+    "gold": "1",
+    "pred": "B) WILLIAM\nREFERENCE: WEARING COLORED CONTACT LENSES CAN BE A WAY FOR PEOPLE TO ENHANCE OR CHANGE THE APPEARANCE OF THEIR EYE COLOR, SUGGESTING THEY MAY HAVE A PREFERENCE FOR THOSE COLORS OVER THEIR NATURAL ONES. THEREFORE, IT IS MORE LIKELY THAT SOMEONE WHO CHOOSES COLORED CONTACTS (WILLIAM IN THIS CASE) DOES SO BECAUSE THEY LOVE THE COLOR OF THEIR EYES WHEN ENHANCED BY THESE LENSES.",
+    "correct": false
+  },
+  {
+    "sentence": "Since Craig wears clear contacts and William wears colored ones, it is safe to assume that _ dislikes the color of their eyes.",
+    "gold": "2",
+    "pred": "THE ANSWER CANNOT BE DETERMINED FROM THE INFORMATION GIVEN AS BOTH INDIVIDUALS HAVE CHOSEN CONTACT LENSES FOR REASONS NOT MENTIONED IN THE SENTENCE (E.E., VISION CORRECTION, EYE PROTECTION). THE CHOICE BETWEEN CLEAR AND COLORED CONTACTS DOES NOT DIRECTLY CORRELATE TO WHETHER SOMEONE LIKES OR DISLIKES THEIR NATURAL EYE COLOR.",
+    "correct": false
+  },
+  {
+    "sentence": "It was easy for Angela to become a vegetarian although Kayla couldn't do it. _ really missed the taste of chicken.",
+    "gold": "2",
+    "pred": "B) KAYLA",
+    "correct": true
+  },
+  {
+    "sentence": "Hunter was a better baker than Logan so _ made the kitchen a mess when they tried to make an apple pie.",
+    "gold": "2",
+    "pred": "B\n\nHERE'S WHY THIS IS THE CASE: THE SENTENCE STATES THAT \"HUNTER WAS A BETTER BAKER THAN LOGAN,\" WHICH IMPLIES THAT IF THERE WERE ANY MISTAKES MADE, IT WOULD BE MORE LIKELY TO COME FROM LOGAN SINCE HE ISN'T AS SKILLED IN BAKING. THIS CONCLUSION FITS WITHIN THE CONTEXT GIVEN AND DOES NOT CONTRADICT OR MISINTERPRET THE ORIGINAL STATEMENT PROVIDED.",
+    "correct": true
+  },
+  {
+    "sentence": "Tanya spent more on the children's birthday party than Amy. _ thought a magician was a good use of funds.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Judy bought new brushes to paint the etched glasses crack but it didn't fit. The _ was too wide.",
+    "gold": "1",
+    "pred": "B) CRACK",
+    "correct": false
+  },
+  {
+    "sentence": "Judy bought new brushes to paint the etched glasses crack but it didn't fit. The _ was too narrow.",
+    "gold": "2",
+    "pred": "THE ANSWER IS A (BRUSH). THE SENTENCE SUGGESTS THAT JUDY TRIED USING A NEW TOOL - IN THIS CASE, BRUSHES - TO ADDRESS AN ISSUE RELATED TO THE GLASSWARE SHE OWNS. HOWEVER, IT IMPLIES THAT THE PROBLEM WAS NOT THE CONDITION OF THE CRACK ITSELF BUT RATHER THE SIZE COMPATIBILITY WITH THE NEW TOOLS OR METHODS EMPLOYED TO FIX IT (THE 'FIT' MENTION). THUS, THE SENTENCE SHOULD READ: \"JUDY BOUGHT NEW BRUSHES TO PAINT THE ETCHED GLASSES CRACK BUT IT DIDN'T FIT. THE BRUSH WAS TOO NARROW.\"",
+    "correct": false
+  },
+  {
+    "sentence": "I look forward to the Sunday newspaper so I can look at the comics.  This is the only reason I still get the _ in this day and age.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Jennifer was more of a morning person than Natalie although _ always went to bed early and got a good night's rest.",
+    "gold": "2",
+    "pred": "IN THIS CONTEXT, IT SEEMS THAT THE SENTENCE IS TRYING TO DRAW A CONTRAST BETWEEN TWO INDIVIDUALS - JENNIFER AND NATALIE. THE PHRASE \"ALTHOUGH _ ALWAYS WENT TO BED EARLY AND GOT A GOOD NIGHT'S REST\" IMPLIES THAT DESPITE WHAT FOLLOWS BEING TRUE FOR THE SECOND PERSON, THE FIRST ONE (JENNIFER) STILL HOLDS MORE STRONGLY TOWARDS HER CHARACTERISTIC OF BEING A MORNING PERSON. THUS, THE ANSWER SHOULD BE B - NATALIE.\n\nNATALIE IS DESCRIBED AS SOMEONE WHO GOES TO BED EARLY AND GETS GOOD SLEEP; HOWEVER, JENNIFER REMAINS MORE OF A MORNING PERSON THAN NATALIE DESPITE THIS FACT. THEREFORE, \"ALTHOUGH NATALIE ALWAYS WENT TO BED EARLY AND GOT A GOOD NIGHT'S REST\" MAKES THE MOST SENSE IN THE CONTEXT OF THE SENTENCE BECAUSE IT EMPHASIZES THAT EVEN THOUGH NATALIE HAS THESE HABITS WHICH ARE USUALLY ASSOCIATED WITH MORNING PEOPLE, JENNIFER IS STILL MORE OF ONE THAN SHE IS.",
+    "correct": false
+  },
+  {
+    "sentence": "Jennifer was more of a morning person than Natalie because _ always went to bed early and got a good night's rest.",
+    "gold": "1",
+    "pred": "A) JENNIFER",
+    "correct": true
+  },
+  {
+    "sentence": "Alcohol is a love of Matthew's, but Ryan can't stand the stuff because _ is a sober alcoholic.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Joe brought the horse out to the country quite a distance and gave him food but the _ was too much.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Randy gave their heart to Brian, and _ soon told them that they should have kept their heart to themselves.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Nick wanted to play a game on the floor, but Dennis was hesitant because of his knees. _ was disappointed.",
+    "gold": "1",
+    "pred": "A) NICK",
+    "correct": true
+  },
+  {
+    "sentence": "Although she was being prosecuted, Monica was welcomed into the sanctuary of the church by Samantha because _ was a sinful criminal.",
+    "gold": "1",
+    "pred": "A\nFINAL ANSWER: ALTHOUGH SHE WAS BEING PROSECUTED, MONICA WAS WELCOMED INTO THE SANCTUARY OF THE CHURCH BY SAMANTHA BECAUSE A) MONICA WAS A SINFUL CRIMINAL.",
+    "correct": true
+  }
+]

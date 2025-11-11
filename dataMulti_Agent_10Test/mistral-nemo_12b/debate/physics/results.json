@@ -1,0 +1,302 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "B",
+    "correct": false,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect. The quantum efficiency is a probability, so if 100 photons are sent into the detector one after the other, we can expect it to detect approximately 10 times (100 * 0.1 = 10). However, due to the probabilistic nature of detection, the standard deviation would be about 3.5 using the square root of the product rule: sqrt(100 * 0.1 * 0.9) ≈ 3.46, rounded to B) an average of 10 times, with an rms deviation of about 3."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect. The quantum efficiency is a probability, and if each photon has a 0.1 chance of being detected, then over many trials, the detector should detect about 10 photons on average. However, this follows a Poisson distribution, not a Gaussian one as suggested by options B and D. The standard deviation for a Poisson distribution with mean λ is √λ. For our case, λ = 10, so the standard deviation would be approximately √10 ≈ 3.25, which rounds to about 3 photons. Therefore, the correct answer is A: an average of 10 times, with an rms deviation of about 4 photons."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct. The quantum efficiency is the probability that a photon will be detected upon entering the detector. Since it's 0.1, out of every hundred photons sent into the detector, only about ten are expected to be detected on average. This follows a binomial distribution with n=100 and p=0.1, which has an rms deviation of approximately sqrt(np(1-p)) = sqrt(10*0.9) ≈ 3. The other options provide incorrect deviations or averages."
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+    "choices": [
+      "500 nm",
+      "550 nm",
+      "600 nm",
+      "650 nm"
+    ],
+    "gold": 2,
+    "pred": "The most strongly reflected wavelength is C) 600 nm.",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct. The reflection of light depends on the refractive index difference between the media involved. In this case, both water and oil have indices greater than that of air (1.0), so the reflections will be stronger at longer wavelengths where the refractive index differences are smaller. Therefore, option C) 600 nm is indeed the most strongly reflected wavelength."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct. The reflection of light is strongest when the thickness of the oil layer is an odd multiple of half-wavelengths (constructive interference). For the given oil layer thickness of 500 nm, constructive interference occurs at wavelengths around 600 nm (3 x 200 nm), making option C) the most strongly reflected wavelength."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct. The reflectivity of light at an interface between two media varies depending on the angle of incidence and the indices of refraction of the two media. In this case, the light is normally incident (angle of incidence = 0 degrees), which means that the reflectivity is highest when there's a large difference in the refractive indices of the two media. Here, we have air (n=1) to oil (n=1.5) to water (n=1.33). The largest jump in refractive index occurs between air and oil, making the interface between these two the most reflective one. Since the thickness of the oil layer is 500 nm, which corresponds to half the wavelength of light at around 600 nm, it forms a thin film that reinforces reflection at this particular wavelength due to constructive interference. Therefore, the most strongly reflected wavelength would be C) 600 nm."
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "**C) The net change in entropy of the system and its environment is zero during a reversible process, although individual components may experience increases or decreases in entropy that cancel each other out.**",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct. A reversible thermodynamic process is one where the system can be brought back to its initial state by reversing the conditions of the process. By definition, this means there is no net change in entropy for both the system and its environment combined during a reversible process (ΔS_total = 0)."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct. In a reversible thermodynamic process, the total entropy change for both the system and its surroundings is zero (ΔS_total = 0). This means that any increase in entropy within the system must be matched by an equivalent decrease in entropy outside the system, and vice versa. Therefore, option C correctly reflects this relationship."
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct. A dye laser is the best type of laser for spectroscopy over a range of visible wavelengths due to its wide tuning range and continuous wave operation capability. The other options have limited tunability: helium-neon lasers operate at specific wavelengths, excimer lasers are primarily UV, and ruby lasers operate in the red/infrared region."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct. A dye laser is the best choice for spectroscopy over a range of visible wavelengths because it can be tuned to emit light across the entire visible spectrum (400-700 nm) by changing the dye used in the laser medium. The other options have limited wavelength ranges: helium-neon lasers emit at 632.8 nm, excimer lasers typically operate in the ultraviolet range, and ruby lasers produce a single wavelength of red light at around 694 nm."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct. A dye laser is the best type of laser for spectroscopy over a range of visible wavelengths because it can be tuned across a wide spectrum (approximately 400-900 nm) by changing the solvent and dye used in its construction. This makes it an excellent choice for spectroscopic applications where access to multiple wavelengths is necessary. The other options are less suitable due to their limited tuning ranges: He-Ne lasers operate at specific wavelengths (~632.8 nm), excimer lasers primarily emit ultraviolet light, and ruby lasers have a narrow emission range around 694 nm."
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "D) Nuclear hyperfine coupling",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct. The difference in energy between ortho- and para- states of helium is due to nuclear spin effects, specifically nuclear hyperfine coupling. This is because in the ortho- state, the electron spins are parallel, which can couple with the nuclear spin, leading to a lower energy level compared to the para- state where electron spins are antiparallel and do not couple with the nuclear spin. The other options (Heisenberg uncertainty principle, Pauli exclusion principle, Bohr model) do not explain this specific energy difference between ortho- and para- states of helium."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct. Nuclear hyperfine coupling occurs because the electrons in an ortho-state can interact more strongly with the nucleus due to their parallel spins, resulting in a lower energy state compared to para-states where electron spins are antiparallel and thus have less interaction with the nucleus. This is why nuclear hyperfine coupling is the correct explanation for the given observation."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct. In helium, the nuclear spin of the nucleus interacts differently with electron spins depending on whether they are parallel (ortho-) or antiparallel (para-). This difference in interaction energy is due to nuclear hyperfine coupling, which explains why ortho-states have lower energy than para-states. The other options (Heisenberg uncertainty principle, Pauli exclusion principle, Bohr model) do not directly address the observed energy difference between ortho- and para-helium states."
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "question": "Which of the following gives the total spin quantum number of the electrons in the ground state of neutral nitrogen (Z = 7)?",
+    "choices": [
+      "1/2",
+      "1",
+      "3/2",
+      "5/2"
+    ],
+    "gold": 2,
+    "pred": "D)",
+    "correct": false,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect. The total spin quantum number for nitrogen in its ground state is S = 1."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Incorrect",
+        "raw": "\"Incorrect.\" The total spin quantum number for neutral nitrogen in its ground state is S = 1. This corresponds to answer choice B) 1."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect. The total spin quantum number for electrons in the ground state of neutral nitrogen is not 2. In neutral nitrogen, all electrons occupy completely filled subshells (1s, 2s, and 2p), resulting in a total spin quantum number of S = 0 due to the paired electrons with opposite spins. Therefore, the correct answer is C) 3/2, which represents the spin quantum number for one unpaired electron in nitrogen's ground state after losing an electron to become N+."
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "question": "Consider three identical, ideal capacitors. The first capacitor is charged to a voltage and then disconnected from the battery. The other two capacitors, initially uncharged and connected in series, are then connected across the first capacitor. What is the final voltage on the first capacitor?",
+    "choices": [
+      "V_0/5",
+      "V_0/3",
+      "V_0/2",
+      "2V_0/3"
+    ],
+    "gold": 3,
+    "pred": "C",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct. When the two initially uncharged capacitors are connected in series across the first charged capacitor, their equivalent capacitance is half of one capacitor due to series connection. Therefore, they divide the charge equally among themselves and the first capacitor. As a result, the final voltage on the first capacitor is V0/2, which corresponds to answer choice C."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct. Here's why: When the two uncharged capacitors are connected in series across the first charged capacitor (V₀), they initially take up a voltage share proportional to their capacitances. Since all three capacitors are identical, the first capacitor will retain half of its original charge after distributing the rest between the other two capacitors. Therefore, the final voltage on the first capacitor is V₀/2."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Incorrect",
+        "raw": "\"Correct.\" The first capacitor will divide its charge equally among the three capacitors in series due to their identical nature. Therefore, each capacitor will end up with a voltage of V0/3."
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c. How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "The correct answer is D) 1.25mc^2. This is determined by calculating the relativistic energy required to accelerate the particle from rest to a velocity of 0.6c using the equation E = γmc², where γ is the Lorentz factor for that velocity.",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect"
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct D"
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct D"
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "question": "De Broglie hypothesized that the linear momentum and wavelength of a free massive particle are related by which of the following constants?",
+    "choices": [
+      "Planck’s constant",
+      "Boltzmann’s constant",
+      "The Rydberg constant",
+      "The speed of light"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct. Louis de Broglie hypothesized that the linear momentum and wavelength of a free massive particle are related by Planck's constant (h). This relation is expressed as p = h/λ, where p is the momentum, λ is the wavelength, and h is Planck's constant."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct. De Broglie's hypothesis states that the linear momentum p and wavelength λ of a free massive particle are related by the constant known as Planck's constant (h), where p = h/λ. Thus, option A is correct."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct. De Broglie's hypothesis relates linear momentum and wavelength via Planck's constant (h). It states that for a particle with momentum p and wavelength λ, the relationship is given by p = h/λ. Therefore, the correct answer is A) Planck’s constant."
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "question": "If the total energy of a particle of mass m is equal to twice its rest energy, then the magnitude of the particle’s relativistic momentum is",
+    "choices": [
+      "mc/2",
+      "mc/(2^(1/2))",
+      "mc",
+      "(3^(1/2))mc"
+    ],
+    "gold": 3,
+    "pred": "C",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct. The total energy E of a particle is given by E = γmc² where γ is the Lorentz factor and mc² is the rest energy. If E = 2mc², then γ = 2. The relativistic momentum p is given by p = γmv. Substituting γ = 2, we get p = 2mv = mc. Therefore, the correct answer is C) mc."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct. The total energy E of a particle is given by E = γmc² where γ is the Lorentz factor and m is the rest mass. If the total energy is twice the rest energy, then E = 2mc². This implies that γ = 2. Since the relativistic momentum p is given by p = γmv/c, substituting γ = 2 gives p = (2)mv/c = mc. Therefore, the correct answer is C."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct. The particle's total energy is twice its rest energy, so E = 2mc². Using the relativistic momentum formula p = √(E² - m²c⁴) / c, we have:\n\np = √((2mc²)² - (mc²)²) / c\np = √(4m²c⁴ - m²c⁴) / c\np = √(3m²c⁴) / c\np = mc\n\nSo, the magnitude of the particle's relativistic momentum is mc. Therefore, the correct answer is C."
+      }
+    ]
+  }
+]

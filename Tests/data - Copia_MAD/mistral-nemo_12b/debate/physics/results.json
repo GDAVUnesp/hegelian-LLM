@@ -1,0 +1,152 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "B) an average of 10 times, with an rms deviation of about 3",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Incorrect"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Incorrect"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Incorrect"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+    "choices": [
+      "500 nm",
+      "550 nm",
+      "600 nm",
+      "650 nm"
+    ],
+    "gold": 2,
+    "pred": "Final answer: D",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Incorrect"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Incorrect"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "The best final answer is **B)** The temperature of the system remains constant during the process.\n\nWhile Analyst A's explanation in Round 2 accurately describes entropy behavior during reversible processes, it is not the most suitable choice for this question because:\n\n1. It is possible to have an increase/decrease in the entropy of the universe (e.g., when there are external sources/sinks of heat).\n2. The question asks specifically about the system's temperature, not its total entropy.\n\nAnalyst B provides a more precise answer by focusing on the system's temperature remaining constant during reversible processes due to the infinitesimally close equilibrium between the system and its surroundings.",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "**Final Answer:** B) The Pauli exclusion principle\n\nExplanation: As discussed in the debate, the Pauli exclusion principle accurately explains why an ortho- state has lower energy than the corresponding para- state by causing electrons to avoid each other due to their parallel spins in the ortho- state.",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  }
+]

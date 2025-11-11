@@ -1,0 +1,7 @@
+Model,Dataset,Accuracy (%)
+gemma3:12b,GSM8K,90.0
+gemma3:12b,MMLU,50.0
+mistral-nemo:12b,GSM8K,90.0
+mistral-nemo:12b,MMLU,80.0
+llama2:13b,GSM8K,80.0
+llama2:13b,MMLU,80.0

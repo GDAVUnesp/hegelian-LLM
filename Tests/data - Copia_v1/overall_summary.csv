@@ -1,0 +1,10 @@
+Model,Dataset,Accuracy (%)
+gemma3:12b,GSM8K,95.0
+gemma3:12b,MMLU,53.33
+gemma3:12b,Winogrande,70.0
+phi3:3.8b,GSM8K,66.67
+phi3:3.8b,MMLU,0.0
+phi3:3.8b,Winogrande,6.67
+llama3.1:8b,GSM8K,63.33
+llama3.1:8b,MMLU,10.0
+llama3.1:8b,Winogrande,61.67

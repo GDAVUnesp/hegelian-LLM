@@ -1,0 +1,782 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 1,
+    "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+    "choices": [
+      "500 nm",
+      "550 nm",
+      "600 nm",
+      "650 nm"
+    ],
+    "gold": 2,
+    "pred": "D",
+    "correct": false
+  },
+  {
+    "index": 2,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "C",
+    "correct": true
+  },
+  {
+    "index": 3,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 4,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "D",
+    "correct": false
+  },
+  {
+    "index": 5,
+    "question": "Which of the following gives the total spin quantum number of the electrons in the ground state of neutral nitrogen (Z = 7)?",
+    "choices": [
+      "1/2",
+      "1",
+      "3/2",
+      "5/2"
+    ],
+    "gold": 2,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 6,
+    "question": "Consider three identical, ideal capacitors. The first capacitor is charged to a voltage and then disconnected from the battery. The other two capacitors, initially uncharged and connected in series, are then connected across the first capacitor. What is the final voltage on the first capacitor?",
+    "choices": [
+      "V_0/5",
+      "V_0/3",
+      "V_0/2",
+      "2V_0/3"
+    ],
+    "gold": 3,
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "index": 7,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c. How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 8,
+    "question": "De Broglie hypothesized that the linear momentum and wavelength of a free massive particle are related by which of the following constants?",
+    "choices": [
+      "Planck’s constant",
+      "Boltzmann’s constant",
+      "The Rydberg constant",
+      "The speed of light"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 9,
+    "question": "If the total energy of a particle of mass m is equal to twice its rest energy, then the magnitude of the particle’s relativistic momentum is",
+    "choices": [
+      "mc/2",
+      "mc/(2^(1/2))",
+      "mc",
+      "(3^(1/2))mc"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 10,
+    "question": "In the diamond structure of elemental carbon, the nearest neighbors of each C atom lie at the corners of a",
+    "choices": [
+      "square",
+      "hexagon",
+      "cube",
+      "tetrahedron"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 11,
+    "question": "The coefficient of static friction between a small coin and the surface of a turntable is 0.30. The turntable rotates at 33.3 revolutions per minute. What is the maximum distance from the center of the turntable at which the coin will not slide?",
+    "choices": [
+      "0.024 m",
+      "0.048 m",
+      "0.121 m",
+      "0.242 m"
+    ],
+    "gold": 3,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 12,
+    "question": "The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?",
+    "choices": [
+      "Specific heat",
+      "Thermal conductivity",
+      "Electrical resistivity",
+      "Hall coefficient"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 13,
+    "question": "The primary source of the Sun’s energy is a series of thermonuclear reactions in which the energy produced is c^2 times the mass difference between",
+    "choices": [
+      "two hydrogen atoms and one helium atom",
+      "four hydrogen atoms and one helium atom",
+      "six hydrogen atoms and two helium atoms",
+      "three helium atoms and one carbon atom"
+    ],
+    "gold": 1,
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "index": 14,
+    "question": "Electromagnetic radiation provides a means to probe aspects of the physical universe. Which of the following statements regarding radiation spectra is NOT correct?",
+    "choices": [
+      "Lines in the infrared, visible, and ultraviolet regions of the spectrum reveal primarily the nuclear structure of the sample.",
+      "The wavelengths identified in an absorption spectrum of an element are among those in its emission spectrum.",
+      "Absorption spectra can be used to determine which elements are present in distant stars.",
+      "Spectral analysis can be used to identify the composition of galactic dust."
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 15,
+    "question": "Which of the following statements about bosons and/or fermions is true?",
+    "choices": [
+      "Bosons have symmetric wave functions and obey the Pauli exclusion principle.",
+      "Bosons have antisymmetric wave functions and do not obey the Pauli exclusion principle.",
+      "Fermions have symmetric wave functions and obey the Pauli exclusion principle.",
+      "Fermions have antisymmetric wave functions and obey the Pauli exclusion principle."
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 16,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "D",
+    "correct": false
+  },
+  {
+    "index": 17,
+    "question": "One end of a horizontal, massless spring is attached to a wall. A mass of 0.30 kg is attached to the other end of the spring and rests on a table. The mass is displaced 0.030 m from its equilibrium position and released. It has a speed of 0.040 m/s as it passes through its equilibrium position. In the absence of friction, what is the total mechanical energy of the system?",
+    "choices": [
+      "0.24 mJ",
+      "0.38 mJ",
+      "0.48 mJ",
+      "0.75 mJ"
+    ],
+    "gold": 0,
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "index": 18,
+    "question": "A meter stick with a speed of 0.8c moves past an observer. In the observer’s reference frame, how long does it take the stick to pass the observer ?",
+    "choices": [
+      "1.6 ns",
+      "2.5 ns",
+      "4.2 ns",
+      "6.9 ns"
+    ],
+    "gold": 1,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 19,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c . How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 20,
+    "question": "Characteristic X rays, appearing as sharp lines on a continuous background, are produced when high-energy electrons bombard a metal target. Which of the following processes results in the characteristic X rays?",
+    "choices": [
+      "Electrons producing Čerenkov radiation",
+      "Electrons colliding with phonons in the metal",
+      "Electrons filling inner shell vacancies that are created in the metal atoms",
+      "Electrons combining with protons to form neutrons"
+    ],
+    "gold": 2,
+    "pred": "C",
+    "correct": true
+  },
+  {
+    "index": 21,
+    "question": "An atom has filled n = 1 and n = 2 levels. How many electrons does the atom have?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "10"
+    ],
+    "gold": 3,
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "index": 22,
+    "question": "Light from a laser falls on a pair of very narrow slits separated by 0.5 micrometer, and bright fringes separated by 1.0 millimeter are observed on a distant screen. If the frequency of the laser light is doubled, what will be the separation of the bright fringes?",
+    "choices": [
+      "0.25 mm",
+      "0.5 mm",
+      "1.0 mm",
+      "2.0 mm"
+    ],
+    "gold": 1,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 23,
+    "question": "Assume that the solar flux at Earth’s surface is 1,000 W/m^2 and that the sunlight is normal to a completely reflecting surface with an area of 3 m^2. What is the total radiation force exerted on the surface?",
+    "choices": [
+      "2 x 10^-6 N",
+      "1 x 10^-5 N",
+      "2 x 10^-5 N",
+      "3 N"
+    ],
+    "gold": 2,
+    "pred": "C",
+    "correct": true
+  },
+  {
+    "index": 24,
+    "question": "The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?",
+    "choices": [
+      "Magnetic susceptibility",
+      "Hall coefficient",
+      "Electrical resistivity",
+      "Thermal conductivity"
+    ],
+    "gold": 1,
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "index": 25,
+    "question": "Which of the following ions CANNOT be used as a dopant in germanium to make an n-type semiconductor?",
+    "choices": [
+      "As",
+      "P",
+      "Sb",
+      "B"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 26,
+    "question": "An astronomer observes a very small moon orbiting a planet and measures the moon’s minimum and maximum distances from the planet’s center and the moon’s maximum orbital speed. Which of the following CANNOT be calculated from these measurements?",
+    "choices": [
+      "Mass of the moon",
+      "Mass of the planet",
+      "Minimum speed of the moon",
+      "Period of the orbit"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 27,
+    "question": "A rod measures 1.00 m in its rest system. How fast must an observer move parallel to the rod to measure its length to be 0.80 m?",
+    "choices": [
+      "0.50c",
+      "0.60c",
+      "0.70c",
+      "0.80c"
+    ],
+    "gold": 1,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 28,
+    "question": "A proton moves in the +z-direction after being accelerated from rest through a potential difference V. The proton then passes through a region with a uniform electric field E in the +x-direction and a uniform magnetic field B in the +y-direction, but the proton’s trajectory is not affected. If the experiment were repeated using a potential difference of 2V, the proton would then be",
+    "choices": [
+      "deflected in the +x-direction",
+      "deflected in the -x-direction",
+      "deflected in the +y-direction",
+      "deflected in the -y-direction"
+    ],
+    "gold": 1,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 29,
+    "question": "A magnetic field is directed perpendicular to the plane of a circular coil of area 0.2 m^2 and 250 turns. If the magnetic field is increased from 0.01 T to 0.06 T during a time interval of 0.25 s, the average induced EMF in the coil is",
+    "choices": [
+      "0.04 V",
+      "0.1 V",
+      "2.5 V",
+      "10 V"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 30,
+    "question": "Light of variable frequency shines on the metal surface of a photoelectric tube. Einstein’s theory of the photoelectric effect predicts that the",
+    "choices": [
+      "work function of the metal is proportional to the frequency",
+      "work function of the metal is proportional to the wavelength",
+      "current in the tube is a linear function of the wavelength",
+      "potential difference necessary to stop the emitted electrons is a linear function of the frequency above the threshold frequency"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 31,
+    "question": "If the Sun were suddenly replaced by a black hole of the same mass, it would have a Schwarzschild radius of 3,000 m. What effect, if any, would this change have on the orbits of the planets?",
+    "choices": [
+      "The planets would move directly toward the Sun.",
+      "The planets would move in spiral orbits.",
+      "The planets would oscillate about their former elliptical orbits.",
+      "The orbits would remain unchanged."
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 32,
+    "question": "At 20°C, a pipe open at both ends resonates at a frequency of 440 hertz. At what frequency does the same pipe resonate on a particularly cold day when the speed of sound is 3 percent lower than it would be at 20°C ?",
+    "choices": [
+      "414 Hz",
+      "427 Hz",
+      "433 Hz",
+      "440 Hz"
+    ],
+    "gold": 1,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 33,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "exactly 10 times",
+      "an average of 10 times, with an rms deviation of about 0.1",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 3"
+    ],
+    "gold": 3,
+    "pred": "C",
+    "correct": false
+  },
+  {
+    "index": 34,
+    "question": "A three-dimensional harmonic oscillator is in thermal equilibrium with a temperature reservoir at temperature T. The average total energy of the oscillator is",
+    "choices": [
+      "(1/2) k T",
+      "kT",
+      "(3/2) k T",
+      "3kT"
+    ],
+    "gold": 3,
+    "pred": "C",
+    "correct": false
+  },
+  {
+    "index": 35,
+    "question": "A student makes 10 one-second measurements of the disintegration of a sample of a long-lived radioactive isotope and obtains the following values: 3, 0, 2, 1, 2, 4, 0, 1, 2, 5. How long should the student count to establish the rate to an uncertainty of 1 percent?",
+    "choices": [
+      "80 s",
+      "160 s",
+      "2,000 s",
+      "5,000 s"
+    ],
+    "gold": 3,
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "index": 36,
+    "question": "By definition, the electric displacement current through a surface S is proportional to the",
+    "choices": [
+      "magnetic flux through S",
+      "rate of change of the magnetic flux through S",
+      "time integral of the magnetic flux through S",
+      "rate of change of the electric flux through S"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 37,
+    "question": "The negative muon, mu^-, has properties most similar to which of the following?",
+    "choices": [
+      "Electron",
+      "Meson",
+      "Photon",
+      "Boson"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 38,
+    "question": "The speed of light inside of a nonmagnetic dielectric material with a dielectric constant of 4.0 is",
+    "choices": [
+      "1.2 x 10^9 m/s",
+      "3.0 x 10^8 m/s",
+      "1.5 x 10^8 m/s",
+      "1.0 x 10^8 m/s"
+    ],
+    "gold": 2,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 39,
+    "question": "The energy from electromagnetic waves in equilibrium in a cavity is used to melt ice. If the Kelvin temperature of the cavity is increased by a factor of two, the mass of ice that can be melted in a fixed amount of time is increased by a factor of",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "gold": 3,
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "index": 40,
+    "question": "A resistor in a circuit dissipates energy at a rate of 1 W. If the voltage across the resistor is doubled, what will be the new rate of energy dissipation?",
+    "choices": [
+      "0.25 W",
+      "0.5 W",
+      "1 W",
+      "4 W"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 41,
+    "question": "A gas cell with an optical path length of 10 cm is placed in one arm of a Michelson interferometer. If the light source for the interferometer is a laser with wavelength 632.2 nm, then 100 fringes are counted as the gas cell is evacuated. What is the index of refraction of the original gas?",
+    "choices": [
+      "1.00063",
+      "1.00032",
+      "1.00016",
+      "0.99968"
+    ],
+    "gold": 1,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 42,
+    "question": "Under certain conditions, a beam of electrons impinging on a crystal surface will diffract and a scattering pattern of the beam can be obtained. What is the approximate kinetic energy of the electrons needed in order to see the pattern? (Assume the lattice spacing of the crystal to be 0.4 nm.)",
+    "choices": [
+      "0.1 eV",
+      "1 eV",
+      "10 eV",
+      "100 eV"
+    ],
+    "gold": 2,
+    "pred": "C",
+    "correct": true
+  },
+  {
+    "index": 43,
+    "question": "A uniform solid disk starts from rest and rolls down an inclined plane without slipping. After some time, what fraction of the disk’s total kinetic energy is rotational kinetic energy?",
+    "choices": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "gold": 1,
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "index": 44,
+    "question": "Blue light of wavelength 480 nanometers is most strongly reflected off a thin film of oil on a glass slide when viewed near normal incidence. Assuming that the index of refraction of the oil is 1.2 and that of the glass is 1.6, what is the minimum thickness of the oil film (other than zero) ?",
+    "choices": [
+      "150 nm",
+      "200 nm",
+      "300 nm",
+      "400 nm"
+    ],
+    "gold": 1,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 45,
+    "question": "A heat pump is to extract heat from an outdoor environment at 7°C and heat the environment indoors to 27°C. For each 15,000 J of heat delivered indoors, the smallest amount of work that must be supplied to the heat pump is approximately",
+    "choices": [
+      "500 J",
+      "1,000 J",
+      "1,100 J",
+      "2,000 J"
+    ],
+    "gold": 1,
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "index": 46,
+    "question": "The driver of a police car hears an echo of the car’s siren from a wall toward which the car is moving with a speed of 3.5 m/s. If the speed of sound is 350 m/s and the frequency of the siren is 600 Hz, the driver hears the echo at a frequency nearest to which of the following?",
+    "choices": [
+      "600 Hz",
+      "606 Hz",
+      "612 Hz",
+      "618 Hz"
+    ],
+    "gold": 2,
+    "pred": "D",
+    "correct": false
+  },
+  {
+    "index": 47,
+    "question": "A particle decays in 2.0 ms in its rest frame. If the same particle moves at v=0.60c in the lab frame, how far will it travel in the lab before decaying?",
+    "choices": [
+      "150 m",
+      "288 m",
+      "360 m",
+      "450 m"
+    ],
+    "gold": 3,
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "index": 48,
+    "question": "A tube of water is traveling at 1/2 c relative to the lab frame when a beam of light traveling in the same direction as the tube enters it. What is the speed of light in the water relative to the lab frame? (The index of refraction of water is 4/3.)",
+    "choices": [
+      "1/2 c",
+      "2/3 c",
+      "5/6 c",
+      "10/11 c"
+    ],
+    "gold": 3,
+    "pred": "C",
+    "correct": false
+  },
+  {
+    "index": 49,
+    "question": "The rest mass of a particle with total energy 5.0 GeV and momentum 4.9 GeV/c is approximately",
+    "choices": [
+      "0.1 GeV/c^2",
+      "0.2 GeV/c^2",
+      "0.5 GeV/c^2",
+      "1.0 GeV/c^2"
+    ],
+    "gold": 3,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 50,
+    "question": "A grating spectrometer can just barely resolve two wavelengths of 500 nm and 502 nm, respectively. Which of the following gives the resolving power of the spectrometer?",
+    "choices": [
+      "2",
+      "250",
+      "5,000",
+      "10,000"
+    ],
+    "gold": 1,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 51,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 52,
+    "question": "The eigenvalues of a Hermitian operator are always",
+    "choices": [
+      "real",
+      "imaginary",
+      "degenerate",
+      "linear"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 53,
+    "question": "A net force F_A acts on object A, and a net force F_B acts on object B. The mass of object B is twice the mass of object A, and the acceleration of object B is twice that of object A. Which of the following is true of forces F_A and F_B?",
+    "choices": [
+      "F_B = 1/4 F_A",
+      "F_B = 1/2 F_A",
+      "F_B = 2F_A",
+      "F_B = 4F_A"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 54,
+    "question": "Under ideal conditions, the electric and magnetic fields inside a superconductor are zero. Maxwell’s equations imply that which of the following must be true just outside the surface of the superconductor?",
+    "choices": [
+      "B = 0",
+      "B is perpendicular to the surface.",
+      "B is tangential to the surface.",
+      "B is time independent."
+    ],
+    "gold": 2,
+    "pred": "C",
+    "correct": true
+  },
+  {
+    "index": 55,
+    "question": "Two students perform an experiment in which they drop a ball from rest from a known height above the ground and measure the speed of the ball just before it strikes the ground. From repeated measurement, the students estimate the uncertainty in the measured speed of the ball to be 10 percent. Which of the following gives the uncertainty in the kinetic energy of the ball? (Assume the uncertainty in the ball’s mass is negligibly small.)",
+    "choices": [
+      "5%",
+      "10%",
+      "15%",
+      "20%"
+    ],
+    "gold": 3,
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "index": 56,
+    "question": "A particle is constrained to move in a circle with a 10-meter radius. At one instant, the particle’s speed is 10 meters per second and is increasing at a rate of 10 meters per second squared. The angle between the particle’s velocity and acceleration vectors is",
+    "choices": [
+      "0°",
+      "30°",
+      "45°",
+      "60°"
+    ],
+    "gold": 2,
+    "pred": "C",
+    "correct": true
+  },
+  {
+    "index": 57,
+    "question": "If the absolute temperature of a blackbody is increased by a factor of 3, the energy radiated per second per unit area does which of the following?",
+    "choices": [
+      "Decreases by a factor of 81.",
+      "Decreases by a factor of 9.",
+      "Increases by a factor of 9.",
+      "Increases by a factor of 81."
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true
+  },
+  {
+    "index": 58,
+    "question": "A magnetic field is directed perpendicular to the plane of a circular coil of area 0.2 m^2 and 250 turns. If the magnetic field is increased from 0.01 T to 0.06 T during a time interval of 0.25 s, the average induced EMF in the coil is",
+    "choices": [
+      "0.04 V",
+      "0.1 V",
+      "2.5 V",
+      "10 V"
+    ],
+    "gold": 3,
+    "pred": "C",
+    "correct": false
+  },
+  {
+    "index": 59,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "C",
+    "correct": true
+  }
+]

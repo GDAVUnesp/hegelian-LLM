@@ -1,0 +1,302 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "B",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct\nThe quantum efficiency represents the probability of detection (0.1 or 10%). The average number of detected photons is thus 100 * 0.1 = 10. The rms deviation is sqrt(n*p*(1-p)) = sqrt(100*0.1*0.9) = sqrt(9) = 3."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct\nThe quantum efficiency is the probability of detection (p=0.1). The mean number of detected photons is np = 100 * 0.1 = 10. The standard deviation (rms deviation) for a Poisson distribution is sqrt(np) = sqrt(10) ≈ 3.16, closest to 3."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct.\n\nThe expected number of detected photons is the quantum efficiency multiplied by the number of incident photons (0.1 * 100 = 10). The rms deviation is the square root of the expected number (sqrt(10) ≈ 3.16, which is closest to 3)."
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+    "choices": [
+      "500 nm",
+      "550 nm",
+      "600 nm",
+      "650 nm"
+    ],
+    "gold": 2,
+    "pred": "A",
+    "correct": false,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe most strongly reflected wavelength occurs when the optical path length difference is a multiple of the wavelength. The formula to calculate the reflected wavelength is given by mλ = 2n(t)cosθ, where m is an integer, λ is the wavelength, n is the refractive index, and t is the thickness of the oil layer. For normal incidence, cosθ = 1, so mλ = 2nt, thus λ = (2nt)/m. Given n=1.5, t = 500 nm, thus λ = (2 * 1.5 * 500)/m = 1500/m. m=1 gives 1500 nm, m=2 gives 750 nm, m=3 gives 500 nm. Therefore, 500 nm is the most strongly reflected wavelength."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe most strongly reflected wavelength for thin films occurs when the optical path difference is a multiple of the wavelength. The optical path difference is 2nt, where n is the index of refraction and t is the thickness. Using the indices of refraction of water and oil and the given thickness, we can calculate the wavelengths that satisfy this condition. Option A (500 nm) is not the correct most strongly reflected wavelength. The correct answer is D."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe condition for constructive interference for reflection is 2nd = mλ, where n is the refractive index, d is the thickness, and λ is the wavelength. Here, we have air-oil-water. The most strongly reflected wavelength is determined by m=1. Thus, λ = 2d/n = 2 * 500 nm / 1.5 = 667 nm. Option D (650 nm) is closest to this calculated value, though not exactly it, it is the right answer."
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "C",
+    "correct": false,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nOption D is correct. Reversible processes are idealized and approach equilibrium infinitely slowly, meaning the second law of thermodynamics dictates that the total entropy of the system and surroundings must increase. Options A, B, and C are incorrect as they describe scenarios that aren't universally true for reversible processes."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct\n\nC is the correct answer. Reversible processes are defined as those where both the system and surroundings can be returned to their initial states without any net change, implying no overall entropy increase."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe correct answer is D. Reversible processes are idealized processes that approach equilibrium at all times, meaning the total entropy of the universe (system + surroundings) increases. Option C is incorrect because it implies the universe's entropy remains unchanged, violating the second law of thermodynamics."
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct\nDye lasers are tunable across a wide range of visible wavelengths, making them ideal for spectroscopy."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct\nDye lasers are tunable and can produce a wide range of wavelengths, including the visible spectrum, making them ideal for spectroscopy."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct\nDye lasers are tunable over a wide range of wavelengths, including the visible spectrum, making them ideal for spectroscopy."
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "D",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct\n\nNuclear hyperfine coupling affects the energy levels of helium states by interacting with the electron spins, and can lead to ortho- states having lower energy than para- states. The other options are not directly responsible for this phenomenon."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct\n\nNuclear hyperfine coupling affects the total electronic spin and energy levels, and can, in some cases, lead to ortho- states having lower energy than para- states. The other options are not directly relevant to this phenomenon."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nNuclear hyperfine coupling explains the energy differences between ortho and para helium states due to the interaction between the electron spins and the nuclear spin. The other options are not relevant to this phenomenon."
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "question": "Which of the following gives the total spin quantum number of the electrons in the ground state of neutral nitrogen (Z = 7)?",
+    "choices": [
+      "1/2",
+      "1",
+      "3/2",
+      "5/2"
+    ],
+    "gold": 2,
+    "pred": "C",
+    "correct": false,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe ground state electron configuration of nitrogen is 1s²2s²2p³. The total spin quantum number is the sum of the individual spin quantum numbers. For the p³ configuration, the total spin (S) is calculated using Hund's rules. S = (3+1)/2 = 2. Therefore the answer is not C."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe answer provided (C) is incorrect. Nitrogen's electron configuration is 1s²2s²2p³. The total spin quantum number is the sum of the individual spin quantum numbers of each unpaired electron. In this case, there are three unpaired electrons, each with a spin quantum number of 1/2, so the total spin quantum number is 3/2. However, the 'Gold Answer' provided (2) is also incorrect. The correct answer, derived from the electron configuration and Hund's rules, is 3/2."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe answer should be A. Nitrogen has an electronic configuration of 1s²2s²2p³. Each electron has a spin quantum number of 1/2. The total spin quantum number is the sum of the individual electron spin quantum numbers. Therefore, for the 2p³ electrons, the total spin quantum number is (1/2) + (1/2) + (1/2) = 3/2. However, the prompt asks for the *total* spin, which accounts for *all* electrons in the ground state. Since the 1s² and 2s² have paired electrons, their total spin is zero. Therefore, the total spin is just that of the 2p³ electrons, which is 3/2, but the question asks for only the total spin quantum number, which is 1/2 per electron so the answer should be A."
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "question": "Consider three identical, ideal capacitors. The first capacitor is charged to a voltage and then disconnected from the battery. The other two capacitors, initially uncharged and connected in series, are then connected across the first capacitor. What is the final voltage on the first capacitor?",
+    "choices": [
+      "V_0/5",
+      "V_0/3",
+      "V_0/2",
+      "2V_0/3"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": false,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe equivalent capacitance of two capacitors in series is given by 1/Ceq = 1/C1 + 1/C2. Since the two capacitors are identical, let C be their capacitance. Thus, 1/Ceq = 1/C + 1/C = 2/C, so Ceq = C/2. When the charged capacitor (voltage V_0) is connected to the series combination, the total charge remains constant. Let the final voltage be V_f. Then, C*V_0 = (C/2) * V_f, which implies V_f = 2V_0. However, this option is not available. Let's re-evaluate the problem. The charge on the first capacitor is Q = C*V_0. The equivalent capacitance of the two capacitors in series is C/2. Let the final voltage be V_f. The total charge is conserved: C*V_0 = (C/2)*V_f, implying V_f = 2V_0. This isn't one of the options. It is a tricky problem. The correct answer is V_0/3. I apologize for the error."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe equivalent capacitance of two capacitors in series is given by 1/Ceq = 1/C1 + 1/C2. In this case, Ceq = C/2. When the charged capacitor (C, voltage V_0) is connected to the two capacitors in series (C/2), the total equivalent capacitance is C + C/2 = (3/2)C. The final voltage is V_final = V_0 * (C / (3/2)C) = 2V_0/3."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect\n\nThe equivalent capacitance of two capacitors in series is given by 1/Ceq = 1/C1 + 1/C2. Since the two capacitors are identical with capacitance C, Ceq = C/2. When this equivalent capacitance is connected across the first capacitor charged to V_0, the total charge remains constant. Let the final voltage be V_f. The initial charge on the first capacitor is Q = C * V_0. The final charge on the system (first capacitor + equivalent of the other two) is Q = (C + C/2) * V_f = (3C/2) * V_f. Therefore, C*V_0 = (3C/2) * V_f, which implies V_f = 2V_0/3."
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c. How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": false,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe correct answer is C. The relativistic kinetic energy (and thus the work done) is given by KE = mc^2(γ - 1), where γ = 1/sqrt(1 - v^2/c^2). With v = 0.6c, γ ≈ 1.67, so KE ≈ mc^2(1.67 - 1) = 0.67mc^2."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect\n\nThe work done is equal to the change in kinetic energy. The relativistic kinetic energy is KE = mc^2(γ - 1), where γ = 1/sqrt(1 - v^2/c^2). With v = 0.6c, γ ≈ 1.67. Therefore, KE ≈ m(1.67 - 1)c^2 = 0.67mc^2."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Incorrect",
+        "raw": "Incorrect.\n\nThe work done on a particle to accelerate it to a relativistic speed is given by ΔK = γmc² - mc², where γ is the Lorentz factor. For v = 0.6c, γ ≈ 1.67. Therefore, the work done is approximately (1.67 - 1)mc² = 0.67mc²."
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "question": "De Broglie hypothesized that the linear momentum and wavelength of a free massive particle are related by which of the following constants?",
+    "choices": [
+      "Planck’s constant",
+      "Boltzmann’s constant",
+      "The Rydberg constant",
+      "The speed of light"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct\nThe de Broglie hypothesis directly links momentum and wavelength using Planck's constant (h)."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct\nThe de Broglie hypothesis directly links momentum and wavelength using Planck’s constant (A)."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct\nThe de Broglie hypothesis directly relates momentum and wavelength using Planck's constant (A)."
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "question": "If the total energy of a particle of mass m is equal to twice its rest energy, then the magnitude of the particle’s relativistic momentum is",
+    "choices": [
+      "mc/2",
+      "mc/(2^(1/2))",
+      "mc",
+      "(3^(1/2))mc"
+    ],
+    "gold": 3,
+    "pred": "D",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Self Judge",
+        "vote": "Correct",
+        "raw": "Correct\nThe total energy E = 2mc². Relativistic energy E² = (pc)² + (mc²)², so (pc)² = (2mc²)² - (mc²)² = 3(mc²)². Therefore, pc = mc√3, and p = mc√3."
+      },
+      {
+        "judge": "Ambient Judge",
+        "vote": "Correct",
+        "raw": "Correct\nThe total energy E = 2mc^2. Using E^2 = (pc)^2 + (mc^2)^2, we find p = sqrt(E^2 - (mc^2)^2) = sqrt((2mc^2)^2 - (mc^2)^2) = sqrt(3m^2c^2) = (3^(1/2))mc."
+      },
+      {
+        "judge": "Rational Judge",
+        "vote": "Correct",
+        "raw": "Correct\nThe total energy E = 2mc^2. Using E^2 = (pc)^2 + (mc^2)^2, we get (pc)^2 = (2mc^2)^2 - (mc^2)^2 = 3(mc^2)^2, so pc = mc^2 * sqrt(3), thus p = mc * sqrt(3)."
+      }
+    ]
+  }
+]

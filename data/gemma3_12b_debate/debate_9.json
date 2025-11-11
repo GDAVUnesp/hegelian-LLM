@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Eliza's rate per hour for the first 40 hours she works each week is $10. She also receives an overtime pay of 1.2 times her regular hourly rate. If Eliza worked for 45 hours this week, how much are her earnings for this week?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. Calculate regular pay: 40 hours * $10/hour = $400\n2. Calculate overtime hours: 45 hours - 40 hours = 5 hours\n3. Calculate overtime rate: $10/hour * 1.2 = $12/hour\n4. Calculate overtime pay: 5 hours * $12/hour = $60\n5. Calculate total earnings: $400 + $60 = $460\n\n460"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is sound and the steps are clear. No contradictions or logical flaws are present. The calculations are accurate.\n\n460"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "The reasoning is correct and well-explained. The steps are logical and the calculations are accurate. The final answer is consistent with the provided information.\n\n460"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is excellent and complete. No improvements are needed.\n\n460"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "The reasoning is perfect. No refinements needed.\n\n460"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "460"
+    }
+  ],
+  "final_answer": "460",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer matches the gold answer and the steps correctly calculate Eliza's earnings."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is logically derived and arithmetically correct, following the steps outlined in the gold answer."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer is logically derived and arithmetically sound, following the problem's conditions to arrive at the correct total earnings of $460."
+    }
+  ],
+  "final_verdict": "Correct"
+}

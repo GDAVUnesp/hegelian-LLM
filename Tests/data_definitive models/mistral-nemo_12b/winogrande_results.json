@@ -1,0 +1,62 @@
+[
+  {
+    "sentence": "Sarah was a much better surgeon than Maria so _ always got the easier cases.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Sarah was a much better surgeon than Maria so _ always got the harder cases.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "They were worried the wine would ruin the bed and the blanket, but the _ was't ruined.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Terry tried to bake the eggplant in the toaster oven but the _ was too big.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "At night, Jeffrey always stays up later than Hunter to watch TV because _ wakes up late.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "The cat of Sarah has some mouth problems, so she takes it to see Maria. _ is a responsible cat owner.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "The home that my parents had when I was in school was a lot nicer than my house now because the _ was sophisticated.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "The home that my parents had when I was in school was a lot nicer than my house now because the _ is trashy.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Natalie has a rich husband and lots of money, Jennifer is poor _ needs to make her clothes.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Joe immediately went to bakery before the bank because the _ had a limited supply of what he wanted.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  }
+]

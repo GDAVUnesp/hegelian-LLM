@@ -1,0 +1,3 @@
+Model,Dataset,Accuracy (%)
+gemma3:12b,GSM8K,100.0
+gemma3:12b,MMLU,100.0

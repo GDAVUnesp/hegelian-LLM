@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: A raspberry bush has 6 clusters of 20 fruit each and 67 individual fruit scattered across the bush. How many raspberries are there total?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. Calculate the total number of raspberries in the clusters: 6 clusters * 20 raspberries/cluster = 120 raspberries.\n2. Add the number of individual raspberries: 120 raspberries + 67 raspberries = 187 raspberries.\n\n187"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is clear, concise, and accurate. No refinement needed.\n\n187"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "187"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is already sound and the final answer is correct. No refinement is necessary.\n\n187"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "The reasoning is perfect and requires no refinement.\n\n187"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "187"
+    }
+  ],
+  "final_answer": "187",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is correct and the steps are clearly shown."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is arithmetically correct and the steps are clearly shown."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe solution accurately calculates the total number of raspberries by correctly multiplying the number of clusters by the fruit per cluster, and then adding the scattered fruit."
+    }
+  ],
+  "final_verdict": "Correct"
+}

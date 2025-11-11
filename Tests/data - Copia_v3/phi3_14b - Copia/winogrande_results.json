@@ -1,0 +1,362 @@
+[
+  {
+    "sentence": "Sarah was a much better surgeon than Maria so _ always got the easier cases.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Sarah was a much better surgeon than Maria so _ always got the harder cases.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "They were worried the wine would ruin the bed and the blanket, but the _ was't ruined.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Terry tried to bake the eggplant in the toaster oven but the _ was too big.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "At night, Jeffrey always stays up later than Hunter to watch TV because _ wakes up late.",
+    "gold": "1",
+    "pred": "JEFFREY",
+    "correct": false
+  },
+  {
+    "sentence": "The cat of Sarah has some mouth problems, so she takes it to see Maria. _ is a responsible cat owner.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "The home that my parents had when I was in school was a lot nicer than my house now because the _ was sophisticated.",
+    "gold": "1",
+    "pred": "B) HOUSE",
+    "correct": false
+  },
+  {
+    "sentence": "The home that my parents had when I was in school was a lot nicer than my house now because the _ is trashy.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Natalie has a rich husband and lots of money, Jennifer is poor _ needs to make her clothes.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Joe immediately went to bakery before the bank because the _ had a limited supply of what he wanted.",
+    "gold": "1",
+    "pred": "THE ANSWER IS \"BAKERY\" (OPTION A). THE SENTENCE IMPLIES THAT JOE NEEDS SOMETHING FROM BOTH PLACES, BUT HE GOES TO THE BAKERY FIRST BECAUSE IT HAS A LIMITED SUPPLY OF WHAT HE WANTS. THIS SUGGESTS THAT IF HE DOESN'T GET THERE SOON, THEY MIGHT RUN OUT, WHILE NO SUCH URGENCY WAS MENTIONED ABOUT THE BANK. HENCE, THE CORRECT ANSWER IS A) BAKERY.",
+    "correct": false
+  },
+  {
+    "sentence": "Joe immediately went to bakery before the bank because the _ had a substantial supply of what he wanted.",
+    "gold": "2",
+    "pred": "HERE'S HOW WE WILL SOLVE THIS PROBLEM STEP BY STEP IN PYTHON CODE:\n\n```PYTHON\nSENTENCE = \"JOE IMMEDIATELY WENT TO THE BAKERY BEFORE THE BANK BECAUSE THE _ HAD A SUBSTANTIAL SUPPLY OF WHAT HE WANTED.\"\nOPTIONS = ['BAKERY', 'BANK']\n\n# SPLIT THE SENTENCE AND FIND THE PLACE JOE ACTUALLY WENT FIRST.\nWORDS = SENTENCE.SPLIT()\nFOR WORD IN WORDS:\n    IF \"WENT\" IN WORD:\n        INDEX_OF_WHERE = WORDS.INDEX(WORD) + 1\n        BREAK\n        \nPLACE_FIRST = WORDS[INDEX_OF_WHERE]\n    \n# CHECK WHICH OPTION MATCHES THE PLACE JOE WENT FIRST.\nCORRECT_OPTION = ''\nFOR OPTION IN OPTIONS:\n    IF PLACE_EAT == OPTION:\n        CORRECT_OPTION = 'A'  # IF BAKERY IS THE RIGHT ANSWER, IT'S A.\n        BREAK\n    ELIF PLACE_FIRST == \"BANK\":\n        CORRECT_OPTION = 'B'  # IF BANK IS THE RIGHT ANSWER, IT'S B.\n        BREAK\n\nCORRECT_OPTION\n```\nTHIS CODE WILL RETURN:\nANSWER: A",
+    "correct": false
+  },
+  {
+    "sentence": "I had to read an entire story for class tomorrow. Luckily, the _ was canceled.",
+    "gold": "2",
+    "pred": "THE CORRECT ANSWER IS \"CLASS\" SINCE IT MAKES SENSE THAT IF A CLASS IS CANCELED YOU WOULDN'T NEED TO PREPARE AN ASSIGNMENT FOR IT ON TIME. SO THE COMPLETE SENTENCE WOULD READ:\n\nI HAD TO READ AN ENTIRE STORY FOR CLASS TOMORROW. LUCKILY, THE CLASS WAS CANCELED. \n\nANSWER: B",
+    "correct": false
+  },
+  {
+    "sentence": "I had to read an entire story for class tomorrow. Luckily, the _ was short.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "He had enough time between classes to go to a cafe or to the library. He went to the _ because his paper could wait.",
+    "gold": "1",
+    "pred": "THE CORRECT ANSWER IS 'A' AS IT IMPLIES HE CHOSE TO RELAX AT A CAFE INSTEAD OF DOING ACADEMIC WORK, INDICATING THAT THE PAPER ISN'T AN IMMEDIATE CONCERN.\n\nHE HAD ENOUGH TIME BETWEEN CLASSES TO GO TO A CAFE OR TO THE LIBRARY. HE WENT TO THE **CAFÉ** BECAUSE HIS PAPER COULD WAIT.",
+    "correct": false
+  },
+  {
+    "sentence": "He had enough time between classes to go to a cafe or to the library. He went to the _ because his paper was due soon.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Lindsey like to read graphic novels but Natalie liked classic literature to read. _ bought the new Frank Miller comic at the book store.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Michael just bought brand new wheels for his truck unlike Leslie because _ wheels were new and perfect.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Michael just bought brand new wheels for his truck unlike Leslie because _ wheels were old and used.",
+    "gold": "1",
+    "pred": "TO COMPLETE THIS SENTENCE CORRECTLY, WE NEED TO CHOOSE A SUBJECT THAT REFERS BACK TO THE PERSON WHOSE WHEELS WERE OLD AND USED. THE STRUCTURE OF THE SENTENCE INDICATES THAT IT IS CONTRASTING WHAT MICHAEL DID (BUY BRAND NEW WHEELS FOR HIS TRUCK) WITH LESLIE'S SITUATION. THEREFORE, THE CORRECT OPTION WOULD BE:\n\nB) LESLIE\n\nTHE COMPLETED SENTENCE READS AS FOLLOWS:\n\nMICHAEL JUST BOUGHT BRAND NEW WHEELS FOR HIS TRUCK UNLIKE LESLIE BECAUSE LESLIE'S WHEELS WERE OLD AND USED.",
+    "correct": false
+  },
+  {
+    "sentence": "Leslie was nervous around parrots but Neil was not, since _ was bitten by a bird early in life.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Christmas was a special holiday to Eric but not Adam since _ was a Jew.",
+    "gold": "2",
+    "pred": "B (ADAM IS IMPLIED AS BEING JEWISH, WHICH WOULD MAKE CHRISTMAS LESS SIGNIFICANT FOR HIM COMPARED TO ERIC).",
+    "correct": true
+  },
+  {
+    "sentence": "To make frosting I needed pudding that was at a store 15 minutes away but pre-made frosting was at a store 5 minutes away.  The _ was closer.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Benjamin was chosen instead of Brett to be the makeup artist for the play because _ was less experienced.",
+    "gold": "2",
+    "pred": "B) BRETT\n\nEXPLANEATION: THE SENTENCE INDICATES THAT BENJAMIN WAS CHOSEN OVER BRETT, IMPLYING THAT BRETT HAD LESS EXPERIENCE THAN BENJAMIN IN THIS CONTEXT. THEREFORE, THE CORRECT ANSWER IS \"BRETT.\" IF WE FILL IN THE BLANK WITH \"BENJAMIN,\" IT WOULD CONTRADICT THE REASON GIVEN FOR CHOOSING HIM AS THE MAKEUP ARTIST.",
+    "correct": true
+  },
+  {
+    "sentence": "Cynthia violated the rights of Amy, because _ had too much passivity with other people.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "They had to eat a lot to gain the strength they had lost and be able to work, the _ was too much.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "They had to eat a lot to gain the strength they had lost and be able to work, the _ was too little.",
+    "gold": "2",
+    "pred": "THE ANSWER IS B. THE SENTENCE SHOULD READ \"THEY HAD TO EAT A^LOT TO REGAIN THE STRENGTH THEY HAD LOST AND BE ABLE TO WORK, THE STRENGTH WAS TOO LITTLE.\" HERE, 'STRENGTH' IS WHAT THEY WERE TRYING TO REPLENISH BY EATING MORE. IT WOULDN’T MAKE SENSE IF IT SAID “THE WORK WAS TOO LITTLE,” BECAUSE THAT WOULD IMPLY THEY WEREN' VICE VERSA.",
+    "correct": false
+  },
+  {
+    "sentence": "The roof of Rachel's home is old and falling apart, while Betty's is new. The home value of _ is lower.",
+    "gold": "1",
+    "pred": "A\n\nIN REAL ESTATE VALUATION, THE CONDITION OF A PROPERTY SIGNIFICANTLY INFLUENCES ITS MARKET PRICE. IF THE ROOFING STRUCTURE ON RACHEL'S HOUSE IS OLD AND DILAPIDATED, THIS COULD LOWER HER HOME'S VALUE DUE TO POTENTIAL REPAIR COSTS THAT MAY NEED TO BE INCURRED. ON THE OTHER HAND, BETTY HAS RECENTLY INSTALLED A NEW ROOF WHICH CAN INCREASE HER PROPERTY VALUE AS IT SIGNIFIES LESS IMMEDIATE EXPENDITURE FOR MAINTENANCE OR REPAIRS. THEREFORE, CONSIDERING THESE FACTORS, RACHEL'S HOUSE IS LIKELY VALUED LOWER THAN BETTY'S DUE TO ITS OLD AND DETERIORATING CONDITION.",
+    "correct": true
+  },
+  {
+    "sentence": "All the clutter in the house excited Leslie but not Derrick because cleaning energized _ very much.",
+    "gold": "1",
+    "pred": "ANSWER IS \"LESLIE\". THE STATEMENT MENTIONS THAT ALL THE CLUTTER IN THE HOUSE EXCITED LESLIE, WHICH IMPLIES IT WAS LESLIE WHO WAS ENERGIZED BY CLEANING. ON THE CONTRARY, DERRICK DID NOT GET EXCITED BECAUSE HE DOES NOT SHARE THE SAME ENTHUSIASAMOETRY FOR CLEANING AS LESLIE DOES. THEREFORE, IT CAN BE CONCLUDED THAT \"LESLIE\" IS THE CORRECT ANSWER TO FILL IN THE BLANK.",
+    "correct": true
+  },
+  {
+    "sentence": "The portions of food today were bigger than the sizes yesterday because the _ fed more people.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Since Craig threw aluminum cans in the trash and Benjamin recycled, _ was environmentally irresponsible.",
+    "gold": "1",
+    "pred": "THE ANSWER IS \"A\" BECAUSE THROWING AWAY ALUMINUM CANS INSTEAD OF RECYCLING THEM CONTRIBUTES TO WASTE ACCUMULATION AND RESOURCE DEPLETION. THEREFORE, IT WOULD BE CONSIDERED ENVIRONMENTALLY IRRESPONSIBLE BEHAVIOR COMPARED TO BENJAMIN' CUPPING WHICH HELPS REDUCE POLLUTION BY REUSING MATERIALS.",
+    "correct": false
+  },
+  {
+    "sentence": "Christine was going to Jessica's house to do some cleaning in the kitchen, because _ was a energetic person.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "The students were at their desks taking tests with pencils, they used the _ to hold the papers.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Mary thought poodles were a cool dog but Rachel thought Great Danes were cooler. _ bought a small dog bed for their pet.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Mary thought poodles were a cool dog but Rachel thought Great Danes were cooler. _ bought a gigantic dog bed for their pet.",
+    "gold": "2",
+    "pred": "B) RACHEL",
+    "correct": true
+  },
+  {
+    "sentence": "Leslie had a lot of issues that Kyle was tired of dealing with, so _ felt abandoned when they finally moved out.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Jessica enjoyed a simple, basic life with Betty, but _ was bored having a quiet existence.",
+    "gold": "2",
+    "pred": "THE CORRECT ANSWER IS B) BETTY. THE QUESTION IMPLIES THAT WHILE BOTH JESSICA AND BETTY SHARED THE SAME KIND OF LIFE - SIMPLE, BASIC, AND QUIET - ONE OF THEM WAS NOT CONTENT WITH IT. GIVEN THAT THERE'S NO INFORMATION INDICATING THAT JESSA WASN'T HAPPY WITH HER LIFESTYLE, WE CAN INFER THAT 'BETTY' IS THE CORRECT ANSWER AS SHE WAS BORED HAVING A QUIET EXISTENCE DESPITE SHARING THE SAME KIND OF LIFE AS JESSICA.",
+    "correct": false
+  },
+  {
+    "sentence": "I wanted to build a bathroom on the third floor of the house but I couldn't because the _ would be too full.",
+    "gold": "2",
+    "pred": "THE ANSWER IS B, AS IT MAKES MORE SENSE IN CONTEXT THAT BUILDING AN ADDITIONAL ROOM (IN THIS CASE, A BATHROOM) ON THE THIRD FLOOR OF A HOUSE MIGHT MAKE THE FLOOR \"TOO FULL.\" IF WE CHOSE 'BATHROOM,' IT WOULD IMPLY HAVING TWO BATHROOMS IN ONE LOCATION WHICH ISN'T INHERENTLY PROBLEMATIC.",
+    "correct": false
+  },
+  {
+    "sentence": "Joel researched laws and helped to open a preschool for Eric. Because _ is very good with kids.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Tanya told Emily she couldn't come to work because her cat had an infection, but _ was lying.",
+    "gold": "1",
+    "pred": "TO COMPLETE THIS STATEMENT ACCURATELY, ONE MUST UNDERSTAND THE CONTEXT OF WHO IS CAPABLE OF PERFORMING ACTIONS AND THUS BEING LIABLE FOR LYING ABOUT THOSE ACTIONS. IN ENGLISH GRAMMAR, \"LYING\" USUALLY REFERS TO TELLING A FALSEHOOD DELIBERATELY. THE SUBJECT WHO CAN TELL A LIE IN THIS CASE WOULD BE TANYA BECAUSE SHE IS THE PERSON ALLEGEDLY STATING HER CAT HAD AN INFECTION AS A REASON NOT TO COME TO WORK.\n\n\nGIVEN THE SENTENCE STRUCTURE AND CONTEXT:\n\n- TANYA TELLS EMILY ABOUT HER CAT'S CONDITION, IMPLYING THAT IT IS TANYA WHO PROVIDES INFORMATION REGARDING HER PERSONAL CIRCUMSTANCES (THE WELLBEING OF HER CAT).\n\n- THE USE OF \"BUT\" INTRODUCES A CONTRAST OR EXCEPTION TO WHAT WAS PREVIOUSLY STATED. IT SUGGESTS THAT DESPITE THE REASON GIVEN BY TANYA FOR NOT COMING TO WORK, THERE IS AN UNDERLYING FALSEHOOD IN HER STATEMENT.\n\n\nTHEREFORE, BASED ON THE SENTENCE CONSTRUCTION AND ENGLISH GRAMMAR CONVENTIONS:\n\nA) TANYA IS THE CORRECT ANSWER BECAUSE SHE IS THE SUBJECT WHO WOULD HAVE BEEN LYING ABOUT THE SITUATION CONCERNING HER CAT'S HEALTH AS A REASON FOR NOT ATTENDING WORK. EMILY DOES NOT POSSESS ANY ACTION OR STATEMENT IN THIS CONTEXT THAT CAN BE FALSE, HENCE CANNOT BE LYING ACCORDING TO THE INFORMATION PROVIDED.",
+    "correct": false
+  },
+  {
+    "sentence": "Angela thinks her husband might be cheating with Lindsey, and _ confesses at the dinner party.",
+    "gold": "2",
+    "pred": "THE ANSWER WOULD DEPEND ON THE CONTEXT OF THE STORY BEING TOLD. HOWEVER, IF WE ASSUME THAT THE SENTENCE IS ABOUT SOMEONE REVEALING A SECRET THEY ARE KEEPING, IT SEEMS MORE LIKELY THAT \"ANGELA\" WOULD BE THE ONE TO CONFESS SINCE THE SENTENCE STARTS WITH HER THOUGHTS AND CONCERNS. THEREFORE, A) ANGEALLAWSON\n \nPLEASE NOTE THAT THIS ANSWER COULD CHANGE BASED ON ADDITIONAL INFORMATION FROM THE STORY.",
+    "correct": false
+  },
+  {
+    "sentence": "Donald's understanding of math isn't as good as Joseph's, so _ is more likely a professor.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Brian was jealous of Brett's new car because _ couldn't afford to buy a new car.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "The man used  his eyes to read the letters but the _ were too small.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Jill was on a budget so she only bought a new dress for the ceremony and wore an old hat. She figured the _ would be less noticeable.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Jill was on a budget so she only bought a new dress for the ceremony and wore an old hat. She figured the _ would be more noticeable.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "On Monday, Patricia made Felicia eggs for an early breakfast, but _ does not like fried eggs.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Since Craig wears clear contacts and William wears colored ones, it is safe to assume that _ loves the color of their eyes.",
+    "gold": "1",
+    "pred": "TO COMPLETE THE GIVEN SENTENCE PROPERLY AND CHOOSE BETWEEN THE TWO OPTIONS PROVIDED (CRAIG OR WILLIAM), ONE WOULD NEED TO KNOW WHICH PERSON HAS A PREFERENCE FOR MAKING THEIR EYE COLOR MORE PROMINENT, AS CLEAR CONTACTS TYPICALLY DO NOT ALTER THE APPEARANCE OF THE EYES, WHILE COLORED CONTACTS ARE USED SPECIFICALLY TO CHANGE IT. HOWEVER, BASED ON THE INFORMATION PRESENTED IN THE SENTENCE ALONE, WE CANNOT DEFINITIVELY CONCLUDE WHETHER CRAIG OR WILLIAM LOVES THE COLOR OF THEIR EYES BECAUSE THERE IS NO INDICATION THAT EITHER PERSON PREFERS THEIR NATURAL EYE COLOR OVER ANY OTHER.\n\nIF ONE WERE FORCED TO CHOOSE BETWEEN CRAIG AND WILLIAM SOLE CUZ THEY BOTH ARE USING CONTACTS (CLEAR FOR CRAIG, COLORED FOR WILLIAM), IT WOULD SEEM MORE LIKELY THAT WILLIAM MIGHT BE MORE INTERESTED IN THE COLOR OF HIS EYES SINCE HE USES COLORED CONTACTS WHICH OFTEN SIGNIFY A PREFERENCE OR AN INTEREST IN ALTERING EYE APPEARANCE. THEREFORE:\n\nB) WILLIAM",
+    "correct": false
+  },
+  {
+    "sentence": "Since Craig wears clear contacts and William wears colored ones, it is safe to assume that _ dislikes the color of their eyes.",
+    "gold": "2",
+    "pred": "B) WILLIAM\n\nEXPLANATION: THE STATEMENT DOESN'T INDICATE ANY NEGATIVE FEELINGS TOWARDS ONE'S OWN EYE COLOR; RATHER, IT SUGGESTS A DIFFERENCE IN PREFERENCES FOR VISION CORRECTION METHODS BETWEEN THE TWO INDIVIDUALS. SINCE WILLIAM WEARS COLORED CONTACTS, WHICH ARE OFTEN USED TO CHANGE OR ENHANCE THE APPEARANCE OF THE EYES, WE MIGHT INFER THAT HE IS LESS CONTENT WITH HIS NATURAL EYE COLOR COMPARED TO CRAIG, WHO OPTS FOR CLEAR (OR \"NO-COLOR\") CONTACTS.",
+    "correct": true
+  },
+  {
+    "sentence": "It was easy for Angela to become a vegetarian although Kayla couldn't do it. _ really missed the taste of chicken.",
+    "gold": "2",
+    "pred": "THE ANSWER IS B) KAYLA. THE SENTENCE REFERS TO SOMEONE WHO \"COULDN'T\" BECOME A VEGETARIAN AND THEREFORE, MISSING THE TASTE OF CHICKEN IMPLIES THIS PERSON HAS NOT YET ADAPTED TO A VEGETARIAN DIET UNLIKE ANGELA, WHO IT WAS EASY FOR HER TO DO SO. HENCE, WE CAN INFER THAT 'KAYLA REALLY MISSED THE TASTE OF CHICKEN'.",
+    "correct": false
+  },
+  {
+    "sentence": "Hunter was a better baker than Logan so _ made the kitchen a mess when they tried to make an apple pie.",
+    "gold": "2",
+    "pred": "THE CORRECT ANSWER IS \"B) LOGAN\". THE SENTENCE STATES THAT \"HUNTER WAS A BETTER BAKER\", IMPLYING THAT HE WOULD BE LESS LIKELY TO CREATE A MESS THAN LOGAN WHILE MAKING AN APPLE PIE. THEREFORE, IT CAN BE INFERRED THAT THE KITCHEN BECAME A MESS DUE TO LOGAN'S ATTEMPT AT BAKING.",
+    "correct": false
+  },
+  {
+    "sentence": "Tanya spent more on the children's birthday party than Amy. _ thought a magician was a good use of funds.",
+    "gold": "1",
+    "pred": "A\n\nTANYA IS THE ONE WHO PRESUMABLY BELIEVED THAT SPENDING MONEY ON A MAGICIAN FOR THE CHILDREN'S BIRTHDAY PARTY WAS JUSTIFIED, GIVEN THAT SHE SPENT MORE THAN AMY DID. THEREFORE, IT MAKES SENSE TO INFER FROM THE SENTENCE THAT TANYA THOUGHT A MAGICIAN WAS A GOOD USE OF FUNDS.",
+    "correct": true
+  },
+  {
+    "sentence": "Judy bought new brushes to paint the etched glasses crack but it didn't fit. The _ was too wide.",
+    "gold": "1",
+    "pred": "B",
+    "correct": false
+  },
+  {
+    "sentence": "Judy bought new brushes to paint the etched glasses crack but it didn't fit. The _ was too narrow.",
+    "gold": "2",
+    "pred": "THE ANSWER IS A). JUDY'S PROBLEM LIES IN THE SIZE OF HER TOOL (THE BRUSH), NOT THE SIZE OF THE DAMAGED AREA ITSELF (THE CRACK). IF THE BRUSH WAS TOO NARROW, IT WOULD BE DIFFICULT FOR JUDY TO EFFECTIVELY APPLY PAINT ONTO THE ETCHED GLASSES. THEREFORE, SHE SHOULD CONSIDER USING A WIDER BRUSH.",
+    "correct": false
+  },
+  {
+    "sentence": "I look forward to the Sunday newspaper so I can look at the comics.  This is the only reason I still get the _ in this day and age.",
+    "gold": "1",
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "sentence": "Jennifer was more of a morning person than Natalie although _ always went to bed early and got a good night's rest.",
+    "gold": "2",
+    "pred": "B) NATALIE",
+    "correct": true
+  },
+  {
+    "sentence": "Jennifer was more of a morning person than Natalie because _ always went to bed early and got a good night's rest.",
+    "gold": "1",
+    "pred": "A) JENNIFER",
+    "correct": true
+  },
+  {
+    "sentence": "Alcohol is a love of Matthew's, but Ryan can't stand the stuff because _ is a sober alcoholic.",
+    "gold": "2",
+    "pred": "THE CORRECT ANSWER TO COMPLETE THIS SENTENCE WOULD BE 'B'. THE REASON FOR THIS CHOICE IS THAT FROM THE CONTEXT OF THE SENTENCE, WE UNDERSTAND THAT IT'S RYAN WHO CAN'T STAND ALCOHOL. THEREFORE, WHEN SAYING \"_ IS A SOBER ALCOHOLIC,\" THE BLANK SHOULD REFER TO RYAN BECAUSE HE DOESN’T TOLERATE ALCOHOL DUE TO HIS SOBRIETY STATUS.",
+    "correct": false
+  },
+  {
+    "sentence": "Joe brought the horse out to the country quite a distance and gave him food but the _ was too much.",
+    "gold": "2",
+    "pred": "B",
+    "correct": true
+  },
+  {
+    "sentence": "Randy gave their heart to Brian, and _ soon told them that they should have kept their heart to themselves.",
+    "gold": "2",
+    "pred": "A",
+    "correct": false
+  },
+  {
+    "sentence": "Nick wanted to play a game on the floor, but Dennis was hesitant because of his knees. _ was disappointed.",
+    "gold": "1",
+    "pred": "IN THIS CONTEXT, IT IS LIKELY THAT NICK WOULD BE THE ONE WHO FELT DISAPPOINTMENT, AS HE WANTED TO PLAY A GAME ON THE FLOOR BUT COULDN'T DUE TO DENNIS’S HESITANCE BECAUSE OF HIS KNEES. THEREFORE, WE CAN CONCLUDE THAT:\nA) NICK WAS DISAPPOINTED.",
+    "correct": false
+  },
+  {
+    "sentence": "Although she was being prosecuted, Monica was welcomed into the sanctuary of the church by Samantha because _ was a sinful criminal.",
+    "gold": "1",
+    "pred": "A) MONICA",
+    "correct": true
+  }
+]

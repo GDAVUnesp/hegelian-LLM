@@ -1,0 +1,142 @@
+[
+  {
+    "index": 0,
+    "question": "Kenneth went cheap on the gemstone present for Michael and _ was understanding about being a cheapskate.",
+    "options": [
+      "Kenneth",
+      "Michael"
+    ],
+    "gold": "",
+    "pred": "Final Answer:\n\nThe blank in the sentence should be filled with 'Michael'. Therefore, the correct option is:\n\nB. Michael",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "question": "There were more holes in the yard of Amy than Carrie because _ had less dogs at their home.",
+    "options": [
+      "Amy",
+      "Carrie"
+    ],
+    "gold": "",
+    "pred": "The final answer, considering both analysts' points and the need for a clear cause-and-effect relationship between dogs and holes, is:\n\nOption (D): \"This statement doesn't make logical sense without additional context.\"",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Incorrect"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "question": "The dog didn't like its collar but was okay with its leash because the _ was loose on it.",
+    "options": [
+      "collar",
+      "leash"
+    ],
+    "gold": "",
+    "pred": "The correct answer is 'collar'. The sentence should read: \"The dog didn't like its collar but was okay with its leash because the collar was loose on it.\" This makes sense because a loose collar would cause discomfort for the dog, making it dislike the collar but not necessarily affect how it feels about the leash.",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Incorrect"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "question": "The door opened louder than the window because the _ had less grease on its hinges.",
+    "options": [
+      "window",
+      "door"
+    ],
+    "gold": "",
+    "pred": "The correct answer is:\n\n'door'\n\nAnalyst B correctly identified the grammatical error in Analyst A's reasoning and resolved it by understanding that the sentence compares actions (\"opened\") rather than objects (door vs window). Therefore, 'door' is the correct missing word to complete the sentence logically: \"The door opened louder than the window did because it had less grease on its hinges.\"",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Incorrect"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "question": "The door opened louder than the window because the _ had more grease on its hinges.",
+    "options": [
+      "window",
+      "door"
+    ],
+    "gold": "",
+    "pred": "After reviewing both analysts' arguments, let's break down the logical conclusion:\n\n1. Analyst A correctly identifies that \"it\" refers to the subject of the first clause in the second sentence.\n2. Analyst B raises a valid point about grease typically leading to quieter opening sounds, not louder ones.\n3. However, the question doesn't ask for typical behavior but rather which option fits best with the given sentence.\n\nConsidering these points, we need to choose the option that makes the most grammatical sense while acknowledging the potential logical inconsistency regarding grease and noise levels:\n\nThe sentence states: \"The door opened louder than the window because it had more grease on its hinges.\"\n\nHere's why 'door' is still the correct answer:\n- The pronoun 'it' must refer to something in the second sentence.\n- 'Door' is the subject of the first clause in that sentence ('the door opened'), making it the most logical choice for 'it'.\n- While grease usually leads to quieter sounds, the question asks us to interpret the given sentence, not assess its realism.\n\nTherefore, the final answer, considering grammatical context and despite potential logical inconsistency, is:\n\n**B: ['door']**\n\nFinal numeric answer (if required): 2",
+    "correct": true,
+    "votes": [
+      {
+        "judge": "Judge 1",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 2",
+        "vote": "Correct",
+        "raw": "Correct"
+      },
+      {
+        "judge": "Judge 3",
+        "vote": "Correct",
+        "raw": "Correct"
+      }
+    ]
+  }
+]

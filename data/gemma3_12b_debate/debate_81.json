@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Charlie had 10 stickers. He bought 21 stickers from a store in the mall and got 23 stickers for his birthday. Then Charlie gave 9 of the stickers to his sister and used 28 to decorate a greeting card. How many stickers does Charlie have left?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. **Start with the initial amount:** Charlie begins with 10 stickers.\n2. **Add stickers from the store:** He buys 21 stickers, so 10 + 21 = 31 stickers.\n3. **Add birthday stickers:** He receives 23 stickers for his birthday, so 31 + 23 = 54 stickers.\n4. **Subtract stickers given to his sister:** He gives 9 stickers to his sister, so 54 - 9 = 45 stickers.\n5. **Subtract stickers used for the card:** He uses 28 stickers for a card, so 45 - 28 = 17 stickers.\n\nFinal Answer:\n17"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is sound and the steps are clearly laid out. The arithmetic is also correct. No refinement is necessary.\n\nFinal Answer: 17"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "17"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is already quite clear and logically sound. The steps are well-defined and the arithmetic is correct. No contradictions exist. Therefore, no refinement is necessary.\n\nFinal Answer: 17"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "17"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "17"
+    }
+  ],
+  "final_answer": "17",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer is correct and the steps are clearly shown."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is accurate and the steps used to arrive at the answer are correct."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is logically derived and arithmetically accurate, following the steps outlined in the solution."
+    }
+  ],
+  "final_verdict": "Correct"
+}

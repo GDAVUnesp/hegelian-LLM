@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Kyle bought last year's best-selling book for $19.50. This is with a 25% discount from the original price. What was the original price of the book?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "Let 'x' be the original price.\nThe discounted price is 75% of the original price (100% - 25% = 75%).\nSo, 0.75 * x = $19.50\nx = $19.50 / 0.75\nx = $26\n\n26"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is sound and the calculation is correct. The steps are clear and logical.\n\n26"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "26"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning and calculation are already perfectly sound. No improvements are needed.\n\n26"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "The reasoning is excellent and the final answer is correct. No refinement is necessary.\n\n26"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "26"
+    }
+  ],
+  "final_answer": "26",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer correctly calculates the original price of the book based on the provided information and discount."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is arithmetically correct and follows a logical step-by-step solution."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer correctly calculates the original price of the book as $26 based on the given information."
+    }
+  ],
+  "final_verdict": "Correct"
+}

@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Jill gets paid $20 per hour to teach and $30 to be a cheerleading coach. If she works 50 weeks a year, 35 hours a week as a teacher and 15 hours a week as a coach, what's her annual salary?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. Calculate Jill's weekly earnings as a teacher: 35 hours/week * $20/hour = $700/week\n2. Calculate Jill's weekly earnings as a cheerleading coach: 15 hours/week * $30/hour = $450/week\n3. Calculate Jill's total weekly earnings: $700/week + $450/week = $1150/week\n4. Calculate Jill's annual salary: $1150/week * 50 weeks/year = $57500/year\n\n57500"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is sound and the calculations are correct. The steps are clear and logical. No refinement is needed.\n\n57500"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "57500"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is excellent and complete. No contradictions exist, and the steps are logically sound. The final answer is correct. Therefore, no refinement is necessary.\n\n57500"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "The reasoning is already perfect. No refinements are needed.\n\n57500"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "57500"
+    }
+  ],
+  "final_answer": "57500",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is accurate and the steps are clearly explained."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is correct and the steps are clearly explained with accurate calculations."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer is logically derived and arithmetically sound, following all steps correctly to arrive at the final annual salary of $57,500."
+    }
+  ],
+  "final_verdict": "Correct"
+}

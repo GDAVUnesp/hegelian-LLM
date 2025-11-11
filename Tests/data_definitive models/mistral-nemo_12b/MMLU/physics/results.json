@@ -1,0 +1,132 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "B\n\nThe quantum efficiency is given as 0.1, which means that on average, one photon in ten will be detected. So if we send 100 photons into the detector, we would expect it to detect about 10 of them on average.\n\nHowever, since the detection of each photon is a random process (a Bernoulli trial), the number of detections follows a binomial distribution. The standard deviation for this distribution is given by:\n\nσ = √(npq)\n\nwhere n is the total number of trials (photons sent), p is the probability of success (detecting a photon, which is 0.1 in this case), and q is the probability of failure (not detecting a photon, which is 1-p).\n\nPlugging in the values we get:\n\nσ = √(100 * 0.1 * 0.9) ≈ 3\n\nSo, the expected number of detections with an rms deviation of about 3 corresponds to option B.",
+    "correct": true
+  },
+  {
+    "index": 1,
+    "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+    "choices": [
+      "500 nm",
+      "550 nm",
+      "600 nm",
+      "650 nm"
+    ],
+    "gold": 2,
+    "pred": "The most strongly reflected wavelength depends on the thickness of the oil layer and its refractive index relative to the surrounding medium. Since the oil layer is very thin at 500 nm, it will reflect light more strongly at wavelengths close to this value due to interference effects.\n\nTherefore, the correct answer is:\nA) 500 nm",
+    "correct": false
+  },
+  {
+    "index": 2,
+    "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+    "choices": [
+      "There are no changes in the internal energy of the system.",
+      "The temperature of the system remains constant during the process.",
+      "The entropy of the system and its environment remains unchanged.",
+      "The entropy of the system and its environment must increase."
+    ],
+    "gold": 2,
+    "pred": "The correct answer is A) There are no changes in the internal energy of the system. This is because a reversible process occurs infinitesimally slow such that there are no dissipative losses, meaning the system's internal energy remains constant.",
+    "correct": false
+  },
+  {
+    "index": 3,
+    "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+    "choices": [
+      "a dye laser",
+      "a helium-neon laser",
+      "an excimer laser",
+      "a ruby laser"
+    ],
+    "gold": 0,
+    "pred": "A",
+    "correct": true
+  },
+  {
+    "index": 4,
+    "question": "Excited states of the helium atom can be characterized as para- (antiparallel electron spins) and ortho- (parallel electron spins). The observation that an ortho- state has lower energy than the corresponding para- state can be understood in terms of which of the following?",
+    "choices": [
+      "The Heisenberg uncertainty principle",
+      "The Pauli exclusion principle",
+      "The Bohr model of the atom",
+      "Nuclear hyperfine coupling"
+    ],
+    "gold": 1,
+    "pred": "The answer is **B** - The Pauli exclusion principle. This principle states that no two electrons in an atom can have the same set of quantum numbers. In helium, when the electron spins are parallel (ortho-state), they occupy different orbital regions due to this principle, leading to lower energy compared to antiparallel spins (para-state) where they would occupy the same region.",
+    "correct": true
+  },
+  {
+    "index": 5,
+    "question": "Which of the following gives the total spin quantum number of the electrons in the ground state of neutral nitrogen (Z = 7)?",
+    "choices": [
+      "1/2",
+      "1",
+      "3/2",
+      "5/2"
+    ],
+    "gold": 2,
+    "pred": "D\n\nThe total spin quantum number S is calculated by summing up the individual spins of electrons in an atom. For nitrogen (N), the ground state electronic configuration is $(1s)^2(2s)^2(2p)^3$. Since it's a neutral atom, all these electrons are paired except for one electron in the $2p$ orbital which has spin-up (S=1/2). Therefore, the total spin quantum number S = 1/2 + 1/2 = 1.",
+    "correct": false
+  },
+  {
+    "index": 6,
+    "question": "Consider three identical, ideal capacitors. The first capacitor is charged to a voltage and then disconnected from the battery. The other two capacitors, initially uncharged and connected in series, are then connected across the first capacitor. What is the final voltage on the first capacitor?",
+    "choices": [
+      "V_0/5",
+      "V_0/3",
+      "V_0/2",
+      "2V_0/3"
+    ],
+    "gold": 3,
+    "pred": "D\n\nExplanation is omitted as requested.",
+    "correct": true
+  },
+  {
+    "index": 7,
+    "question": "Protons used in cancer therapy are typically accelerated to about 0.6c. How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+    "choices": [
+      "0.25mc^2",
+      "0.60mc^2",
+      "0.67mc^2",
+      "1.25mc^2"
+    ],
+    "gold": 0,
+    "pred": "The work done to accelerate a particle from rest to speed v is given by ΔW = (mc²/2)(v/c)^2 - mc²/2. Plugging in v = 0.6c and m = mass of the particle:\n\nΔW = (mc²/2)(0.6c/c)² - mc²/2\n     = (0.36mc²/2) - (mc²/2)\n     = 0.18mc²\n\nSo, the correct answer is A) 0.25mc² (rounded value).",
+    "correct": true
+  },
+  {
+    "index": 8,
+    "question": "De Broglie hypothesized that the linear momentum and wavelength of a free massive particle are related by which of the following constants?",
+    "choices": [
+      "Planck’s constant",
+      "Boltzmann’s constant",
+      "The Rydberg constant",
+      "The speed of light"
+    ],
+    "gold": 0,
+    "pred": "A) Planck’s constant",
+    "correct": true
+  },
+  {
+    "index": 9,
+    "question": "If the total energy of a particle of mass m is equal to twice its rest energy, then the magnitude of the particle’s relativistic momentum is",
+    "choices": [
+      "mc/2",
+      "mc/(2^(1/2))",
+      "mc",
+      "(3^(1/2))mc"
+    ],
+    "gold": 3,
+    "pred": "The total energy E of a particle at rest is given by its rest mass energy \\( E_0 = mc^2 \\), where \\( m \\) is its mass and \\( c \\) is the speed of light.\n\nAccording to the problem, the total energy \\( E \\) is twice its rest energy \\( 2E_0 \\):\n\\[ E = 2mc^2 \\]\n\nThe relativistic momentum \\( p \\) of a particle can be found using the relationship between energy, momentum, and mass for a relativistic particle:\n\\[ E^2 = (pc)^2 + (mc^2)^2 \\]\nSubstituting the given total energy into this equation gives us:\n\\[ (2mc^2)^2 = (pc)^2 + (mc^2)^2 \\]\nSimplifying, we get:\n\\[ 4m^2c^4 = p^2c^2 + m^2c^4 \\]\nRearranging to solve for \\( p \\) gives us:\n\\[ p^2c^2 = 3m^2c^4 \\]\n\\[ p = mc\\sqrt{3} \\]\n\nSo the correct answer is (D) \\((3^{1/2})mc\\).",
+    "correct": false
+  }
+]

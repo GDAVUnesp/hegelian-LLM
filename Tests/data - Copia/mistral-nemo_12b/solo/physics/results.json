@@ -1,0 +1,16 @@
+[
+  {
+    "index": 0,
+    "question": "The quantum efficiency of a photon detector is 0.1. If 100 photons are sent into the detector, one after the other, the detector will detect photons",
+    "choices": [
+      "an average of 10 times, with an rms deviation of about 4",
+      "an average of 10 times, with an rms deviation of about 3",
+      "an average of 10 times, with an rms deviation of about 1",
+      "an average of 10 times, with an rms deviation of about 0.1"
+    ],
+    "gold": 1,
+    "pred": "B\n\nExplanation: The quantum efficiency is the probability that a photon will be detected. With a quantum efficiency of 0.1, each photon has a 10% chance of being detected. Since 100 photons are sent into the detector one after another, we can use the binomial distribution to calculate the expected number of detections and its standard deviation.\n\nThe expected number of detections (mean) is \\( n \\times p \\), where \\( n \\) is the number of trials (photons) and \\( p \\) is the probability of success (detection). So, the mean number of detections is \\( 100 \\times 0.1 = 10 \\).\n\nThe standard deviation (SD) for a binomial distribution is given by \\( \\sqrt{n \\times p \\times (1-p)} \\). Plugging in our values, we get:\n\n\\( SD = \\sqrt{100 \\times 0.1 \\times (1-0.1)} = \\sqrt{10 \\times 0.9} = \\sqrt{9} = 3 \\)\n\nSo, the detector will detect photons an average of 10 times, with an rms deviation of about 3. Therefore, the correct answer is B.",
+    "correct": true,
+    "votes": null
+  }
+]

@@ -1,0 +1,13 @@
+Model,Dataset,Accuracy (%)
+mistral:7b,GSM8K,56.67
+mistral:7b,MMLU,28.33
+mistral:7b,Winogrande,66.67
+mistral-nemo:12b,GSM8K,80.0
+mistral-nemo:12b,MMLU,40.0
+mistral-nemo:12b,Winogrande,60.0
+phi3:14b,GSM8K,83.33
+phi3:14b,MMLU,30.0
+phi3:14b,Winogrande,63.33
+phi3:3.8b,GSM8K,46.67
+phi3:3.8b,MMLU,16.67
+phi3:3.8b,Winogrande,1.67
